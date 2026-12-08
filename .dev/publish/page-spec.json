@@ -29,6 +29,12 @@
  "blocks": [
   {
    "type": "section",
+   "heading": "New in 1.1: case studies, careers and your business details",
+   "text": "Three new page layouts, offered when you add a page: a case study, a single service in depth and a careers page with open roles. New sections for key contacts, a client logo strip, accreditation badges, a safety record, questions and answers, a company timeline, locations and tender-pack downloads, with two more headers, two more footers and Pale, Dark and Brand section styles. Your phone, email, address and hours are typed once under Settings → General and appear wherever the theme shows them. Photographs now come in sizes that fit each screen, and Industry is translated into six languages.",
+   "image": "industry-block-theme-case-study.jpg"
+  },
+  {
+   "type": "section",
    "heading": "A quote form beside the story",
    "text": "The about band puts the firm’s story next to a quote request on a darkened photograph: service, company, name, email, phone and project details. It validates on the server, carries a nonce and a honeypot, works with JavaScript turned off, and sends to the site’s admin address — or, through one filter, to the CRM you already use.",
    "image": "industry-block-theme-quote-form.jpg"
@@ -123,6 +129,21 @@
    "heading": "Fonts on your own server",
    "icon": "fa fa-font",
    "text": "Poppins and Oswald ship with the theme, with Latin Extended, so no visitor’s browser is sent to a font service."
+  },
+  {
+   "heading": "Business details, typed once",
+   "icon": "fa fa-address-card-o",
+   "text": "Your phone number, email, address and opening hours, entered under Settings → General, appear in the header, the contact section and the new sections, and describe the business to search engines."
+  },
+  {
+   "heading": "Photographs sized for each screen",
+   "icon": "fa fa-bolt",
+   "text": "Every theme photograph comes in several sizes and each browser fetches the one that fits. The first one on the page loads first and the rest as the visitor scrolls."
+  },
+  {
+   "heading": "In six languages",
+   "icon": "fa fa-language",
+   "text": "German, French, Spanish, Brazilian Portuguese, Turkish and Simplified Chinese are included, and the theme follows the site language you choose."
   }
  ],
  "faqs": [
@@ -164,14 +185,18 @@
   },
   {
    "q": "Is it translation ready?",
-   "a": "Yes. Every string is translatable and <code>languages/industry.pot</code> is included."
+   "a": "Yes. German, French, Spanish (Spain), Brazilian Portuguese, Turkish and Simplified Chinese are included, and the theme follows the site language in Settings → General. Every string is translatable, and <code>languages/industry.pot</code> is included for other languages."
   },
   {
    "q": "Does it check for updates?",
    "a": "Yes, twice a day, because it is distributed outside the WordPress.org theme directory. It sends the theme, WordPress and PHP versions, the locale, whether the site is a multisite, and an identifier derived from the site’s address with the site’s own secret key, so it cannot be turned back into the address. No personal data and no site name. The <code>industry_check_for_updates</code> filter switches it off."
+  },
+  {
+   "q": "I have Industry 1.0. What changes when I update?",
+   "a": "The update appears in Dashboard → Updates like any other. Your pages keep their content, and the theme’s photographs on them start loading in sizes that fit each screen with no change from you. Contact pages and customised headers built with 1.0 keep the text they were built with: to have them show your Business details, fill in the details first, then insert the Contact section again or reset the header in Appearance → Editor (note your social links first, since a reset undoes every change to the header)."
   }
  ],
- "details": "<table style=\"width:100%;border-collapse:collapse;\"><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Requires</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">WordPress 6.6 or newer</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">PHP</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">7.4 or newer</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Tested up to</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">WordPress 7.1</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Licence</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">GNU General Public License v2 or later</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Patterns</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">18 to insert (13 sections, 5 page layouts), plus 13 for the header, footer and templates</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Templates</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">14, plus 3 template parts</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Starter pages</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">6, built on activation, with a menu</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Styles</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">8 colour palettes × 5 type pairings</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Fonts</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">Poppins and Oswald, self-hosted</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Icons</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">Tabler Icons (MIT), drawn in the palette’s colours</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Form plugins</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">Contact Form 7, WPForms, Gravity Forms, Fluent Forms, Forminator, Ninja Forms</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Build step</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">None — no npm, no SCSS</td></tr></table>",
+ "details": "<table style=\"width:100%;border-collapse:collapse;\"><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Requires</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">WordPress 6.6 or newer</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">PHP</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">7.4 or newer</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Tested up to</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">WordPress 7.1</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Licence</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">GNU General Public License v2 or later</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Patterns</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">51 to insert (43 sections, 8 page layouts), plus 17 for the header, footer and templates</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Templates</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">14, plus 3 template parts</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Starter pages</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">6, built on activation, with a menu</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Translations</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">German, French, Spanish, Brazilian Portuguese, Turkish, Simplified Chinese</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Styles</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">8 colour palettes × 5 type pairings</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Fonts</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">Poppins and Oswald, self-hosted</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Icons</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">Tabler Icons (MIT), drawn in the palette’s colours</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Form plugins</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">Contact Form 7, WPForms, Gravity Forms, Fluent Forms, Forminator, Ninja Forms</td></tr><tr><th style=\"text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #eee4e4;font-weight:600;white-space:nowrap;vertical-align:top;\">Build step</th><td style=\"padding:10px 0;border-bottom:1px solid #eee4e4;\">None — no npm, no SCSS</td></tr></table>",
  "seo_title": "Industry – Free Industrial WordPress Theme - %%sitename%%",
  "seo_description": "Industry is a free WordPress block theme for manufacturers, engineering contractors and construction firms, with a quote form, project gallery, counters and eight colour palettes.",
  "card": "industry-free-industrial-wordpress-theme.jpg"
