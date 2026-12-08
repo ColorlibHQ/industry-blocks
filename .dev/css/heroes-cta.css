@@ -1,0 +1,152 @@
+/* Both bands: no word left alone on the last line of a headline or of the
+   copy beneath it. */
+.industry-cta .wp-block-heading {
+	text-wrap: balance;
+}
+
+.industry-cta p {
+	text-wrap: pretty;
+}
+
+/* ==========================================================================
+   CTA: brand band (patterns/cta-brand.php)
+
+   `brand` carries no text in any palette, so the band is the `accent` ground
+   with `on-accent` words, the one pair audited at 4.5:1 in all eight palettes
+   and in dark mode. Its button turns over to stay visible on that ground: an
+   `on-accent` fill with an `accent` label, and on hover the bare outline.
+   The colours live here rather than in preset classes, which carry
+   !important and would leave the hover nothing to change.
+   ========================================================================== */
+
+.industry-cta--brand {
+	position: relative;
+}
+
+/* A strip of hazard stripes near the top edge, in the words' colour. A line
+   of the band's own colour runs above it: `on-accent` is often the very
+   colour of the section above (white, near-black, the dark mode ground), and
+   stripes touching the edge would merge into it and leave a saw-tooth edge
+   instead of tape. */
+.industry-cta--brand::before {
+	content: "";
+	position: absolute;
+	inset: 0.5rem 0 auto;
+	height: 0.5rem;
+	background: repeating-linear-gradient(-45deg, var(--wp--preset--color--on-accent) 0 0.625rem, transparent 0.625rem 1.25rem);
+	pointer-events: none;
+}
+
+.industry-cta--brand > .wp-block-columns {
+	margin-block: 0;
+}
+
+.industry-cta--brand .industry-cta__pitch .wp-block-group > *,
+.industry-cta--brand .industry-cta__actions .wp-block-group > * {
+	margin-block: 0;
+}
+
+.industry-cta--brand .industry-cta__pitch .wp-block-heading + * {
+	margin-top: 0.75rem;
+}
+
+.industry-cta--brand .industry-cta__actions .wp-block-buttons + * {
+	margin-top: 1.25rem;
+}
+
+.industry-cta--brand a:not(.wp-element-button) {
+	color: inherit;
+}
+
+.industry-cta--brand .wp-block-button > .wp-block-button__link {
+	background: var(--wp--preset--color--on-accent);
+	border-color: var(--wp--preset--color--on-accent);
+	color: var(--wp--preset--color--accent);
+}
+
+.industry-cta--brand .wp-block-button:not(.industry-play) > .wp-block-button__link:hover,
+.industry-cta--brand .wp-block-button:not(.industry-play) > .wp-block-button__link:focus-visible {
+	background: transparent;
+	border-color: var(--wp--preset--color--on-accent);
+	color: var(--wp--preset--color--on-accent);
+}
+
+/* An Outline button added to the band is the same pair, the other way round. */
+.industry-cta--brand .wp-block-button.is-style-industry-outline > .wp-block-button__link {
+	background: transparent;
+	border-color: var(--wp--preset--color--on-accent);
+	color: var(--wp--preset--color--on-accent);
+}
+
+.industry-cta--brand .wp-block-button.is-style-industry-outline:not(.industry-play) > .wp-block-button__link:hover,
+.industry-cta--brand .wp-block-button.is-style-industry-outline:not(.industry-play) > .wp-block-button__link:focus-visible {
+	background: var(--wp--preset--color--on-accent);
+	color: var(--wp--preset--color--accent);
+}
+
+/* The breakdown line, behind a phone icon in the words' colour. */
+.industry-cta__phone {
+	position: relative;
+	padding-inline-start: 2rem;
+	font-weight: 400;
+}
+
+.industry-cta__phone::before {
+	content: "";
+	position: absolute;
+	inset-inline-start: 0;
+	top: 0.15em;
+	width: 1.25rem;
+	height: 1.25rem;
+	background-color: currentColor;
+	-webkit-mask: var(--industry-icon) center / contain no-repeat;
+	mask: var(--industry-icon) center / contain no-repeat;
+}
+
+/* The number is a 44px target without moving the line. A phone number reads
+   left to right in every language, so a right-to-left page keeps its digit
+   groups in order. */
+.industry-cta__phone a {
+	display: inline-block;
+	margin-block: -0.75rem;
+	padding-block: 0.75rem;
+	font-weight: 600;
+	white-space: nowrap;
+	direction: ltr;
+}
+
+/* ==========================================================================
+   CTA: photograph (patterns/cta-photo.php)
+   ========================================================================== */
+
+/* The page's side padding rather than core's 1em, so the words keep the edge
+   of every other section on a phone or a tablet. */
+.wp-block-cover.industry-cta--photo {
+	padding-right: var(--wp--style--root--padding-right);
+	padding-left: var(--wp--style--root--padding-left);
+}
+
+.industry-cta--photo .wp-block-cover__inner-container > .wp-block-group > * {
+	margin-block: 0;
+}
+
+.industry-cta--photo .wp-block-cover__inner-container > .wp-block-group > * + * {
+	margin-top: 1rem;
+}
+
+.industry-cta--photo .wp-block-cover__inner-container > .wp-block-group > * + .wp-block-buttons {
+	margin-top: 2rem;
+}
+
+/* The Outline button on a photograph is drawn in the photograph's words. */
+.industry-cta--photo .wp-block-button.is-style-industry-outline > .wp-block-button__link {
+	border-color: var(--wp--preset--color--overlay);
+	color: var(--wp--preset--color--overlay);
+}
+
+.wp-block-cover.industry-cta--photo .wp-block-button.is-style-industry-outline > .wp-block-button__link:hover,
+.wp-block-cover.industry-cta--photo .wp-block-button.is-style-industry-outline > .wp-block-button__link:focus-visible {
+	background: var(--wp--preset--color--overlay);
+	border-color: var(--wp--preset--color--overlay);
+	color: var(--wp--preset--color--dark);
+}

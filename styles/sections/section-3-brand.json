@@ -1,0 +1,103 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Brand",
+	"slug": "industry-section-brand",
+	"blockTypes": [
+		"core/group",
+		"core/columns",
+		"core/column"
+	],
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--accent)",
+			"text": "var(--wp--preset--color--on-accent)"
+		},
+		"elements": {
+			"heading": {
+				"color": {
+					"text": "var(--wp--preset--color--on-accent)"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--on-accent)"
+				},
+				":hover": {
+					"typography": {
+						"textDecoration": "none"
+					}
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--on-accent)",
+					"text": "var(--wp--preset--color--accent)"
+				},
+				"border": {
+					"color": "var(--wp--preset--color--on-accent)"
+				}
+			},
+			"caption": {
+				"color": {
+					"text": "var(--wp--preset--color--on-accent)"
+				}
+			}
+		},
+		"blocks": {
+			"core/navigation": {
+				"color": {
+					"text": "var(--wp--preset--color--on-accent)"
+				}
+			},
+			"core/social-links": {
+				"color": {
+					"text": "var(--wp--preset--color--on-accent)"
+				}
+			},
+			"core/site-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--on-accent)"
+						}
+					}
+				}
+			},
+			"core/post-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--on-accent)"
+						}
+					}
+				}
+			},
+			"core/quote": {
+				"color": {
+					"background": "transparent"
+				},
+				"border": {
+					"left": {
+						"color": "var(--wp--preset--color--on-accent)"
+					}
+				}
+			},
+			"core/pullquote": {
+				"border": {
+					"top": {
+						"color": "var(--wp--preset--color--on-accent)"
+					},
+					"bottom": {
+						"color": "var(--wp--preset--color--on-accent)"
+					}
+				}
+			},
+			"core/separator": {
+				"color": {
+					"text": "var(--wp--preset--color--on-accent)"
+				}
+			}
+		}
+	}
+}

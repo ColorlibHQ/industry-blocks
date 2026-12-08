@@ -6,8 +6,23 @@ generator, run it, and commit what it produces.
 ```bash
 python3 .dev/build_theme.py        # theme.json + styles/colors/* + styles/typography/*
 python3 .dev/build_patterns.py     # patterns/*.php
+python3 .dev/build_css.py          # .dev/css/*.css -> end of style.css
 node    .dev/build-fonts.mjs       # assets/fonts/*.woff2 (only when the faces change)
 ```
+
+## Adding a section or a page
+
+Drop a module in `.dev/sections/` (see `.dev/sections/README.md`): its `build()`
+is called by `build_patterns.py` after the core builders, using the helpers in
+`.dev/sectionlib.py`. No edit to `build_patterns.py` is needed.
+
+## CSS fragments
+
+A feature's CSS lives in its own `.dev/css/<feature>.css`. `build_css.py`
+concatenates them (sorted, each under a `/* --- name --- */` comment) into the
+block between `@fragments:start` and `@fragments:end` at the very end of
+`style.css`. Never edit that block by hand; running the script twice changes
+nothing, and with no fragments the block is empty.
 
 ## The order that matters
 

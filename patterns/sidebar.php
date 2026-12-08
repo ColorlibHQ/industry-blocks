@@ -13,12 +13,12 @@ defined( 'ABSPATH' ) || exit;
 ?>
 <!-- wp:group {"className":"industry-sidebar","style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group industry-sidebar"><!-- wp:group {"className":"is-style-industry-box","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group is-style-industry-box"><!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search posts","buttonText":"Search","buttonPosition":"button-inside","buttonUseIcon":true} /--></div>
+<div class="wp-block-group is-style-industry-box"><!-- wp:search {"label":"<?php echo /* translators: Label of the sidebar search form. */ esc_attr__( 'Search', 'industry' ); ?>","showLabel":false,"placeholder":"<?php echo esc_attr__( 'Search posts', 'industry' ); ?>","buttonText":"<?php echo /* translators: Label of the sidebar search button. */ esc_attr__( 'Search', 'industry' ); ?>","buttonPosition":"button-inside","buttonUseIcon":true} /--></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"is-style-industry-box","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group is-style-industry-box"><!-- wp:heading {"fontSize":"large"} -->
-<h2 class="wp-block-heading has-large-font-size">Post categories</h2>
+<h2 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Post categories', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:categories {"showPostCounts":true,"className":"industry-counts"} /--></div>
@@ -26,7 +26,7 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:group {"className":"is-style-industry-box","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group is-style-industry-box"><!-- wp:heading {"fontSize":"large"} -->
-<h2 class="wp-block-heading has-large-font-size">Recent posts</h2>
+<h2 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Recent posts', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:latest-posts {"postsToShow":4,"displayPostDate":true,"displayFeaturedImage":true,"featuredImageAlign":"left","featuredImageSizeWidth":75,"featuredImageSizeHeight":75,"className":"industry-recent"} /--></div>
@@ -34,7 +34,7 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:group {"className":"is-style-industry-box","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group is-style-industry-box"><!-- wp:heading {"fontSize":"large"} -->
-<h2 class="wp-block-heading has-large-font-size">Post archive</h2>
+<h2 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Post archive', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:archives {"showPostCounts":true,"className":"industry-counts"} /--></div>
@@ -42,7 +42,7 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:group {"className":"is-style-industry-box","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group is-style-industry-box"><!-- wp:heading {"fontSize":"large"} -->
-<h2 class="wp-block-heading has-large-font-size">Tag cloud</h2>
+<h2 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Tag cloud', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:tag-cloud {"smallestFontSize":"0.875rem","largestFontSize":"0.875rem","className":"industry-tags"} /--></div>

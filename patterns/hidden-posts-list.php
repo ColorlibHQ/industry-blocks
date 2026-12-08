@@ -29,7 +29,7 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:query-no-results -->
 <!-- wp:paragraph -->
-<p>Nothing here yet. Try a search, or start again from the home page.</p>
+<p><?php esc_html_e( 'Nothing here yet. Try a search, or start again from the home page.', 'industry' ); ?></p>
 <!-- /wp:paragraph -->
 <!-- /wp:query-no-results -->
 

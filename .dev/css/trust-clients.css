@@ -1,0 +1,191 @@
+/* ==========================================================================
+   Clients: a strip of client logos (patterns/clients-logos.php)
+
+   Every logo is an ordinary image block in one wrapping row, so an owner
+   swaps one with the image toolbar's Replace, adds one by duplicating it or
+   with the inserter, and writes the alt text, which is the logo's accessible
+   name, as for any image. Every rule here keys on an image block in the strip,
+   never on a class the owner would have to know to add. Two treatments, both
+   drawn in one quiet tone that follows all eight palettes and dark mode:
+
+   - The six sample logos (assets/images/logos/*.svg) are recognised by their
+     exact file names. The file's own pixels are moved out of the box and the
+     logo's shape is painted in the palette's `muted` through a mask.
+   - Any other image (an owner's own logo) is cut to one tone: its dark and
+     coloured parts become the ink and its white parts (the box a logo is
+     often supplied on, the letters inside a mark) drop out. The ink is then
+     blended with `difference`, so it is drawn in the opposite of the ground
+     behind it: dark grey on the pale grounds, light grey on the dark palettes
+     and in dark mode, without knowing which palette is active. A white
+     (reversed) logo drops out entirely: the strip wants each client's
+     ordinary logo, the one made for a white page.
+   ========================================================================== */
+
+/* A short title wraps to two even lines, never one word left on the second. */
+.industry-clients__title {
+	font-weight: 400;
+	text-wrap: balance;
+}
+
+/* One cell width for every logo, six to a row. A basis of a seventh of the row
+   lets six fit with room to spare and never seven; each cell then grows to a
+   sixth of the row less the gaps. The row itself is the block's own wrapping
+   flex row with its lines centred, so a last row that is not full sits in the
+   middle, whatever the number of logos. Each logo is centred in its cell. */
+.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	flex: 1 0 calc(100% / 7);
+	min-width: 0;
+	max-width: calc((100% - 5 * var(--wp--preset--spacing--40)) / 6);
+	margin: 0;
+}
+
+/* Three to a row below 1100px, two on a phone, in the same way. */
+@media (max-width: 1099px) {
+	.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image {
+		flex-basis: 25%;
+		max-width: calc((100% - 2 * var(--wp--preset--spacing--40)) / 3);
+	}
+}
+
+@media (max-width: 599px) {
+	.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image {
+		flex-basis: calc(100% / 3);
+		max-width: calc((100% - var(--wp--preset--spacing--40)) / 2);
+	}
+}
+
+/* One height for every logo. The editor's image block writes an inline
+   `height: auto` on each image, which beats `height`, so min and max hold the
+   height there too, and they clamp an image that carries its own width.
+
+   Then an owner's own logo, and any image that is not one of the six samples:
+   grey, then a steep threshold near white, so anything darker than a very
+   pale grey turns black and white stays white, softly enough to keep the
+   edges smooth. Inverted, the ink is white and the white is black, which
+   `difference` leaves as the ground itself. Four classes outrank scheme.css's
+   dimming of photographs in dark mode (`.industry-dark img:not(…):not(…)`,
+   three), which loads later. */
+.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image img {
+	display: block;
+	width: auto;
+	max-width: 100%;
+	height: 2rem;
+	min-height: 2rem;
+	max-height: 2rem;
+	object-fit: contain;
+	filter: grayscale(1) brightness(0.56) contrast(10) invert(1);
+	mix-blend-mode: difference;
+	opacity: 0.65;
+	transition: opacity 0.3s ease;
+}
+
+/* A linked logo is a 44px target: the padding adds to what can be clicked and
+   the negative margin takes the same back, so a linked logo sits exactly where
+   an unlinked one does. The focus ring follows the padding. */
+.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image > a {
+	display: block;
+	padding: 0.375rem;
+	margin: -0.375rem;
+}
+
+/* A linked logo comes up to full strength when pointed at or focused. */
+.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image a:hover img,
+.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image a:focus-visible img {
+	opacity: 1;
+}
+
+/* Every sample is drawn 40 units tall, trimmed to its ink, so one height lines
+   them up; the ratio reserves each one's width before the file arrives. */
+.industry-clients__logos img[src*="/assets/images/logos/quayholm.svg"] {
+	--industry-logo: url("assets/images/logos/quayholm.svg");
+	aspect-ratio: 182.2 / 40;
+}
+
+.industry-clients__logos img[src*="/assets/images/logos/fernmill.svg"] {
+	--industry-logo: url("assets/images/logos/fernmill.svg");
+	aspect-ratio: 135.4 / 40;
+}
+
+.industry-clients__logos img[src*="/assets/images/logos/voltmere.svg"] {
+	--industry-logo: url("assets/images/logos/voltmere.svg");
+	aspect-ratio: 152.6 / 40;
+}
+
+.industry-clients__logos img[src*="/assets/images/logos/draymoor.svg"] {
+	--industry-logo: url("assets/images/logos/draymoor.svg");
+	aspect-ratio: 163.5 / 40;
+}
+
+.industry-clients__logos img[src*="/assets/images/logos/stelhurst.svg"] {
+	--industry-logo: url("assets/images/logos/stelhurst.svg");
+	aspect-ratio: 191.4 / 40;
+}
+
+.industry-clients__logos img[src*="/assets/images/logos/kestrail.svg"] {
+	--industry-logo: url("assets/images/logos/kestrail.svg");
+	aspect-ratio: 134.4 / 40;
+}
+
+/* The six samples. A browser without masks (none current) draws them as it
+   draws an owner's logo, above. */
+@supports (mask-size: contain) or (-webkit-mask-size: contain) {
+	.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image img:is(
+		[src*="/assets/images/logos/quayholm.svg"],
+		[src*="/assets/images/logos/fernmill.svg"],
+		[src*="/assets/images/logos/voltmere.svg"],
+		[src*="/assets/images/logos/draymoor.svg"],
+		[src*="/assets/images/logos/stelhurst.svg"],
+		[src*="/assets/images/logos/kestrail.svg"]
+	) {
+		filter: none;
+		mix-blend-mode: normal;
+		opacity: 1;
+		object-position: -9999px 0;
+		background-color: var(--industry-clients-ink, var(--wp--preset--color--muted));
+		-webkit-mask: var(--industry-logo) center / contain no-repeat;
+		mask: var(--industry-logo) center / contain no-repeat;
+		/* The logo is a background colour: print it, or the strip prints blank. */
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+}
+
+.industry-clients__logos a:hover img,
+.industry-clients__logos a:focus-visible img {
+	--industry-clients-ink: var(--wp--preset--color--primary);
+}
+
+/* High-contrast modes repaint backgrounds in the page colour, which would leave
+   each sample the colour of the page behind it: draw it in the text colour. */
+@media (forced-colors: active) {
+	.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image img:is(
+		[src*="/assets/images/logos/quayholm.svg"],
+		[src*="/assets/images/logos/fernmill.svg"],
+		[src*="/assets/images/logos/voltmere.svg"],
+		[src*="/assets/images/logos/draymoor.svg"],
+		[src*="/assets/images/logos/stelhurst.svg"],
+		[src*="/assets/images/logos/kestrail.svg"]
+	) {
+		forced-color-adjust: none;
+		background-color: CanvasText;
+	}
+}
+
+/* Printing leaves the grounds out, so there is nothing to blend with: an
+   owner's logo prints in grey ink on the paper, its white parts left white. */
+@media print {
+	.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image img {
+		filter: grayscale(1) brightness(0.56) contrast(10);
+		mix-blend-mode: normal;
+		opacity: 0.6;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.industry-clients .wp-block-group.industry-clients__logos > .wp-block-image img {
+		transition: none;
+	}
+}

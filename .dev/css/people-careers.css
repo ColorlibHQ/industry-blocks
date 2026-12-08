@@ -1,0 +1,251 @@
+/* ==========================================================================
+   Careers: open roles, why work here, apprenticeships
+
+   Icons are Tabler outline masks, as everywhere else in the theme. The
+   apprenticeship checklist draws circle-check.svg straight from its rule, as
+   the hexagon does: a list item cannot carry a class of its own.
+   ========================================================================== */
+
+.industry-icon--map-pin { --industry-icon: url("assets/icons/map-pin.svg"); }
+.industry-icon--clock { --industry-icon: url("assets/icons/clock.svg"); }
+.industry-icon--coin-pound { --industry-icon: url("assets/icons/coin-pound.svg"); }
+.industry-icon--certificate { --industry-icon: url("assets/icons/certificate.svg"); }
+.industry-icon--school { --industry-icon: url("assets/icons/school.svg"); }
+.industry-icon--truck { --industry-icon: url("assets/icons/truck.svg"); }
+.industry-icon--pig-money { --industry-icon: url("assets/icons/pig-money.svg"); }
+.industry-icon--calendar-time { --industry-icon: url("assets/icons/calendar-time.svg"); }
+.industry-icon--heart-handshake { --industry-icon: url("assets/icons/heart-handshake.svg"); }
+
+/* Open roles: one bordered card per role, the words left and Apply right.
+   Hovering or tabbing into a card draws the brand edge down its leading
+   side; the edge is an inset shadow, so nothing moves. */
+.industry-careers__role {
+	padding: var(--wp--preset--spacing--40) var(--wp--preset--spacing--50);
+	border: 1px solid var(--wp--preset--color--divider);
+	background-color: var(--wp--preset--color--base);
+	transition: box-shadow 0.3s ease;
+}
+
+.industry-careers__role:hover,
+.industry-careers__role:focus-within {
+	box-shadow: inset 3px 0 0 var(--wp--preset--color--brand);
+}
+
+[dir="rtl"] .industry-careers__role:hover,
+[dir="rtl"] .industry-careers__role:focus-within {
+	box-shadow: inset -3px 0 0 var(--wp--preset--color--brand);
+}
+
+.industry-careers__role > .industry-careers__text {
+	flex: 1 1 28rem;
+	max-width: 46rem;
+}
+
+.industry-careers__role > .wp-block-buttons {
+	flex: 0 0 auto;
+}
+
+.industry-careers__text > * {
+	margin-block: 0;
+}
+
+.industry-careers__text > .industry-careers__facts {
+	row-gap: var(--wp--preset--spacing--20);
+	margin-top: var(--wp--preset--spacing--20);
+}
+
+.industry-careers__text > .industry-careers__summary {
+	margin-top: var(--wp--preset--spacing--30);
+}
+
+/* A fact that wraps keeps its icon on its first line: the icon is centred
+   on one line box (1lh), not on the whole paragraph. */
+.industry-careers__facts > .industry-careers__fact {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--wp--preset--spacing--20);
+	margin: 0;
+}
+
+.industry-careers__fact::before {
+	content: "";
+	flex: 0 0 auto;
+	width: 1.125rem;
+	height: 1.125rem;
+	margin-top: 0.18rem;
+	margin-top: calc((1lh - 1.125rem) / 2);
+	background-color: var(--wp--preset--color--primary);
+	-webkit-mask: var(--industry-icon) center / contain no-repeat;
+	mask: var(--industry-icon) center / contain no-repeat;
+}
+
+.industry-careers--roles .industry-careers__cv {
+	margin-top: var(--wp--preset--spacing--50);
+}
+
+/* No word left alone on the last line of a paragraph, a list item or a
+   heading, where supported. */
+.industry-careers p,
+.industry-careers li {
+	text-wrap: pretty;
+}
+
+.industry-careers .wp-block-heading {
+	text-wrap: balance;
+}
+
+/* Why work here: a square tile in the button's colours, edged like a button
+   so it holds on the pale ground, turning over when its benefit is hovered. */
+.industry-careers__benefit > * {
+	margin-block: 0;
+}
+
+.industry-careers__benefit > .wp-block-heading {
+	margin-top: var(--wp--preset--spacing--40);
+}
+
+.industry-careers__benefit > .wp-block-heading + p {
+	margin-top: var(--wp--preset--spacing--20);
+}
+
+.industry-careers__tile {
+	position: relative;
+	box-sizing: border-box;
+	width: 3.5rem;
+	height: 3.5rem;
+	border: 1px solid var(--wp--preset--color--accent-deep);
+	background-color: var(--wp--preset--color--accent);
+	transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.industry-careers__tile::before {
+	content: "";
+	position: absolute;
+	inset: 0.875rem;
+	background-color: var(--wp--preset--color--on-accent);
+	-webkit-mask: var(--industry-icon) center / contain no-repeat;
+	mask: var(--industry-icon) center / contain no-repeat;
+	transition: background-color 0.3s ease;
+}
+
+.industry-careers__benefit:hover .industry-careers__tile {
+	border-color: var(--wp--preset--color--on-accent);
+	background-color: var(--wp--preset--color--on-accent);
+}
+
+.industry-careers__benefit:hover .industry-careers__tile::before {
+	background-color: var(--wp--preset--color--accent);
+}
+
+/* Stacked, each benefit sits beside its tile instead of under it, and the
+   two rows close up to the same gap as the cards within them. */
+@media (max-width: 781px) {
+	.industry-careers__benefits > .wp-block-columns + .wp-block-columns {
+		margin-top: var(--wp--preset--spacing--40);
+	}
+
+	.industry-careers__benefit {
+		display: grid;
+		grid-template-columns: 3.5rem minmax(0, 1fr);
+		grid-template-rows: auto 1fr;
+		column-gap: var(--wp--preset--spacing--40);
+	}
+
+	.industry-careers__benefit > * {
+		grid-column: 2;
+	}
+
+	.industry-careers__benefit > .industry-careers__tile {
+		grid-column: 1;
+		grid-row: 1 / span 2;
+	}
+
+	.industry-careers__benefit > .wp-block-heading {
+		margin-top: 0;
+	}
+}
+
+/* Apprenticeships: the photograph on a brand rule beside the words. */
+.industry-careers--apprenticeships .wp-block-image.industry-careers__photo {
+	margin: 0;
+	border-bottom: 3px solid var(--wp--preset--color--brand);
+}
+
+.wp-block-image.industry-careers__photo img {
+	display: block;
+	width: 100%;
+}
+
+/* Stacked on a tablet the portrait would run 900px tall over the words, so
+   it becomes a landscape cut of the same photograph, face and vest in view.
+   On a phone it keeps its own shape, which is no taller than the screen.
+   Only while the image keeps the pattern's 4:5: an aspect ratio chosen in
+   the editor is left alone at every width. */
+@media (min-width: 600px) and (max-width: 781px) {
+	.wp-block-image.industry-careers__photo img[style*="aspect-ratio:4/5"] {
+		aspect-ratio: 3 / 2 !important;
+		object-position: 50% 20%;
+	}
+}
+
+.industry-careers__apprentice-text > * {
+	margin-block: 0;
+}
+
+.industry-careers__apprentice-text > .wp-block-heading {
+	margin-top: var(--wp--preset--spacing--20);
+}
+
+.industry-careers__apprentice-text > .industry-lede {
+	margin-top: var(--wp--preset--spacing--40);
+}
+
+.industry-careers__apprentice-text > .industry-lede + p {
+	margin-top: var(--wp--preset--spacing--20);
+}
+
+.industry-careers__apprentice-text > .industry-careers__checks {
+	margin-top: var(--wp--preset--spacing--40);
+}
+
+.industry-careers__apprentice-text > .wp-block-buttons {
+	margin-top: var(--wp--preset--spacing--50);
+}
+
+.industry-careers__checks {
+	padding: 0;
+	list-style: none;
+	color: var(--wp--preset--color--contrast);
+}
+
+.industry-careers__checks li {
+	position: relative;
+	padding-inline-start: 2rem;
+}
+
+.industry-careers__checks li + li {
+	margin-top: var(--wp--preset--spacing--20);
+}
+
+/* The tick is drawn on ::before, and its content is a zero-width space, not
+   "": Safari with VoiceOver stops announcing an unstyled list (list-style:
+   none) as a list unless its items show something before them. */
+.industry-careers__checks li::before {
+	content: "\200B";
+	position: absolute;
+	inset-inline-start: 0;
+	top: 0.2rem;
+	width: 1.25rem;
+	height: 1.25rem;
+	background-color: var(--wp--preset--color--primary);
+	-webkit-mask: url("assets/icons/circle-check.svg") center / contain no-repeat;
+	mask: url("assets/icons/circle-check.svg") center / contain no-repeat;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.industry-careers__role,
+	.industry-careers__tile,
+	.industry-careers__tile::before {
+		transition: none;
+	}
+}

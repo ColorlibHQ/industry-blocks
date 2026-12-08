@@ -1,0 +1,4 @@
+/* A phone number with no tel: link is printed as a span: keep the email link apart from it, as `a + a` does when both are links. */
+.industry-topbar__contacts > span + a {
+	margin-left: 1.25rem;
+}

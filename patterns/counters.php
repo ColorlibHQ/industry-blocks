@@ -20,7 +20,7 @@ defined( 'ABSPATH' ) || exit;
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"industry-counter__label","style":{"typography":{"textAlign":"center"}},"textColor":"overlay"} -->
-<p class="has-text-align-center industry-counter__label has-overlay-color has-text-color">Projects delivered</p>
+<p class="has-text-align-center industry-counter__label has-overlay-color has-text-color"><?php /* translators: Label under a counter figure, such as 640 or 1,800+. */ esc_html_e( 'Projects delivered', 'industry' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -32,7 +32,7 @@ defined( 'ABSPATH' ) || exit;
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"industry-counter__label","style":{"typography":{"textAlign":"center"}},"textColor":"overlay"} -->
-<p class="has-text-align-center industry-counter__label has-overlay-color has-text-color">Engineers and trades</p>
+<p class="has-text-align-center industry-counter__label has-overlay-color has-text-color"><?php /* translators: Label under a counter figure, such as 640 or 1,800+. */ esc_html_e( 'Engineers and trades', 'industry' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -44,7 +44,7 @@ defined( 'ABSPATH' ) || exit;
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"industry-counter__label","style":{"typography":{"textAlign":"center"}},"textColor":"overlay"} -->
-<p class="has-text-align-center industry-counter__label has-overlay-color has-text-color">Repeat clients</p>
+<p class="has-text-align-center industry-counter__label has-overlay-color has-text-color"><?php /* translators: Label under a counter figure, such as 640 or 1,800+. */ esc_html_e( 'Repeat clients', 'industry' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -56,7 +56,7 @@ defined( 'ABSPATH' ) || exit;
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"industry-counter__label","style":{"typography":{"textAlign":"center"}},"textColor":"overlay"} -->
-<p class="has-text-align-center industry-counter__label has-overlay-color has-text-color">Years on site</p>
+<p class="has-text-align-center industry-counter__label has-overlay-color has-text-color"><?php /* translators: Label under a counter figure, such as 640 or 1,800+. */ esc_html_e( 'Years on site', 'industry' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>

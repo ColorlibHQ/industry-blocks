@@ -13,18 +13,18 @@ defined( 'ABSPATH' ) || exit;
 <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained","contentSize":"620px"}} -->
 <div class="wp-block-group"><!-- wp:heading {"style":{"typography":{"textAlign":"center"}}} -->
-<h2 class="wp-block-heading has-text-align-center">Nothing on this drawing</h2>
+<h2 class="wp-block-heading has-text-align-center"><?php esc_html_e( 'Nothing on this drawing', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
-<p class="has-text-align-center">The address may be old, or the page may have been moved. Try a search, or start again from the home page.</p>
+<p class="has-text-align-center"><?php esc_html_e( 'The address may be old, or the page may have been moved. Try a search, or start again from the home page.', 'industry' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search the site","buttonText":"Search","align":"center"} /-->
+<!-- wp:search {"label":"<?php echo /* translators: Label of the search form on the page-not-found screen. */ esc_attr__( 'Search', 'industry' ); ?>","showLabel":false,"placeholder":"<?php echo esc_attr__( 'Search the site', 'industry' ); ?>","buttonText":"<?php echo /* translators: Label of the search button on the page-not-found screen. */ esc_attr__( 'Search', 'industry' ); ?>","align":"center"} /-->
 
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/' ) ); ?>">Back to the home page</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Back to the home page', 'industry' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

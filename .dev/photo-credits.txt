@@ -22,3 +22,8 @@
 14614021|Trinh Trần|https://www.pexels.com/photo/men-working-on-pv-panels-14614021/|https://images.pexels.com/photos/14614021/pexels-photo-14614021.jpeg
 16243157|Diego Ortiz|https://www.pexels.com/photo/welder-working-at-workshop-16243157/|https://images.pexels.com/photos/16243157/pexels-photo-16243157.jpeg
 10027239|Felix Rottmann|https://www.pexels.com/photo/aerial-shot-of-a-harbor-center-10027239/|https://images.pexels.com/photos/10027239/pexels-photo-10027239.jpeg
+8486897|Kindel Media|https://www.pexels.com/photo/female-engineer-with-her-arms-crossed-8486897/|https://images.pexels.com/photos/8486897/pexels-photo-8486897.jpeg
+8486965|Kindel Media|https://www.pexels.com/photo/woman-in-reflective-vest-and-white-hardhat-8486965/|https://images.pexels.com/photos/8486965/pexels-photo-8486965.jpeg
+8486933|Kindel Media|https://www.pexels.com/photo/female-engineer-in-yellow-hardhat-8486933/|https://images.pexels.com/photos/8486933/pexels-photo-8486933.jpeg
+8487397|Kindel Media|https://www.pexels.com/photo/close-up-photo-of-woman-in-reflective-vest-8487397/|https://images.pexels.com/photos/8487397/pexels-photo-8487397.jpeg
+8487402|Kindel Media|https://www.pexels.com/photo/female-engineer-in-reflective-vest-8487402/|https://images.pexels.com/photos/8487402/pexels-photo-8487402.jpeg

@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Downloads: documents in ruled rows (pattern downloads)
+
+   Each row is a grid of three: the file-type icon (drawn on the row's
+   ::before from its icon class, in the readable `primary`), the title with a
+   line and the type and size beneath it, and the button. On a phone the
+   button drops under the words. Rules between rows, as the FAQ has them.
+   ========================================================================== */
+
+.industry-icon--file-type-pdf { --industry-icon: url("assets/icons/file-type-pdf.svg"); }
+.industry-icon--file-type-zip { --industry-icon: url("assets/icons/file-type-zip.svg"); }
+
+.industry-downloads__list > .industry-downloads__item {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr) auto;
+	align-items: center;
+	gap: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
+	margin-block: 0;
+	padding-block: var(--wp--preset--spacing--40);
+	border-bottom: 1px solid var(--wp--preset--color--divider);
+}
+
+.industry-downloads__list > .industry-downloads__item:first-child {
+	border-top: 1px solid var(--wp--preset--color--divider);
+}
+
+/* The file-type icon. */
+.industry-downloads__item::before {
+	content: "";
+	align-self: start;
+	width: 2.75rem;
+	height: 2.75rem;
+	background-color: var(--wp--preset--color--primary);
+	-webkit-mask: var(--industry-icon) center / contain no-repeat;
+	mask: var(--industry-icon) center / contain no-repeat;
+}
+
+.industry-downloads .industry-downloads__item > * {
+	margin-block: 0;
+}
+
+.industry-downloads .industry-downloads__text > * {
+	margin-block: 0;
+}
+
+.industry-downloads .industry-downloads__text > * + * {
+	margin-top: 0.25rem;
+}
+
+.industry-downloads .industry-downloads__text > .industry-downloads__meta {
+	margin-top: 0.5rem;
+	color: var(--wp--preset--color--contrast);
+	font-weight: 500;
+	letter-spacing: 0.04em;
+}
+
+@media (max-width: 599px) {
+	.industry-downloads__list > .industry-downloads__item {
+		grid-template-columns: auto minmax(0, 1fr);
+	}
+
+	.industry-downloads__item::before {
+		width: 2.25rem;
+		height: 2.25rem;
+	}
+
+	.industry-downloads__item > .wp-block-buttons {
+		grid-column: 2;
+	}
+}

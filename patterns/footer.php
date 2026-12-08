@@ -15,25 +15,25 @@ defined( 'ABSPATH' ) || exit;
 <div class="wp-block-group alignfull industry-footer has-on-dark-color has-dark-background-color has-text-color has-background" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)"><!-- wp:columns {"className":"industry-footer__columns","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|60","left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns industry-footer__columns"><!-- wp:column {"width":"41.66%"} -->
 <div class="wp-block-column" style="flex-basis:41.66%"><!-- wp:heading {"className":"industry-footer__title","textColor":"overlay","fontSize":"large"} -->
-<h2 class="wp-block-heading industry-footer__title has-overlay-color has-text-color has-large-font-size">About us</h2>
+<h2 class="wp-block-heading industry-footer__title has-overlay-color has-text-color has-large-font-size"><?php esc_html_e( 'About us', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"on-dark"} -->
-<p class="has-on-dark-color has-text-color">Industry designs, builds and maintains industrial plant for manufacturers, ports, utilities and logistics firms, with engineers on call around the clock.</p>
+<p class="has-on-dark-color has-text-color"><?php esc_html_e( 'Industry designs, builds and maintains industrial plant for manufacturers, ports, utilities and logistics firms, with engineers on call around the clock.', 'industry' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"industry-footer__legal","textColor":"on-dark","fontSize":"small"} -->
-<p class="industry-footer__legal has-on-dark-color has-text-color has-small-font-size">© Industry. All rights reserved. Theme by <a href="https://colorlib.com/" rel="nofollow">Colorlib</a>.</p>
+<p class="industry-footer__legal has-on-dark-color has-text-color has-small-font-size"><?php echo wp_kses_post( sprintf( /* translators: %s: link to the theme author, Colorlib. */ __( '© Industry. All rights reserved. Theme by %s.', 'industry' ), '<a href="https://colorlib.com/" rel="nofollow">Colorlib</a>' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"width":"41.66%"} -->
 <div class="wp-block-column" style="flex-basis:41.66%"><!-- wp:heading {"className":"industry-footer__title","textColor":"overlay","fontSize":"large"} -->
-<h2 class="wp-block-heading industry-footer__title has-overlay-color has-text-color has-large-font-size">Newsletter</h2>
+<h2 class="wp-block-heading industry-footer__title has-overlay-color has-text-color has-large-font-size"><?php esc_html_e( 'Newsletter', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"on-dark"} -->
-<p class="has-on-dark-color has-text-color">Site notes and case studies from our engineers, once a month.</p>
+<p class="has-on-dark-color has-text-color"><?php esc_html_e( 'Site notes and case studies from our engineers, once a month.', 'industry' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:shortcode -->
@@ -43,11 +43,11 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:column {"width":"16.66%"} -->
 <div class="wp-block-column" style="flex-basis:16.66%"><!-- wp:heading {"className":"industry-footer__title","textColor":"overlay","fontSize":"large"} -->
-<h2 class="wp-block-heading industry-footer__title has-overlay-color has-text-color has-large-font-size">Follow us</h2>
+<h2 class="wp-block-heading industry-footer__title has-overlay-color has-text-color has-large-font-size"><?php esc_html_e( 'Follow us', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"on-dark"} -->
-<p class="has-on-dark-color has-text-color">Photos from the yard, the shop floor and the road.</p>
+<p class="has-on-dark-color has-text-color"><?php esc_html_e( 'Photos from the yard, the shop floor and the road.', 'industry' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:social-links {"size":"has-small-icon-size","className":"is-style-industry-plain","layout":{"type":"flex","justifyContent":"left","flexWrap":"wrap"}} -->

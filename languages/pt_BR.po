@@ -1,0 +1,3347 @@
+# Copyright (C) 2026 Colorlib
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Industry 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/industry\n"
+"Last-Translator: Colorlib\n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-08T22:29:25+00:00\n"
+"PO-Revision-Date: 2026-12-08 22:44+0000\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: industry\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Industry"
+msgstr "Industry"
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://colorlib.com/wp/themes/industry/"
+msgstr "https://colorlib.com/wp/themes/industry/"
+
+#. Description of the theme
+#: style.css:6
+msgid "A block theme for industrial manufacturers, engineering contractors and construction firms. Services and market sectors, a project mosaic with a lightbox, counters, client reviews beside a video, a quote request form, contact and newsletter forms that need no plugin — eight colour palettes, five type pairings, visitor dark mode and WooCommerce support. Full site editing throughout."
+msgstr "Um tema de blocos para fabricantes industriais, empresas de engenharia e construtoras. Serviços e setores atendidos, mosaico de projetos com lightbox, contadores, depoimentos de clientes ao lado de um vídeo, formulário de solicitação de orçamento e formulários de contato e de newsletter que dispensam plugins — oito paletas de cores, cinco combinações de fontes, modo escuro para o visitante e suporte ao WooCommerce. Edição completa do site em todo o tema."
+
+#. Author of the theme
+#: style.css:4
+msgid "Colorlib"
+msgstr "Colorlib"
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://colorlib.com/"
+msgstr "https://colorlib.com/"
+
+#: functions.php:71
+msgid "Eyebrow"
+msgstr "Sobretítulo"
+
+#: functions.php:74
+msgid "Bordered box"
+msgstr "Caixa com borda"
+
+#: functions.php:77
+msgid "Dark"
+msgstr "Escuro"
+
+#: functions.php:78
+msgid "Outline"
+msgstr "Contorno"
+
+#: functions.php:81
+msgid "Accent bar"
+msgstr "Barra de destaque"
+
+#: functions.php:84
+msgid "Plain icons"
+msgstr "Ícones simples"
+
+#: functions.php:132
+msgid "Video"
+msgstr "Vídeo"
+
+#: functions.php:133
+msgid "Close video"
+msgstr "Fechar vídeo"
+
+#. translators: %d: slide number.
+#: functions.php:135
+#, php-format
+msgid "Show review %d"
+msgstr "Mostrar depoimento %d"
+
+#: functions.php:136
+msgid "Client reviews"
+msgstr "Depoimentos de clientes"
+
+#: functions.php:150
+msgid "Industry: sections"
+msgstr "Industry: seções"
+
+#: functions.php:151
+msgid "Full-width sections for building pages."
+msgstr "Seções de largura total para montar páginas."
+
+#: functions.php:154
+msgid "Industry: pages"
+msgstr "Industry: páginas"
+
+#: functions.php:155
+msgid "Complete page layouts."
+msgstr "Layouts de página completos."
+
+#: inc/enquiry.php:59
+msgid "Your name"
+msgstr "Seu nome"
+
+#: inc/enquiry.php:65
+#: inc/site-details.php:288
+#: inc/site-details.php:578
+msgid "Email address"
+msgstr "Endereço de e-mail"
+
+#: inc/enquiry.php:74
+msgid "Service"
+msgstr "Serviço"
+
+#: inc/enquiry.php:78
+msgid "Choose a service"
+msgstr "Escolha um serviço"
+
+#: inc/enquiry.php:81
+msgid "Company"
+msgstr "Empresa"
+
+#: inc/enquiry.php:89
+#: inc/site-details.php:269
+#: inc/site-details.php:565
+msgid "Phone number"
+msgstr "Telefone"
+
+#: inc/enquiry.php:95
+msgid "Project details: site, scope and timing"
+msgstr "Detalhes do projeto: local, escopo e prazos"
+
+#: inc/enquiry.php:106
+msgid "Link to drawings or a specification"
+msgstr "Link para desenhos ou especificações"
+
+#. translators: Placeholder of the optional drawings link field: how a web address begins.
+#: inc/enquiry.php:110
+msgid "https://"
+msgstr "https://"
+
+#: inc/enquiry.php:111
+msgid "Optional. Paste a link to a shared folder or file; this form cannot take attachments."
+msgstr "Opcional. Cole o link de uma pasta ou de um arquivo compartilhado; este formulário não aceita anexos."
+
+#. translators: Shown by the browser when the drawings link does not start with http:// or https://.
+#: inc/enquiry.php:116
+msgid "A web address that starts with https:// or http://"
+msgstr "Um endereço web que comece com https:// ou http://"
+
+#: inc/enquiry.php:123
+msgid "Subject"
+msgstr "Assunto"
+
+#: inc/enquiry.php:128
+msgid "Message"
+msgstr "Mensagem"
+
+#: inc/enquiry.php:163
+#: patterns/features.php:23
+msgid "Planned maintenance"
+msgstr "Manutenção preventiva"
+
+#: inc/enquiry.php:164
+#: patterns/features.php:39
+#: patterns/projects-all.php:57
+msgid "Design and build"
+msgstr "Projeto e execução"
+
+#: inc/enquiry.php:165
+#: patterns/projects-all.php:49
+#: patterns/projects.php:49
+msgid "Breakdown and repair"
+msgstr "Manutenção corretiva"
+
+#: inc/enquiry.php:166
+msgid "Process piping and plant rooms"
+msgstr "Tubulação de processo e casas de máquinas"
+
+#: inc/enquiry.php:167
+msgid "Steelwork and structures"
+msgstr "Caldeiraria e estruturas metálicas"
+
+#: inc/enquiry.php:168
+msgid "Something else"
+msgstr "Outro serviço"
+
+#: inc/enquiry.php:321
+#: patterns/about-quote.php:50
+#: patterns/hero-quote.php:51
+#: patterns/quote-request.php:31
+msgid "Request free quote"
+msgstr "Pedir orçamento grátis"
+
+#: inc/enquiry.php:322
+#: patterns/contact.php:60
+msgid "Send message"
+msgstr "Enviar mensagem"
+
+#: inc/enquiry.php:323
+msgid "Subscribe"
+msgstr "Assinar"
+
+#: inc/enquiry.php:367
+msgid "Leave this field empty"
+msgstr "Deixe este campo em branco"
+
+#: inc/enquiry.php:434
+msgid "Thank you — your request is with our estimating team. An engineer will call or email within one working day."
+msgstr "Obrigado — seu pedido já está com a nossa equipe de orçamentos. Um engenheiro vai ligar ou enviar um e-mail em até um dia útil."
+
+#: inc/enquiry.php:435
+msgid "Thank you — your message is with us. We will reply by email shortly."
+msgstr "Obrigado — recebemos sua mensagem. Responderemos por e-mail em breve."
+
+#: inc/enquiry.php:436
+msgid "Thank you — you are on the list for the next newsletter."
+msgstr "Obrigado — você já está na lista da próxima newsletter."
+
+#: inc/enquiry.php:441
+msgid "Please check the form: every field marked * needs an answer."
+msgstr "Confira o formulário: todos os campos marcados com * precisam ser preenchidos."
+
+#: inc/enquiry.php:442
+msgid "That email address does not look right."
+msgstr "Esse endereço de e-mail não parece correto."
+
+#: inc/enquiry.php:443
+msgid "That link does not look right. Paste the whole web address, starting with https://, or leave the field empty."
+msgstr "Esse link não parece correto. Cole o endereço web completo, começando com https://, ou deixe o campo em branco."
+
+#: inc/enquiry.php:444
+msgid "Sorry, that could not be sent. Please call or email us instead."
+msgstr "Desculpe, não foi possível enviar. Ligue ou mande um e-mail para nós."
+
+#: inc/enquiry.php:445
+msgid "That form had been open a while and expired. Please send it again."
+msgstr "O formulário ficou aberto por muito tempo e expirou. Envie-o novamente."
+
+#. translators: %s: site name.
+#: inc/enquiry.php:674
+#, php-format
+msgid "[%s] Quote request"
+msgstr "[%s] Pedido de orçamento"
+
+#. translators: %s: site name.
+#: inc/enquiry.php:676
+#, php-format
+msgid "[%s] Website message"
+msgstr "[%s] Mensagem do site"
+
+#. translators: %s: site name.
+#: inc/enquiry.php:678
+#, php-format
+msgid "[%s] Newsletter sign-up"
+msgstr "[%s] Inscrição na newsletter"
+
+#: inc/front-page-setup.php:33
+msgid "Home"
+msgstr "Início"
+
+#: inc/front-page-setup.php:38
+#: patterns/footer-compact.php:25
+msgid "About"
+msgstr "Sobre"
+
+#: inc/front-page-setup.php:43
+#: patterns/footer-compact.php:29
+msgid "Services"
+msgstr "Serviços"
+
+#: inc/front-page-setup.php:48
+#: patterns/footer-compact.php:33
+msgid "Projects"
+msgstr "Projetos"
+
+#: inc/front-page-setup.php:53
+#: patterns/hidden-blog-banner.php:16
+msgid "Blog"
+msgstr "Blog"
+
+#: inc/front-page-setup.php:58
+#: patterns/footer-compact.php:37
+msgid "Contact"
+msgstr "Contato"
+
+#: inc/front-page-setup.php:316
+msgid "Primary"
+msgstr "Principal"
+
+#: inc/scheme.php:131
+#: inc/scheme.php:164
+msgid "Switch to dark mode"
+msgstr "Mudar para o modo escuro"
+
+#: inc/scheme.php:132
+msgid "Switch to light mode"
+msgstr "Mudar para o modo claro"
+
+#: inc/site-details-bindings.php:44
+#: inc/site-details-bindings.php:172
+#: inc/site-details-bindings.php:174
+#: inc/site-details.php:456
+#: inc/site-details.php:553
+msgid "Business details"
+msgstr "Dados da empresa"
+
+#: inc/site-details-bindings.php:175
+msgid "This block shows the business details from Settings → General, and that is where they are changed."
+msgstr "Este bloco mostra os dados da empresa definidos em Configurações → Geral, e é lá que eles são alterados."
+
+#: inc/site-details-bindings.php:176
+msgid "On the site, this block shows the business details from Settings → General, and that is where they are changed. In this version of WordPress the editor shows the text saved with the block instead."
+msgstr "No site, este bloco mostra os dados da empresa definidos em Configurações → Geral, e é lá que eles são alterados. Nesta versão do WordPress, o editor mostra em vez disso o texto salvo com o bloco."
+
+#: inc/site-details-bindings.php:177
+msgid "Edit the business details"
+msgstr "Editar os dados da empresa"
+
+#: inc/site-details.php:71
+#: patterns/locations.php:37
+msgid "Riverside Works, Dock Road"
+msgstr "Riverside Works, Dock Road"
+
+#. translators: The town in the theme's sample address.
+#: inc/site-details.php:73
+#: patterns/locations.php:33
+msgid "Hull"
+msgstr "Hull"
+
+#. translators: The country in the theme's sample address.
+#: inc/site-details.php:77
+msgid "United Kingdom"
+msgstr "Reino Unido"
+
+#: inc/site-details.php:78
+#: patterns/locations.php:45
+msgid "Monday to Friday, 7am to 6pm"
+msgstr "Segunda a sexta, das 7h às 18h"
+
+#: inc/site-details.php:275
+msgid "Phone number, linked"
+msgstr "Telefone, com link"
+
+#: inc/site-details.php:282
+msgid "Phone number, as a link address"
+msgstr "Telefone, como endereço de link"
+
+#: inc/site-details.php:294
+msgid "Email address, linked"
+msgstr "Endereço de e-mail, com link"
+
+#: inc/site-details.php:301
+msgid "Email address, as a link address"
+msgstr "Endereço de e-mail, como endereço de link"
+
+#: inc/site-details.php:307
+msgid "Phone number and email address, linked"
+msgstr "Telefone e endereço de e-mail, com link"
+
+#: inc/site-details.php:312
+msgid "Address on one line"
+msgstr "Endereço em uma linha"
+
+#: inc/site-details.php:317
+msgid "Address on two lines"
+msgstr "Endereço em duas linhas"
+
+#: inc/site-details.php:323
+msgid "Address, first line"
+msgstr "Endereço, primeira linha"
+
+#: inc/site-details.php:328
+msgid "Address, second line"
+msgstr "Endereço, segunda linha"
+
+#: inc/site-details.php:333
+#: inc/site-details.php:599
+msgid "Opening hours"
+msgstr "Horário de atendimento"
+
+#: inc/site-details.php:457
+msgid "The phone number, email address, postal address and opening hours the theme shows, and whether the home page describes the business to search engines."
+msgstr "O telefone, o endereço de e-mail, o endereço postal e o horário de atendimento que o tema exibe, e se a página inicial descreve a empresa para os mecanismos de busca."
+
+#: inc/site-details.php:504
+msgid "The business email address was not saved, because it does not look right. Everything else was saved. Check the address, type it in again and save."
+msgstr "O endereço de e-mail da empresa não foi salvo porque não parece correto. Todo o resto foi salvo. Confira o endereço, digite-o novamente e salve."
+
+#: inc/site-details.php:591
+#: inc/site-details.php:674
+msgid "Address"
+msgstr "Endereço"
+
+#: inc/site-details.php:612
+#: inc/site-details.php:698
+msgid "Search engines"
+msgstr "Mecanismos de busca"
+
+#: inc/site-details.php:624
+msgid "Shown in the header's top bar and in the contact section. Until you fill in any of these fields, the site shows the sample details written in them in grey. Once you have filled in one, only what you type is shown, and a field left empty shows nothing."
+msgstr "Exibidos na barra superior do cabeçalho e na seção de contato. Enquanto nenhum destes campos estiver preenchido, o site mostra os dados de exemplo que aparecem neles em cinza. Depois que você preencher algum deles, só o que você digitar será exibido, e um campo deixado vazio não mostra nada."
+
+#: inc/site-details.php:625
+msgid "Contact pages and customised headers built with Industry 1.0 keep the text they were built with, which you can still change in the editor. To have them show these details instead, fill in the fields below first. Then insert the contact section again and delete the old one, or reset the header in Appearance → Editor. Resetting the header undoes every change you made to it, its social links included, so note them first and add them back afterwards."
+msgstr "Páginas de contato e cabeçalhos personalizados criados com o Industry 1.0 mantêm o texto com que foram criados, que você ainda pode alterar no editor. Para que passem a mostrar estes dados, preencha primeiro os campos abaixo. Depois, insira a seção de contato novamente e exclua a antiga, ou redefina o cabeçalho em Aparência → Editor. Redefinir o cabeçalho desfaz todas as alterações feitas nele, inclusive os links das redes sociais, por isso anote-os antes e adicione-os de novo depois."
+
+#: inc/site-details.php:626
+msgid "The map in the contact section shows the demo's docks until you change it in the editor."
+msgstr "O mapa da seção de contato mostra as docas da demonstração até você alterá-lo no editor."
+
+#: inc/site-details.php:667
+msgid "Street address"
+msgstr "Rua e número"
+
+#: inc/site-details.php:668
+msgid "Town or city"
+msgstr "Cidade"
+
+#: inc/site-details.php:669
+msgid "County, state or region"
+msgstr "Condado, estado ou região"
+
+#: inc/site-details.php:670
+msgid "Postcode"
+msgstr "CEP ou código postal"
+
+#: inc/site-details.php:671
+msgid "Country"
+msgstr "País"
+
+#: inc/site-details.php:688
+msgid "Fill in only the lines you use. The contact section shows the first of them on one line and the rest on the next."
+msgstr "Preencha apenas as linhas que você usa. A seção de contato mostra a primeira delas em uma linha e as demais na linha seguinte."
+
+#: inc/site-details.php:704
+msgid "Describe the business to search engines on the home page"
+msgstr "Descrever a empresa para os mecanismos de busca na página inicial"
+
+#: inc/site-details.php:707
+msgid "Adds the site title, logo, social profiles and the details above as structured data (schema.org Organization). Only details typed in here are used, never the samples."
+msgstr "Adiciona o título do site, o logotipo, os perfis em redes sociais e os dados acima como dados estruturados (schema.org Organization). Somente os dados digitados aqui são usados, nunca os de exemplo."
+
+#. translators: %s: the name of an SEO plugin, such as Yoast SEO.
+#: inc/site-details.php:713
+#, php-format
+msgid "%s is active and describes the business itself, so the theme leaves this to it."
+msgstr "O plugin %s está ativo e já descreve a empresa por conta própria, por isso o tema deixa essa tarefa com ele."
+
+#. translators: 1: the update host, 2: the list of values sent, 3: filter name.
+#: inc/updates.php:198
+#, php-format
+msgid "Industry checks %1$s for updates twice a day and sends %2$s. No personal data and no site name is sent, and the identifier is a one-way hash. Add the %3$s filter to switch it off."
+msgstr "O Industry consulta %1$s em busca de atualizações duas vezes por dia e envia %2$s. Nenhum dado pessoal nem o nome do site são enviados, e o identificador é um hash irreversível. Adicione o filtro %3$s para desativar isso."
+
+#: patterns/about-quote.php:3
+msgctxt "Pattern title"
+msgid "About with the quote form"
+msgstr "Sobre com formulário de orçamento"
+
+#: patterns/about-quote.php:7
+msgctxt "Pattern description"
+msgid "The company's story and a button beside the quote request form on a darkened photograph of valves."
+msgstr "A história da empresa e um botão ao lado do formulário de pedido de orçamento, sobre uma fotografia escurecida de válvulas."
+
+#: patterns/about-quote.php:19
+msgid "Engineering and construction since 1984"
+msgstr "Engenharia e construção desde 1984"
+
+#: patterns/about-quote.php:23
+msgid "One contractor, <br>survey to handover"
+msgstr "Uma só empresa, <br>do levantamento à entrega"
+
+#: patterns/about-quote.php:27
+msgid "Design, fabrication, installation and maintenance under one contract."
+msgstr "Projeto, fabricação, montagem e manutenção em um único contrato."
+
+#: patterns/about-quote.php:31
+msgid "Industry began as a two-man pipe-fitting firm on the docks. Forty years on we are 640 engineers, welders, electricians and project managers working for manufacturers, ports, utilities and logistics firms. Every project is run by one engineer from the first site visit to the final sign-off, and our own fabrication shop turns drawings into steel without waiting on anyone else's schedule."
+msgstr "A Industry começou nas docas como uma pequena empresa de montagem de tubulações, com apenas dois funcionários. Quarenta anos depois, somos 640 engenheiros, soldadores, eletricistas e gerentes de projeto atendendo fabricantes, portos, concessionárias de serviços públicos e empresas de logística. Cada projeto é conduzido por um único engenheiro, da primeira visita técnica ao aceite final, e a nossa própria oficina de fabricação transforma desenhos em aço sem depender da agenda de mais ninguém."
+
+#: patterns/about-quote.php:36
+msgid "About the company"
+msgstr "Sobre a empresa"
+
+#: patterns/about-quote.php:46
+#: patterns/case-study-cta.php:26
+#: patterns/cta-brand.php:32
+#: patterns/cta-photo.php:26
+#: patterns/footer-cta.php:30
+#: patterns/header-centred.php:44
+#: patterns/header-no-top-bar.php:32
+#: patterns/hero-quote.php:47
+#: patterns/hero-split.php:31
+#: patterns/hero.php:30
+#: patterns/quote-request.php:19
+msgid "Request a quote"
+msgstr "Peça um orçamento"
+
+#: patterns/accreditations-intro.php:3
+msgctxt "Pattern title"
+msgid "Accreditations: badges beside an introduction"
+msgstr "Certificações: selos ao lado de uma introdução"
+
+#: patterns/accreditations-intro.php:7
+msgctxt "Pattern description"
+msgid "A short introduction with a button beside four credential badges on the pale ground: quality, safety, environment and insurance."
+msgstr "Uma breve introdução com um botão ao lado de quatro selos de certificação sobre o fundo claro: qualidade, segurança, meio ambiente e seguro."
+
+#: patterns/accreditations-intro.php:19
+msgid "Accreditations"
+msgstr "Certificações"
+
+#: patterns/accreditations-intro.php:23
+msgid "The certificates buyers ask for"
+msgstr "Os certificados que os compradores exigem"
+
+#: patterns/accreditations-intro.php:27
+msgid "Every system we run is certified by an accredited body and audited every year, and copies of the certificates go out with every tender we send."
+msgstr "Todos os nossos sistemas de gestão são certificados por um organismo acreditado e auditados todos os anos, e cópias dos certificados acompanham cada proposta que enviamos."
+
+#: patterns/accreditations-intro.php:32
+msgid "Ask for our certificates"
+msgstr "Peça nossos certificados"
+
+#: patterns/accreditations-intro.php:53
+#: patterns/accreditations.php:38
+msgid "Quality management"
+msgstr "Gestão da qualidade"
+
+#: patterns/accreditations-intro.php:71
+#: patterns/accreditations.php:58
+msgid "Health and safety"
+msgstr "Saúde e segurança"
+
+#: patterns/accreditations-intro.php:91
+#: patterns/accreditations.php:78
+msgid "Environmental management"
+msgstr "Gestão ambiental"
+
+#: patterns/accreditations-intro.php:105
+#: patterns/accreditations.php:136
+msgid "£10m insured"
+msgstr "Seguro de £10 mi"
+
+#: patterns/accreditations-intro.php:109
+#: patterns/accreditations.php:140
+msgid "Employers' and public liability"
+msgstr "Responsabilidade civil patronal e geral"
+
+#: patterns/accreditations.php:3
+msgctxt "Pattern title"
+msgid "Accreditations: six badges"
+msgstr "Certificações: seis selos"
+
+#: patterns/accreditations.php:7
+msgctxt "Pattern description"
+msgid "Six credential badges, each an icon in a ringed seal with the standard, what it covers and a line of detail: quality, safety, environment, a safety scheme, a trade body and insurance."
+msgstr "Seis selos de credenciais, cada um com um ícone dentro de um selo circular, a norma, o que ela abrange e uma linha de detalhes: qualidade, segurança, meio ambiente, um programa de segurança para prestadores de serviço, uma entidade do setor e seguro."
+
+#: patterns/accreditations.php:17
+msgid "Certified, audited and insured"
+msgstr "Certificados, auditados e segurados"
+
+#: patterns/accreditations.php:21
+msgid "What we are certified to, who we answer to and how we are insured."
+msgstr "As normas em que somos certificados, a quem prestamos contas e como estamos segurados."
+
+#: patterns/accreditations.php:42
+msgid "Certified since 1998 and audited every year."
+msgstr "Certificação desde 1998, com auditoria anual."
+
+#: patterns/accreditations.php:62
+msgid "Certified since 2019; every live site audited monthly."
+msgstr "Certificação desde 2019; todas as obras em andamento auditadas mensalmente."
+
+#: patterns/accreditations.php:82
+msgid "Certified since 2008; waste and energy measured on every job."
+msgstr "Certificação desde 2008; resíduos e energia medidos em todos os serviços."
+
+#: patterns/accreditations.php:96
+msgid "Prequalified"
+msgstr "Pré-qualificados"
+
+#: patterns/accreditations.php:100
+msgid "Contractor safety scheme"
+msgstr "Programa de segurança para prestadores de serviço"
+
+#: patterns/accreditations.php:104
+msgid "Assessed every year, so clients need not audit us again."
+msgstr "Avaliados todos os anos, para que os clientes não precisem nos auditar de novo."
+
+#: patterns/accreditations.php:116
+msgid "Member since 1992"
+msgstr "Membro desde 1992"
+
+#: patterns/accreditations.php:120
+msgid "Engineering trade association"
+msgstr "Associação do setor de engenharia"
+
+#: patterns/accreditations.php:124
+msgid "Bound by its code of practice and its complaints process."
+msgstr "Comprometidos com o seu código de conduta e o seu processo de reclamações."
+
+#: patterns/accreditations.php:144
+msgid "Plus £5m professional indemnity on our design work."
+msgstr "Além de £5 mi em responsabilidade civil profissional sobre os nossos projetos."
+
+#: patterns/careers-apprenticeships.php:3
+msgctxt "Pattern title"
+msgid "Careers: apprenticeships"
+msgstr "Carreiras: aprendizagem"
+
+#: patterns/careers-apprenticeships.php:7
+msgctxt "Pattern description"
+msgid "A photograph of an apprentice beside what the apprenticeship pays and teaches, a checklist and an Apply button to the contact page."
+msgstr "A fotografia de uma aprendiz ao lado do que o programa de aprendizagem paga e ensina, uma lista de itens e um botão de candidatura que leva à página de contato."
+
+#: patterns/careers-apprenticeships.php:18
+msgid "A young woman in an orange high-visibility vest, safety glasses pushed up and a yellow hard hat under her arm"
+msgstr "Uma jovem de colete laranja de alta visibilidade, com os óculos de segurança erguidos e um capacete amarelo debaixo do braço"
+
+#: patterns/careers-apprenticeships.php:25
+#: patterns/careers-benefits.php:50
+msgid "Apprenticeships"
+msgstr "Aprendizagem"
+
+#: patterns/careers-apprenticeships.php:29
+msgid "Learn a trade on the docks"
+msgstr "Aprenda uma profissão nas docas"
+
+#: patterns/careers-apprenticeships.php:33
+msgid "Four years to a qualified trade, learned on working plant rather than from a textbook."
+msgstr "Quatro anos até a qualificação profissional, aprendendo em instalações em operação, e não nos livros."
+
+#: patterns/careers-apprenticeships.php:37
+msgid "Every September we take on twelve apprentices in mechanical fitting, welding and electrical maintenance. You spend four days a week with our crews and one at college. Most of our supervisors started this way, and so did our managing director."
+msgstr "Todo mês de setembro contratamos doze aprendizes de montagem mecânica, soldagem e manutenção elétrica. Você passa quatro dias por semana com as nossas equipes e um na escola técnica. A maioria dos nossos supervisores começou assim, e a nossa diretora-geral também."
+
+#: patterns/careers-apprenticeships.php:42
+msgid "Paid from your first day, with a rise every year"
+msgstr "Remuneração desde o primeiro dia, com aumento todos os anos"
+
+#: patterns/careers-apprenticeships.php:46
+msgid "College fees, tools and workwear paid for"
+msgstr "Curso, ferramentas e uniforme pagos pela empresa"
+
+#: patterns/careers-apprenticeships.php:50
+msgid "A mentor who served the same apprenticeship here"
+msgstr "Um mentor que fez a mesma aprendizagem aqui"
+
+#: patterns/careers-apprenticeships.php:54
+msgid "A permanent job offer when you qualify"
+msgstr "Uma vaga efetiva quando você concluir a formação"
+
+#: patterns/careers-apprenticeships.php:60
+msgid "Apply for an apprenticeship"
+msgstr "Candidate-se ao programa"
+
+#: patterns/careers-benefits.php:3
+msgctxt "Pattern title"
+msgid "Careers: why work here"
+msgstr "Carreiras: por que trabalhar conosco"
+
+#: patterns/careers-benefits.php:7
+msgctxt "Pattern description"
+msgid "Six benefits in two rows of three, each under a square icon tile in the button colour."
+msgstr "Seis benefícios em duas linhas de três, cada um sob um ícone em um bloco quadrado na cor dos botões."
+
+#: patterns/careers-benefits.php:17
+msgid "Why work here"
+msgstr "Por que trabalhar conosco"
+
+#: patterns/careers-benefits.php:21
+msgid "What comes with every job here, from the shop floor to the drawing office."
+msgstr "O que acompanha todas as vagas, do chão de fábrica ao escritório de projetos."
+
+#: patterns/careers-benefits.php:34
+msgid "Training in work time"
+msgstr "Treinamento no horário de trabalho"
+
+#: patterns/careers-benefits.php:38
+msgid "Courses, tickets and renewals are paid for and booked in working hours, never on your days off."
+msgstr "Cursos, certificações e reciclagens são pagos e agendados no horário de trabalho, nunca nas suas folgas."
+
+#: patterns/careers-benefits.php:54
+msgid "Four-year apprenticeships in fitting, welding and electrical work, for school leavers and career changers alike."
+msgstr "Programas de aprendizagem de quatro anos em montagem mecânica, soldagem e elétrica, tanto para quem acabou de sair da escola quanto para quem está mudando de carreira."
+
+#: patterns/careers-benefits.php:66
+msgid "Tools and a van"
+msgstr "Ferramentas e van"
+
+#: patterns/careers-benefits.php:70
+msgid "A full tool kit when you start, and a company van for site roles, fuelled and insured."
+msgstr "Um kit completo de ferramentas desde o primeiro dia e, para quem trabalha em campo, uma van da empresa com combustível e seguro pagos."
+
+#: patterns/careers-benefits.php:84
+msgid "Pension and life cover"
+msgstr "Previdência e seguro de vida"
+
+#: patterns/careers-benefits.php:88
+msgid "We pay 6 per cent of your salary into your pension, and life cover pays four times your salary."
+msgstr "Depositamos 6 por cento do seu salário na sua previdência, e o seguro de vida paga quatro vezes o seu salário."
+
+#: patterns/careers-benefits.php:100
+msgid "Shift patterns"
+msgstr "Escalas de trabalho"
+
+#: patterns/careers-benefits.php:104
+msgid "Rotas posted eight weeks ahead, and overtime paid at time and a half, offered fairly and never assumed."
+msgstr "Escalas publicadas com oito semanas de antecedência e horas extras pagas com adicional de 50 por cento, distribuídas de forma justa e nunca dadas como certas."
+
+#: patterns/careers-benefits.php:116
+msgid "Health and time off"
+msgstr "Saúde e folgas"
+
+#: patterns/careers-benefits.php:120
+msgid "25 days' holiday plus bank holidays, a health cash plan and free eye tests."
+msgstr "25 dias de férias mais os feriados, auxílio-saúde e exames de vista gratuitos."
+
+#: patterns/careers-roles.php:3
+msgctxt "Pattern title"
+msgid "Careers: open roles"
+msgstr "Carreiras: vagas abertas"
+
+#: patterns/careers-roles.php:7
+msgctxt "Pattern description"
+msgid "Five open roles, each a bordered card with the title, where it is based, the hours and contract, the pay, one line, and an Apply button to the contact page."
+msgstr "Cinco vagas abertas, cada uma em um cartão com borda com o cargo, o local de trabalho, a jornada e o tipo de contrato, a remuneração, uma linha de descrição e um botão de candidatura que leva à página de contato."
+
+#: patterns/careers-roles.php:17
+msgid "Open roles"
+msgstr "Vagas abertas"
+
+#: patterns/careers-roles.php:21
+msgid "Every application is read by the manager you would work for."
+msgstr "Cada candidatura é lida pelo gestor com quem você vai trabalhar."
+
+#: patterns/careers-roles.php:29
+msgid "Mechanical fitter"
+msgstr "Mecânico montador"
+
+#. translators: Where an open role is based.
+#: patterns/careers-roles.php:34
+msgid "Hull and client sites"
+msgstr "Hull e instalações de clientes"
+
+#. translators: An open role's hours and contract.
+#: patterns/careers-roles.php:38
+#: patterns/careers-roles.php:102
+msgid "Full time, permanent"
+msgstr "Tempo integral, efetivo"
+
+#. translators: An open role's pay.
+#: patterns/careers-roles.php:42
+msgid "£36,000 to £40,000 a year"
+msgstr "£36.000 a £40.000 por ano"
+
+#: patterns/careers-roles.php:47
+msgid "Installing and servicing pumps, compressors and conveyors, in our workshop and on clients' sites."
+msgstr "Montagem e manutenção de bombas, compressores e transportadores, na nossa oficina e nas instalações dos clientes."
+
+#: patterns/careers-roles.php:53
+#: patterns/careers-roles.php:85
+#: patterns/careers-roles.php:117
+#: patterns/careers-roles.php:149
+#: patterns/careers-roles.php:181
+msgctxt "Button on an open role"
+msgid "Apply"
+msgstr "Candidate-se"
+
+#: patterns/careers-roles.php:61
+msgid "Coded pipe welder"
+msgstr "Soldador de tubulação qualificado"
+
+#. translators: Where an open role is based.
+#: patterns/careers-roles.php:66
+msgid "Fabrication shop, Hull"
+msgstr "Oficina de fabricação, Hull"
+
+#. translators: An open role's hours and contract.
+#: patterns/careers-roles.php:70
+msgid "Full time, days"
+msgstr "Tempo integral, turno diurno"
+
+#. translators: An open role's pay.
+#: patterns/careers-roles.php:74
+msgid "£20 to £22 an hour"
+msgstr "£20 a £22 por hora"
+
+#: patterns/careers-roles.php:79
+msgid "TIG and stick welding of carbon and stainless pipework to coded procedures, mostly in the shop."
+msgstr "Soldagem TIG e com eletrodo revestido de tubulações de aço carbono e inoxidável, conforme procedimentos qualificados, principalmente na oficina."
+
+#: patterns/careers-roles.php:93
+msgid "Electrical and instrument technician"
+msgstr "Técnico de elétrica e instrumentação"
+
+#. translators: Where an open role is based.
+#: patterns/careers-roles.php:98
+msgid "Sites across Yorkshire"
+msgstr "Obras em todo o Yorkshire"
+
+#. translators: An open role's pay.
+#: patterns/careers-roles.php:106
+msgid "£40,000 to £46,000 a year"
+msgstr "£40.000 a £46.000 por ano"
+
+#: patterns/careers-roles.php:111
+msgid "Wiring, testing and fault-finding on motors, panels and process instruments, from install to handover."
+msgstr "Cabeamento, testes e diagnóstico de falhas em motores, painéis e instrumentos de processo, da instalação à entrega."
+
+#: patterns/careers-roles.php:125
+msgid "Shift maintenance engineer"
+msgstr "Engenheiro de manutenção em turnos"
+
+#. translators: Where an open role is based.
+#: patterns/careers-roles.php:130
+msgid "Client site, East Yorkshire"
+msgstr "Instalação de cliente, East Yorkshire"
+
+#. translators: An open role's hours and contract.
+#: patterns/careers-roles.php:134
+msgid "Four on, four off, 12-hour shifts"
+msgstr "Escala 4x4, turnos de 12 horas"
+
+#. translators: An open role's pay.
+#: patterns/careers-roles.php:138
+msgid "£48,000 a year with shift allowance"
+msgstr "£48.000 por ano mais adicional de turno"
+
+#: patterns/careers-roles.php:143
+msgid "Planned and breakdown maintenance on a food factory's production lines, in a resident team of six."
+msgstr "Manutenção preventiva e corretiva nas linhas de produção de uma fábrica de alimentos, em uma equipe residente de seis pessoas."
+
+#: patterns/careers-roles.php:157
+msgid "Project engineer"
+msgstr "Engenheiro de projetos"
+
+#. translators: Where an open role is based.
+#: patterns/careers-roles.php:162
+msgid "Hull office and sites"
+msgstr "Escritório de Hull e obras"
+
+#. translators: An open role's hours and contract.
+#: patterns/careers-roles.php:166
+msgid "Full time, hybrid"
+msgstr "Tempo integral, híbrido"
+
+#. translators: An open role's pay.
+#: patterns/careers-roles.php:170
+msgid "£50,000 to £58,000 a year"
+msgstr "£50.000 a £58.000 por ano"
+
+#: patterns/careers-roles.php:175
+msgid "Running plant-room and piping jobs from survey to handover, with one site manager beside you."
+msgstr "Condução de obras de casas de máquinas e tubulação, do levantamento à entrega, com um gerente de obra ao seu lado."
+
+#. translators: %s: the email address CVs go to, as a link.
+#: patterns/careers-roles.php:188
+#, php-format
+msgid "No role that fits? Send your CV to %s and tell us what you do best."
+msgstr "Nenhuma vaga combina com você? Envie seu currículo para %s e conte o que você faz de melhor."
+
+#: patterns/case-study-banner.php:3
+msgctxt "Pattern title"
+msgid "Case study: photograph banner"
+msgstr "Estudo de caso: banner com fotografia"
+
+#: patterns/case-study-banner.php:7
+msgctxt "Pattern description"
+msgid "The project's name as the page heading on the theme's page banner, under a Case study label, with a breadcrumb back to the projects. It carries the page's h1: use it on a page set to the Page without banner template."
+msgstr "O nome do projeto como título da página no banner de página do tema, abaixo do rótulo Estudo de caso, com uma trilha de navegação de volta aos projetos. Contém o h1 da página: use-o em uma página com o modelo Página sem banner."
+
+#: patterns/case-study-banner.php:17
+msgid "Case study"
+msgstr "Estudo de caso"
+
+#: patterns/case-study-banner.php:21
+#: patterns/case-study-banner.php:34
+#: patterns/projects-all.php:57
+msgid "Biomass boiler house"
+msgstr "Casa de caldeiras a biomassa"
+
+#: patterns/case-study-banner.php:26
+#: patterns/hidden-404-banner.php:21
+#: patterns/hidden-archive-banner.php:19
+#: patterns/hidden-blog-banner.php:21
+#: patterns/hidden-page-banner.php:19
+#: patterns/hidden-search-banner.php:19
+#: patterns/hidden-single-banner.php:19
+#: patterns/page-banner-slim.php:24
+msgctxt "Breadcrumb label"
+msgid "Home"
+msgstr "Início"
+
+#: patterns/case-study-banner.php:30
+msgctxt "Breadcrumb label"
+msgid "Projects"
+msgstr "Projetos"
+
+#: patterns/case-study-cta.php:3
+msgctxt "Pattern title"
+msgid "Case study: request a quote"
+msgstr "Estudo de caso: pedido de orçamento"
+
+#: patterns/case-study-cta.php:7
+msgctxt "Pattern description"
+msgid "A heading, a line and a request-a-quote button over a darkened photograph of a foundry, with the phone number beneath."
+msgstr "Um título, uma linha de texto e um botão de pedido de orçamento sobre a fotografia escurecida de uma fundição, com o telefone logo abaixo."
+
+#: patterns/case-study-cta.php:17
+msgid "Planning a boiler house, a plant room or a new line?"
+msgstr "Planejando uma casa de caldeiras, uma casa de máquinas ou uma nova linha?"
+
+#: patterns/case-study-cta.php:21
+msgid "Tell us what the job is, where it is and when it needs to be done. An engineer will call you back within one working day to talk it through."
+msgstr "Conte-nos qual é o serviço, onde fica e quando precisa ser feito. Um engenheiro retornará o contato em até um dia útil para conversar com você sobre os detalhes."
+
+#. translators: %s: the office phone number, as a link.
+#: patterns/case-study-cta.php:31
+#, php-format
+msgid "Or call us on %s."
+msgstr "Ou ligue para %s."
+
+#: patterns/case-study-gallery.php:3
+msgctxt "Pattern title"
+msgid "Case study: photograph gallery"
+msgstr "Estudo de caso: galeria de fotografias"
+
+#: patterns/case-study-gallery.php:7
+msgctxt "Pattern description"
+msgid "Three captioned photographs from the job, the project's own among them, that enlarge on click, as the projects mosaic does."
+msgstr "Três fotografias da obra com legenda, entre elas a do próprio projeto, que se ampliam ao clicar, como no mosaico de projetos."
+
+#: patterns/case-study-gallery.php:17
+msgid "On site"
+msgstr "Na obra"
+
+#: patterns/case-study-gallery.php:21
+msgid "From our fabrication shop on the docks to the finished plant room."
+msgstr "Da nossa oficina de fabricação nas docas à casa de máquinas concluída."
+
+#: patterns/case-study-gallery.php:28
+msgid "A welder in an orange mask working on a steel drum, blue smoke rising beside him"
+msgstr "Um soldador de máscara laranja trabalhando em um tambor de aço, com fumaça azulada subindo ao lado dele"
+
+#: patterns/case-study-gallery.php:28
+msgctxt "Case study gallery caption"
+msgid "Fabrication"
+msgstr "Fabricação"
+
+#: patterns/case-study-gallery.php:28
+msgid "Flue sections, welded in our shop"
+msgstr "Seções da chaminé, soldadas na nossa oficina"
+
+#: patterns/case-study-gallery.php:34
+#: patterns/projects-all.php:57
+msgid "A blue steel boiler house under construction beside a green field"
+msgstr "Uma casa de caldeiras de aço azul em construção ao lado de um campo verde"
+
+#: patterns/case-study-gallery.php:34
+msgctxt "Case study gallery caption"
+msgid "Steelwork"
+msgstr "Estrutura metálica"
+
+#: patterns/case-study-gallery.php:34
+msgid "The boiler house frame going up"
+msgstr "A estrutura da casa de caldeiras sendo erguida"
+
+#: patterns/case-study-gallery.php:40
+#: patterns/sectors-all.php:30
+#: patterns/sectors.php:29
+msgid "Blue pumps in a row along a pump-house floor, with yellow-lagged pipes overhead"
+msgstr "Bombas azuis enfileiradas no piso de uma casa de bombas, com tubulações de isolamento amarelo no alto"
+
+#: patterns/case-study-gallery.php:40
+msgctxt "Case study gallery caption"
+msgid "Plant room"
+msgstr "Casa de máquinas"
+
+#: patterns/case-study-gallery.php:40
+msgid "Pumps and lagged heat mains"
+msgstr "Bombas e redes de calor com isolamento térmico"
+
+#: patterns/case-study-quote.php:3
+msgctxt "Pattern title"
+msgid "Case study: client quote"
+msgstr "Estudo de caso: depoimento do cliente"
+
+#: patterns/case-study-quote.php:7
+msgctxt "Pattern description"
+msgid "One client's words about the job, large and centred under a quote mark, with their name and role."
+msgstr "As palavras de um cliente sobre a obra, em letras grandes e centralizadas sob um sinal de aspas, com o nome e o cargo."
+
+#: patterns/case-study-quote.php:18
+msgid "We gave them a field and a planning consent, and less than a year later both factories were running on our heat. I had one engineer to call, a report every Friday and no surprises, and the boiler house was handed over two weeks early."
+msgstr "Entregamos a eles um terreno vazio e uma licença de construção e, menos de um ano depois, as duas fábricas já funcionavam com o nosso calor. Eu tinha um único engenheiro para quem ligar, um relatório toda sexta-feira e nenhuma surpresa, e a casa de caldeiras foi entregue duas semanas antes do prazo."
+
+#: patterns/case-study-quote.php:19
+#: patterns/feedback-light.php:94
+#: patterns/feedback.php:94
+msgid "Project director, energy developer"
+msgstr "Diretor de projetos, empresa de energia"
+
+#: patterns/case-study-results.php:3
+msgctxt "Pattern title"
+msgid "Case study: three result figures"
+msgstr "Estudo de caso: três resultados em números"
+
+#: patterns/case-study-results.php:7
+msgctxt "Pattern description"
+msgid "Three large figures from the job, each under a brand-colour rule with a line that explains it, on the dark ground."
+msgstr "Três números grandes da obra, cada um sob um traço na cor da marca e com uma linha que o explica, sobre o fundo escuro."
+
+#. translators: Label under a result figure, such as 9 MW or 2 weeks.
+#: patterns/case-study-results.php:23
+msgid "Of heat from one boiler, for both factories"
+msgstr "De calor de uma única caldeira, para as duas fábricas"
+
+#. translators: A result figure: a length of time.
+#: patterns/case-study-results.php:31
+msgid "2 weeks"
+msgstr "2 semanas"
+
+#. translators: Label under a result figure, such as 9 MW or 2 weeks.
+#: patterns/case-study-results.php:35
+msgid "Ahead of a 46-week programme"
+msgstr "Antes do prazo, em um cronograma de 46 semanas"
+
+#. translators: Label under a result figure, such as 9 MW or 2 weeks.
+#: patterns/case-study-results.php:47
+msgid "Lost-time incidents in 61,000 hours on site"
+msgstr "Acidentes com afastamento em 61.000 horas de obra"
+
+#: patterns/case-study-story.php:3
+msgctxt "Pattern title"
+msgid "Case study: brief, work and result"
+msgstr "Estudo de caso: demanda, trabalho e resultado"
+
+#: patterns/case-study-story.php:7
+msgctxt "Pattern description"
+msgid "Three rows on the pale ground, each a heading beside its copy: the brief, what we did (with a list of the work) and the result."
+msgstr "Três linhas sobre o fundo claro, cada uma com um título ao lado do texto: a demanda, o que fizemos (com uma lista dos trabalhos) e o resultado."
+
+#: patterns/case-study-story.php:19
+msgid "The brief"
+msgstr "A demanda"
+
+#: patterns/case-study-story.php:26
+msgid "Replace two factories' ageing gas boilers with one biomass plant that could be built beside a working site, run through the night without an operator and be supplying heat before the first cold month of the year."
+msgstr "Substituir as caldeiras a gás antigas de duas fábricas por uma única planta a biomassa que pudesse ser construída ao lado de uma instalação em operação, funcionar a noite toda sem operador e já fornecer calor antes do primeiro mês frio do ano."
+
+#: patterns/case-study-story.php:30
+msgid "The site was a sloping field with a drainage ditch along one side and a busy road along another, and neither factory could lose heat while its old boilers were switched off."
+msgstr "O terreno era um campo em declive, com uma vala de drenagem de um lado e uma estrada movimentada do outro, e nenhuma das fábricas podia ficar sem calor enquanto suas caldeiras antigas eram desligadas."
+
+#: patterns/case-study-story.php:39
+msgid "What we did"
+msgstr "O que fizemos"
+
+#: patterns/case-study-story.php:46
+msgid "Our engineers designed the building around the boiler maker's layout, and our fabrication shop on the docks made the steel frame, the fuel-store walls and the flue in the order they would go up."
+msgstr "Nossos engenheiros projetaram o edifício em torno do layout do fabricante da caldeira, e a nossa oficina de fabricação nas docas produziu a estrutura metálica, as paredes do depósito de combustível e a chaminé na mesma ordem em que seriam montadas."
+
+#: patterns/case-study-story.php:51
+msgid "Designed the foundations, the building and its steel frame in-house"
+msgstr "Projetamos internamente as fundações, o edifício e a sua estrutura metálica"
+
+#: patterns/case-study-story.php:55
+msgid "Fabricated 310 tonnes of steelwork and the 32-metre flue in our own shop"
+msgstr "Fabricamos na nossa própria oficina 310 toneladas de estrutura metálica e a chaminé de 32 metros"
+
+#: patterns/case-study-story.php:59
+msgid "Installed the 9 MW boiler, the moving-floor fuel store and the ash handling"
+msgstr "Montamos a caldeira de 9 MW, o depósito de combustível com piso móvel e o sistema de manuseio de cinzas"
+
+#: patterns/case-study-story.php:63
+msgid "Laid 1.6 km of pre-insulated heat main to both factories"
+msgstr "Assentamos 1,6 km de rede de calor pré-isolada até as duas fábricas"
+
+#: patterns/case-study-story.php:67
+msgid "Commissioned the plant and trained the client's operators"
+msgstr "Fizemos o comissionamento da planta e treinamos os operadores do cliente"
+
+#: patterns/case-study-story.php:77
+msgid "The result"
+msgstr "O resultado"
+
+#: patterns/case-study-story.php:84
+msgid "The boiler house was handed over in week 44 of a 46-week programme. Both factories changed over to biomass heat on the same weekend, one after the other, without losing a shift."
+msgstr "A casa de caldeiras foi entregue na semana 44 de um cronograma de 46 semanas. As duas fábricas passaram a usar o calor da biomassa no mesmo fim de semana, uma depois da outra, sem perder um turno sequer."
+
+#: patterns/case-study-story.php:88
+msgid "The plant burns around 14,000 tonnes of locally grown wood chip a year, and our maintenance team has looked after it since the day it was handed over."
+msgstr "A planta queima cerca de 14.000 toneladas por ano de cavaco de madeira produzido na região, e a nossa equipe de manutenção cuida dela desde o dia da entrega."
+
+#: patterns/case-study-summary.php:3
+msgctxt "Pattern title"
+msgid "Case study: summary and key facts"
+msgstr "Estudo de caso: resumo e dados principais"
+
+#: patterns/case-study-summary.php:7
+msgctxt "Pattern description"
+msgid "The project in a few paragraphs beside a panel of key facts: client, sector, location, duration, contract value and scope."
+msgstr "O projeto em poucos parágrafos ao lado de um painel de dados principais: cliente, setor, local, duração, valor do contrato e escopo."
+
+#: patterns/case-study-summary.php:19
+msgid "Design and build for a renewable heat developer"
+msgstr "Projeto e execução para uma empresa de energia térmica renovável"
+
+#: patterns/case-study-summary.php:23
+msgid "Heat for two factories, from a green field in 44 weeks"
+msgstr "Calor para duas fábricas, de um terreno vazio à operação em 44 semanas"
+
+#: patterns/case-study-summary.php:27
+msgid "A 9 MW wood-chip boiler house, its fuel store and a buried heat main, designed and built under one contract and handed over two weeks early."
+msgstr "Uma casa de caldeiras a cavaco de madeira de 9 MW, com depósito de combustível e rede de calor enterrada, projetada e construída em um único contrato e entregue duas semanas antes do prazo."
+
+#: patterns/case-study-summary.php:31
+msgid "The client had planning consent for a boiler house on a field beside two food factories in the East Riding, and a contract to heat both of them from the following October. We took the job from the first soil survey to the last heat meter: the design, the steel frame, the boiler and its fuel handling, the heat main and the controls that let the plant run through the night on its own."
+msgstr "O cliente tinha licença para construir uma casa de caldeiras em um terreno ao lado de duas fábricas de alimentos no East Riding, e um contrato para aquecer as duas a partir de outubro do ano seguinte. Assumimos a obra da primeira sondagem do solo até o último medidor de calor: o projeto, a estrutura metálica, a caldeira e o seu sistema de alimentação de combustível, a rede de calor e os controles que permitem que a planta funcione sozinha durante a noite."
+
+#: patterns/case-study-summary.php:35
+msgid "One engineer ran it from start to finish, so the client's project director always had one person to call."
+msgstr "Um único engenheiro conduziu a obra do início ao fim, e assim o diretor de projetos do cliente sempre tinha uma só pessoa para quem ligar."
+
+#: patterns/case-study-summary.php:43
+msgid "Key facts"
+msgstr "Dados principais"
+
+#: patterns/case-study-summary.php:48
+msgctxt "Case study fact label"
+msgid "Client"
+msgstr "Cliente"
+
+#: patterns/case-study-summary.php:48
+msgid "Renewable heat developer"
+msgstr "Empresa de energia térmica renovável"
+
+#: patterns/case-study-summary.php:52
+msgctxt "Case study fact label"
+msgid "Sector"
+msgstr "Setor"
+
+#: patterns/case-study-summary.php:52
+#: patterns/sectors-all.php:100
+msgid "Energy and renewables"
+msgstr "Energia e renováveis"
+
+#: patterns/case-study-summary.php:56
+msgctxt "Case study fact label"
+msgid "Location"
+msgstr "Local"
+
+#: patterns/case-study-summary.php:56
+msgid "East Riding of Yorkshire"
+msgstr "East Riding of Yorkshire"
+
+#: patterns/case-study-summary.php:60
+msgctxt "Case study fact label"
+msgid "Duration"
+msgstr "Duração"
+
+#: patterns/case-study-summary.php:60
+msgid "44 weeks, two ahead of programme"
+msgstr "44 semanas, duas antes do prazo"
+
+#: patterns/case-study-summary.php:64
+msgctxt "Case study fact label"
+msgid "Contract value"
+msgstr "Valor do contrato"
+
+#: patterns/case-study-summary.php:64
+msgid "£6.8 million"
+msgstr "£6,8 milhões"
+
+#: patterns/case-study-summary.php:68
+msgctxt "Case study fact label"
+msgid "Scope"
+msgstr "Escopo"
+
+#: patterns/case-study-summary.php:68
+msgid "Design, steelwork, boiler and fuel store, heat main and controls"
+msgstr "Projeto, estrutura metálica, caldeira e depósito de combustível, rede de calor e controles"
+
+#: patterns/clients-logos.php:3
+msgctxt "Pattern title"
+msgid "Clients: logo strip"
+msgstr "Clientes: faixa de logotipos"
+
+#: patterns/clients-logos.php:7
+msgctxt "Pattern description"
+msgid "Six client logos under a one-line title, on the pale ground. Keep as many as you like: a short last row stays centred. Replace the samples with your clients' logos as PNGs on a transparent or pure white background; every logo is drawn in one quiet tone that follows the palette and dark mode."
+msgstr "Seis logotipos de clientes sob um título de uma linha, sobre o fundo claro. Mantenha quantos quiser: uma última linha incompleta fica centralizada. Substitua os exemplos pelos logotipos dos seus clientes em PNG, com fundo transparente ou branco puro; todos os logotipos são exibidos em um único tom discreto que acompanha a paleta e o modo escuro."
+
+#: patterns/clients-logos.php:17
+msgid "Some of the 320 clients who keep coming back"
+msgstr "Alguns dos 320 clientes que sempre voltam"
+
+#: patterns/contact.php:3
+msgctxt "Pattern title"
+msgid "Contact: map, details and form"
+msgstr "Contato: mapa, dados e formulário"
+
+#: patterns/contact.php:7
+msgctxt "Pattern description"
+msgid "A map across the width, then the address, phone and email beside the message form."
+msgstr "Um mapa em toda a largura e, abaixo, o endereço, o telefone e o e-mail ao lado do formulário de mensagem."
+
+#: patterns/contact.php:16
+msgid "Map of the docks around our works"
+msgstr "Mapa das docas ao redor das nossas instalações"
+
+#: patterns/contact.php:26
+msgctxt "Block name"
+msgid "Address"
+msgstr "Endereço"
+
+#: patterns/contact.php:27
+msgctxt "Block name"
+msgid "Address, first line"
+msgstr "Endereço, primeira linha"
+
+#: patterns/contact.php:31
+msgctxt "Block name"
+msgid "Address, second line"
+msgstr "Endereço, segunda linha"
+
+#: patterns/contact.php:36
+msgctxt "Block name"
+msgid "Phone"
+msgstr "Telefone"
+
+#: patterns/contact.php:37
+msgctxt "Block name"
+msgid "Phone number"
+msgstr "Número de telefone"
+
+#: patterns/contact.php:41
+msgctxt "Block name"
+msgid "Opening hours"
+msgstr "Horário de atendimento"
+
+#: patterns/contact.php:46
+msgctxt "Block name"
+msgid "Email"
+msgstr "E-mail"
+
+#: patterns/contact.php:47
+msgctxt "Block name"
+msgid "Email address"
+msgstr "Endereço de e-mail"
+
+#: patterns/contact.php:51
+msgctxt "Block name"
+msgid "Breakdown note"
+msgstr "Aviso de emergência"
+
+#: patterns/contact.php:52
+#: patterns/locations.php:45
+msgid "Breakdowns: call any time, day or night"
+msgstr "Emergências: ligue a qualquer hora, dia e noite"
+
+#: patterns/counters.php:3
+msgctxt "Pattern title"
+msgid "Counters on a photograph"
+msgstr "Contadores sobre fotografia"
+
+#: patterns/counters.php:7
+msgctxt "Pattern description"
+msgid "Four figures in ringed brand-colour discs over a darkened warehouse; they count up when scrolled into view."
+msgstr "Quatro números em discos com anel na cor da marca sobre um armazém escurecido; a contagem começa quando eles aparecem na tela."
+
+#. translators: Label under a counter figure, such as 640 or 1,800+.
+#: patterns/counters.php:23
+msgid "Projects delivered"
+msgstr "Projetos entregues"
+
+#. translators: Label under a counter figure, such as 640 or 1,800+.
+#: patterns/counters.php:35
+msgid "Engineers and trades"
+msgstr "Engenheiros e técnicos"
+
+#. translators: Label under a counter figure, such as 640 or 1,800+.
+#: patterns/counters.php:47
+msgid "Repeat clients"
+msgstr "Clientes recorrentes"
+
+#. translators: Label under a counter figure, such as 640 or 1,800+.
+#: patterns/counters.php:59
+msgid "Years on site"
+msgstr "Anos em campo"
+
+#: patterns/cta-brand.php:3
+msgctxt "Pattern title"
+msgid "CTA: brand band"
+msgstr "CTA: faixa da marca"
+
+#: patterns/cta-brand.php:7
+msgctxt "Pattern description"
+msgid "A band in the brand colour with a headline, a quote button and the breakdown phone line, edged with a strip of hazard stripes."
+msgstr "Uma faixa na cor da marca com um título, um botão de orçamento e a linha de emergência, arrematada por uma tira de listras de advertência."
+
+#: patterns/cta-brand.php:19
+msgid "Planning a shutdown, a new line or a repair?"
+msgstr "Planejando uma parada, uma nova linha ou um reparo?"
+
+#: patterns/cta-brand.php:23
+msgid "Tell us about the job and an engineer will call you back within one working day."
+msgstr "Conte-nos sobre o serviço e um engenheiro retornará o contato em até um dia útil."
+
+#. translators: %s: the phone number, as a link.
+#: patterns/cta-brand.php:37
+#, php-format
+msgid "Breakdown? Call %s, day or night."
+msgstr "Emergência? Ligue para %s, dia e noite."
+
+#: patterns/cta-photo.php:3
+msgctxt "Pattern title"
+msgid "CTA: photograph"
+msgstr "CTA: fotografia"
+
+#: patterns/cta-photo.php:7
+msgctxt "Pattern description"
+msgid "A headline, a line of copy and two buttons, centred on the darkened foundry."
+msgstr "Um título, uma linha de texto e dois botões, centralizados sobre a fundição escurecida."
+
+#: patterns/cta-photo.php:17
+msgid "Have a project on the drawing board?"
+msgstr "Tem um projeto na prancheta?"
+
+#: patterns/cta-photo.php:21
+msgid "Send us the drawings, or a few lines about the site. An engineer will visit, measure up and come back with a fixed price."
+msgstr "Envie-nos os desenhos ou algumas linhas sobre o local. Um engenheiro fará uma visita, tirará as medidas e voltará com um preço fechado."
+
+#: patterns/cta-photo.php:30
+msgid "Talk to an engineer"
+msgstr "Fale com um engenheiro"
+
+#: patterns/downloads.php:3
+msgctxt "Pattern title"
+msgid "Downloads: five documents"
+msgstr "Downloads: cinco documentos"
+
+#: patterns/downloads.php:7
+msgctxt "Pattern description"
+msgid "Five documents in ruled rows, each with a file-type icon, its size and a button that asks for a copy through the contact form."
+msgstr "Cinco documentos em linhas separadas por fios, cada um com um ícone do tipo de arquivo, o tamanho e um botão que pede uma cópia pelo formulário de contato."
+
+#: patterns/downloads.php:17
+msgid "Documents for your tender pack"
+msgstr "Documentos para o seu processo de contratação"
+
+#: patterns/downloads.php:21
+msgid "Ask for any of these and we will email it the same working day."
+msgstr "Peça qualquer um deles e enviaremos por e-mail no mesmo dia útil."
+
+#: patterns/downloads.php:29
+msgid "Company brochure"
+msgstr "Apresentação institucional"
+
+#: patterns/downloads.php:33
+msgid "Who we are, the sectors we build for and a dozen recent projects, in 24 pages."
+msgstr "Quem somos, os setores que atendemos e uma dúzia de projetos recentes, em 24 páginas."
+
+#. translators: File type and size of a downloadable document.
+#: patterns/downloads.php:37
+msgid "PDF, 4.8 MB"
+msgstr "PDF, 4,8 MB"
+
+#: patterns/downloads.php:43
+#: patterns/downloads.php:65
+#: patterns/downloads.php:87
+#: patterns/downloads.php:109
+#: patterns/downloads.php:131
+msgid "Request a copy"
+msgstr "Peça uma cópia"
+
+#: patterns/downloads.php:51
+msgid "Capability statement"
+msgstr "Perfil técnico da empresa"
+
+#: patterns/downloads.php:55
+msgid "Two pages for a tender file: services, capacity, plant, insurance and key people."
+msgstr "Duas páginas para o processo de contratação: serviços, capacidade, equipamentos, seguros e equipe-chave."
+
+#. translators: File type and size of a downloadable document.
+#: patterns/downloads.php:59
+msgid "PDF, 1.2 MB"
+msgstr "PDF, 1,2 MB"
+
+#: patterns/downloads.php:73
+msgid "Health and safety policy"
+msgstr "Política de saúde e segurança"
+
+#: patterns/downloads.php:77
+msgid "Our signed policy statement, how we organise safety on site, and five years of accident figures."
+msgstr "A nossa declaração de política assinada, como organizamos a segurança nas obras e os números de acidentes dos últimos cinco anos."
+
+#. translators: File type and size of a downloadable document.
+#: patterns/downloads.php:81
+msgid "PDF, 860 KB"
+msgstr "PDF, 860 KB"
+
+#: patterns/downloads.php:95
+msgid "Quality certificates"
+msgstr "Certificados de qualidade"
+
+#: patterns/downloads.php:99
+msgid "Current ISO 9001, ISO 14001 and ISO 45001 certificates, with our steelwork and welding approvals."
+msgstr "Certificados ISO 9001, ISO 14001 e ISO 45001 vigentes, com as nossas qualificações em estruturas metálicas e soldagem."
+
+#. translators: File type and size of a downloadable document.
+#: patterns/downloads.php:103
+msgid "ZIP, 3.1 MB"
+msgstr "ZIP, 3,1 MB"
+
+#: patterns/downloads.php:117
+msgid "Sample method statement"
+msgstr "Exemplo de procedimento executivo"
+
+#: patterns/downloads.php:121
+msgid "A real method statement from a pump replacement, names removed, to show how we plan work."
+msgstr "Um procedimento executivo real de uma substituição de bomba, sem os nomes, para mostrar como planejamos o trabalho."
+
+#. translators: File type and size of a downloadable document.
+#: patterns/downloads.php:125
+msgid "PDF, 1.6 MB"
+msgstr "PDF, 1,6 MB"
+
+#: patterns/faq-centred.php:3
+msgctxt "Pattern title"
+msgid "FAQ: questions in one column"
+msgstr "FAQ: perguntas em uma coluna"
+
+#: patterns/faq-centred.php:7
+msgctxt "Pattern description"
+msgid "Seven questions a client asks before hiring a contractor, each opening in place under a centred heading, with a line to the contact page beneath."
+msgstr "Sete perguntas que um cliente faz antes de contratar uma empresa, cada uma se abrindo no próprio lugar, sob um título centralizado, com uma linha para a página de contato logo abaixo."
+
+#: patterns/faq-centred.php:17
+msgid "Questions we are asked most"
+msgstr "As perguntas mais frequentes"
+
+#: patterns/faq-centred.php:21
+msgid "Straight answers for plant managers, buyers and project directors."
+msgstr "Respostas diretas para gerentes de planta, compradores e diretores de projeto."
+
+#: patterns/faq-centred.php:27
+#: patterns/faq-split.php:45
+msgid "How quickly can you get an engineer to site?"
+msgstr "Em quanto tempo vocês conseguem levar um engenheiro até o local?"
+
+#: patterns/faq-centred.php:28
+#: patterns/faq-split.php:46
+msgid "Breakdown calls are answered by an engineer, not a call centre, day and night, and most sites in the North of England see one of our vans within four hours. Planned work is booked in within ten working days of an order."
+msgstr "As chamadas de emergência são atendidas por um engenheiro, e não por uma central de atendimento, dia e noite, e a maioria das instalações no Norte da Inglaterra recebe uma das nossas vans em até quatro horas. Os serviços programados são agendados em até dez dias úteis após o pedido."
+
+#: patterns/faq-centred.php:33
+#: patterns/faq-split.php:51
+msgid "What insurance and accreditations do you hold?"
+msgstr "Quais seguros e certificações vocês têm?"
+
+#: patterns/faq-centred.php:34
+#: patterns/faq-split.php:52
+msgid "We carry £10 million employer's and public liability cover and £5 million professional indemnity. Our management systems are certified to ISO 9001, ISO 14001 and ISO 45001, our structural steelwork to BS EN 1090 execution class 2, and our welders are qualified to BS EN ISO 9606. We send copies with every tender."
+msgstr "Temos £10 milhões de cobertura de responsabilidade civil patronal e geral e £5 milhões de responsabilidade civil profissional. Nossos sistemas de gestão são certificados pelas normas ISO 9001, ISO 14001 e ISO 45001, nossas estruturas metálicas pela BS EN 1090, classe de execução 2, e nossos soldadores são qualificados conforme a BS EN ISO 9606. Enviamos cópias com todas as propostas."
+
+#: patterns/faq-centred.php:39
+#: patterns/faq-split.php:57
+msgid "Can you work on a live site or during a shutdown?"
+msgstr "Vocês trabalham em instalações em operação ou durante uma parada?"
+
+#: patterns/faq-centred.php:40
+#: patterns/faq-split.php:58
+msgid "Most of our work happens around running plant. We plan to your production calendar, work nights, weekends and bank holidays, and follow your permit-to-work system. For a planned shutdown we book crews, cranes and spares weeks ahead and agree an hour-by-hour plan with your engineers."
+msgstr "A maior parte do nosso trabalho acontece com a planta em funcionamento. Planejamos de acordo com o seu calendário de produção, trabalhamos à noite, nos fins de semana e nos feriados e seguimos o seu sistema de permissão de trabalho. Para uma parada programada, reservamos equipes, guindastes e peças de reposição com semanas de antecedência e combinamos um plano hora a hora com os seus engenheiros."
+
+#: patterns/faq-centred.php:45
+#: patterns/faq-split.php:63
+msgid "What warranty do you give?"
+msgstr "Que garantia vocês oferecem?"
+
+#: patterns/faq-centred.php:46
+#: patterns/faq-split.php:64
+msgid "Twelve months on our workmanship from the day of handover, and the manufacturer's warranty on any equipment we supply, which we claim on your behalf. Design and build projects carry a twelve-month defects period, with a free inspection visit before it ends."
+msgstr "Doze meses sobre a nossa mão de obra a partir do dia da entrega, além da garantia do fabricante para todos os equipamentos que fornecemos, que acionamos em seu nome. As obras de projeto e execução têm um período de doze meses para correção de defeitos, com uma visita de inspeção gratuita antes do seu término."
+
+#: patterns/faq-centred.php:51
+#: patterns/faq-split.php:69
+msgid "Who takes responsibility for the design?"
+msgstr "Quem assume a responsabilidade pelo projeto?"
+
+#: patterns/faq-centred.php:52
+#: patterns/faq-split.php:70
+msgid "When we design it, we do: a chartered engineer signs off every calculation and drawing, and our professional indemnity insurance stands behind them. When your consultant designs it, we build to their drawings and tell you before fabrication if anything will not work. Under CDM 2015 we can act as principal designer, principal contractor or both."
+msgstr "Quando o projeto é nosso, a responsabilidade é nossa: um engenheiro habilitado aprova cada cálculo e cada desenho, e o nosso seguro de responsabilidade civil profissional dá cobertura a eles. Quando o projeto é do seu consultor, executamos conforme os desenhos dele e avisamos você antes da fabricação se algo não for funcionar. Pelo regulamento CDM 2015, podemos atuar como projetista principal, contratada principal ou ambos."
+
+#: patterns/faq-centred.php:57
+#: patterns/faq-split.php:75
+msgid "Which areas do you cover?"
+msgstr "Quais regiões vocês atendem?"
+
+#: patterns/faq-centred.php:58
+#: patterns/faq-split.php:76
+msgid "Day-to-day work across the North of England and the Midlands, from our works in Hull, our depot in Middlesbrough and our office in Leeds. For projects and planned shutdowns we work anywhere in the UK."
+msgstr "Serviços do dia a dia em todo o Norte da Inglaterra e nas Midlands, a partir das nossas oficinas em Hull, da nossa base em Middlesbrough e do nosso escritório em Leeds. Para projetos e paradas programadas, trabalhamos em qualquer lugar do Reino Unido."
+
+#: patterns/faq-centred.php:63
+#: patterns/faq-split.php:81
+msgid "How do you price a job?"
+msgstr "Como vocês fazem o orçamento de um serviço?"
+
+#: patterns/faq-centred.php:64
+#: patterns/faq-split.php:82
+msgid "After a site survey you get a fixed price for defined work, broken down into labour, materials and plant hire so you can see where the money goes. Breakdowns and small works are charged at day rates we publish every April, and larger projects can be priced as a target cost with open-book accounting."
+msgstr "Depois de uma vistoria técnica no local, você recebe um preço fechado para o escopo definido, discriminado em mão de obra, materiais e locação de equipamentos, para ver exatamente para onde vai o dinheiro. Emergências e pequenos serviços são cobrados por diárias que publicamos todo mês de abril, e projetos maiores podem ser orçados por custo-meta, com contabilidade aberta (open book)."
+
+#. translators: %1$s: link to the contact page. %2$s: the phone number, as a link.
+#: patterns/faq-centred.php:70
+#, php-format
+msgid "Something we have not covered? <a href=\"%1$s\">Send us a message</a> or call %2$s."
+msgstr "Ficou alguma dúvida? <a href=\"%1$s\">Envie-nos uma mensagem</a> ou ligue para %2$s."
+
+#: patterns/faq-split.php:3
+msgctxt "Pattern title"
+msgid "FAQ: heading beside the questions"
+msgstr "FAQ: título ao lado das perguntas"
+
+#: patterns/faq-split.php:7
+msgctxt "Pattern description"
+msgid "A heading, a short introduction and a button on the left; seven questions that open in place on the right."
+msgstr "Um título, uma breve introdução e um botão à esquerda; sete perguntas que se abrem no próprio lugar à direita."
+
+#: patterns/faq-split.php:19
+msgid "Questions and answers"
+msgstr "Perguntas e respostas"
+
+#: patterns/faq-split.php:23
+msgid "What clients ask us first"
+msgstr "O que os clientes nos perguntam primeiro"
+
+#: patterns/faq-split.php:27
+msgid "Plant managers and buyers ask the same handful of questions before they put a contractor on their tender list. Here are our answers."
+msgstr "Gerentes de planta e compradores fazem sempre as mesmas poucas perguntas antes de incluir uma empresa na sua lista de fornecedores. Aqui estão as nossas respostas."
+
+#. translators: %1$s: link to the contact page. %2$s: the phone number, as a link.
+#: patterns/faq-split.php:31
+#, php-format
+msgid "Something else? <a href=\"%1$s\">Send us a message</a> or call %2$s and an engineer will answer."
+msgstr "Outra dúvida? <a href=\"%1$s\">Envie-nos uma mensagem</a> ou ligue para %2$s e um engenheiro vai atender."
+
+#: patterns/faq-split.php:36
+msgid "Ask a question"
+msgstr "Faça uma pergunta"
+
+#: patterns/features.php:3
+msgctxt "Pattern title"
+msgid "Features: three hexagon icons"
+msgstr "Recursos: três ícones hexagonais"
+
+#: patterns/features.php:7
+msgctxt "Pattern description"
+msgid "Three services, each under a hexagon icon that fills with the brand colour on hover."
+msgstr "Três serviços, cada um sob um ícone hexagonal que se preenche com a cor da marca ao passar o mouse."
+
+#: patterns/features.php:27
+msgid "Scheduled inspections, servicing and spares for pumps, compressors, cranes and conveyors, so a breakdown becomes the exception."
+msgstr "Inspeções programadas, revisões e peças de reposição para bombas, compressores, pontes rolantes e transportadores, para que uma quebra seja a exceção."
+
+#: patterns/features.php:43
+msgid "Plant rooms, mezzanines and production halls designed in-house, fabricated in our own shop and installed by our own crews."
+msgstr "Casas de máquinas, mezaninos e galpões de produção projetados internamente, fabricados na nossa própria oficina e montados pelas nossas próprias equipes."
+
+#: patterns/features.php:55
+msgid "Breakdown response"
+msgstr "Atendimento emergencial"
+
+#: patterns/features.php:59
+msgid "Engineers on call day and night, in vans stocked for the plant they are driving to. Most sites see us within four hours."
+msgstr "Engenheiros de plantão dia e noite, em vans abastecidas com as peças da planta para onde estão indo. A maioria das instalações nos recebe em até quatro horas."
+
+#: patterns/feedback-light.php:3
+msgctxt "Pattern title"
+msgid "Client reviews on a pale ground"
+msgstr "Depoimentos de clientes sobre fundo claro"
+
+#: patterns/feedback-light.php:7
+msgctxt "Pattern description"
+msgid "The reviews and the play tile on the pale ground, as the template's inner pages have it."
+msgstr "Os depoimentos e o bloco de reprodução sobre o fundo claro, como nas páginas internas do design original."
+
+#: patterns/feedback-light.php:17
+#: patterns/feedback.php:17
+msgid "What our clients say"
+msgstr "O que dizem os nossos clientes"
+
+#: patterns/feedback-light.php:21
+#: patterns/feedback.php:21
+msgid "Plant managers and project directors on working with our crews."
+msgstr "Gerentes de planta e diretores de projeto falam sobre o trabalho com as nossas equipes."
+
+#: patterns/feedback-light.php:30
+#: patterns/feedback.php:30
+msgid "Play the film: a power plant built in time-lapse"
+msgstr "Assistir ao filme: uma usina de energia construída em time-lapse"
+
+#. translators: %d: a client's star rating from 1 to 5, for screen readers.
+#: patterns/feedback-light.php:45
+#: patterns/feedback-light.php:65
+#: patterns/feedback-light.php:85
+#: patterns/feedback.php:45
+#: patterns/feedback.php:65
+#: patterns/feedback.php:85
+#, php-format
+msgid "Rated %d out of 5"
+msgstr "Avaliação: %d de 5"
+
+#: patterns/feedback-light.php:50
+#: patterns/feedback.php:50
+msgid "They rebuilt our main hydraulic press over a bank-holiday weekend, and we were pressing parts again on the Tuesday morning. The engineer rang with an update every few hours."
+msgstr "Eles reformaram a nossa principal prensa hidráulica durante um feriado prolongado, e na terça de manhã já estávamos prensando peças de novo. O engenheiro ligava a cada poucas horas para dar notícias."
+
+#: patterns/feedback-light.php:54
+#: patterns/feedback.php:54
+msgid "Plant manager, automotive supplier"
+msgstr "Gerente de planta, fornecedor do setor automotivo"
+
+#: patterns/feedback-light.php:70
+#: patterns/feedback.php:70
+msgid "We have used three contractors for planned maintenance in ten years. Industry is the first whose reports we actually read, because they are short and they are right."
+msgstr "Em dez anos, contratamos três empresas para a manutenção preventiva. A Industry é a primeira cujos relatórios nós realmente lemos, porque são curtos e corretos."
+
+#: patterns/feedback-light.php:74
+#: patterns/feedback.php:74
+msgid "Engineering manager, food manufacturer"
+msgstr "Gerente de engenharia, fabricante de alimentos"
+
+#: patterns/feedback-light.php:90
+#: patterns/feedback.php:90
+msgid "The new boiler house came in two weeks early. Their site manager handled the cranes, the neighbours and the building inspector without once needing me."
+msgstr "A nova casa de caldeiras ficou pronta duas semanas antes do prazo. O gerente de obra deles cuidou dos guindastes, dos vizinhos e do fiscal de obras sem precisar de mim nem uma vez."
+
+#: patterns/feedback.php:3
+msgctxt "Pattern title"
+msgid "Client reviews on a photograph"
+msgstr "Depoimentos de clientes sobre fotografia"
+
+#: patterns/feedback.php:7
+msgctxt "Pattern description"
+msgid "A play tile that opens the film, beside a slider of client reviews with star ratings, over a darkened foundry."
+msgstr "Um bloco de reprodução que abre o filme, ao lado de um carrossel de depoimentos de clientes com avaliações em estrelas, sobre uma fundição escurecida."
+
+#: patterns/footer-compact.php:3
+msgctxt "Pattern title"
+msgid "Footer: compact"
+msgstr "Rodapé: compacto"
+
+#: patterns/footer-compact.php:8
+msgctxt "Pattern description"
+msgid "One row on the dark ground: the logo, a short menu, social links and the copyright line. Select its outer group to make it Pale or Brand in the Styles panel."
+msgstr "Uma linha sobre o fundo escuro: o logotipo, um menu curto, links de redes sociais e a linha de direitos autorais. Selecione o grupo externo para deixá-lo Claro ou Marca no painel Estilos."
+
+#. translators: %s: link to the theme author, Colorlib.
+#: patterns/footer-compact.php:52
+#: patterns/footer.php:26
+#, php-format
+msgid "© Industry. All rights reserved. Theme by %s."
+msgstr "© Industry. Todos os direitos reservados. Tema por %s."
+
+#: patterns/footer-cta.php:3
+msgctxt "Pattern title"
+msgid "Footer: with call to action"
+msgstr "Rodapé: com chamada para ação"
+
+#: patterns/footer-cta.php:8
+msgctxt "Pattern description"
+msgid "A quote request and the phone number on the brand colour, above the three-column footer."
+msgstr "Um pedido de orçamento e o telefone sobre a cor da marca, acima do rodapé de três colunas."
+
+#: patterns/footer-cta.php:20
+msgid "Planning a shutdown, a refit or a new building?"
+msgstr "Planejando uma parada, uma modernização ou um novo edifício?"
+
+#: patterns/footer-cta.php:24
+msgid "Send us the drawings, or a few lines about the job, and an engineer will call you back within one working day."
+msgstr "Envie-nos os desenhos ou algumas linhas sobre o serviço, e um engenheiro retornará o contato em até um dia útil."
+
+#. translators: %s: the firm's phone number.
+#: patterns/footer-cta.php:34
+#, php-format
+msgid "Call %s"
+msgstr "Ligue para %s"
+
+#: patterns/footer.php:3
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr "Rodapé"
+
+#: patterns/footer.php:7
+msgctxt "Pattern description"
+msgid "Three columns on the dark ground — about and copyright, a newsletter sign-up, and social links."
+msgstr "Três colunas sobre o fundo escuro — sobre a empresa e direitos autorais, inscrição na newsletter e links de redes sociais."
+
+#: patterns/footer.php:18
+msgid "About us"
+msgstr "Sobre nós"
+
+#: patterns/footer.php:22
+msgid "Industry designs, builds and maintains industrial plant for manufacturers, ports, utilities and logistics firms, with engineers on call around the clock."
+msgstr "A Industry projeta, constrói e mantém plantas industriais para fabricantes, portos, concessionárias de serviços públicos e empresas de logística, com engenheiros de plantão 24 horas por dia."
+
+#: patterns/footer.php:32
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: patterns/footer.php:36
+msgid "Site notes and case studies from our engineers, once a month."
+msgstr "Notas de obra e estudos de caso dos nossos engenheiros, uma vez por mês."
+
+#: patterns/footer.php:46
+msgid "Follow us"
+msgstr "Siga-nos"
+
+#: patterns/footer.php:50
+msgid "Photos from the yard, the shop floor and the road."
+msgstr "Fotos do pátio, do chão de fábrica e da estrada."
+
+#: patterns/header-centred.php:3
+msgctxt "Pattern title"
+msgid "Header: centred"
+msgstr "Cabeçalho: centralizado"
+
+#: patterns/header-centred.php:8
+msgctxt "Pattern description"
+msgid "The logo centred on white between the social links and a Request a quote button, with the navigation centred on a ruled line beneath it."
+msgstr "O logotipo centralizado sobre fundo branco, entre os links de redes sociais e um botão de pedido de orçamento, com a navegação centralizada sobre um fio abaixo dele."
+
+#: patterns/header-centred.php:35
+#: patterns/header-no-top-bar.php:24
+msgid "Main menu"
+msgstr "Menu principal"
+
+#: patterns/header-centred.php:40
+#: patterns/header-no-top-bar.php:28
+#: patterns/header.php:45
+msgid "Switch between light and dark mode"
+msgstr "Alternar entre modo claro e escuro"
+
+#: patterns/header-no-top-bar.php:3
+msgctxt "Pattern title"
+msgid "Header: no top bar"
+msgstr "Cabeçalho: sem barra superior"
+
+#: patterns/header-no-top-bar.php:8
+msgctxt "Pattern description"
+msgid "One white row: the logo, the navigation, the dark-mode switch and a Request a quote button (left out on phones), with no charcoal bar above it."
+msgstr "Uma linha branca: o logotipo, a navegação, o seletor de modo escuro e um botão de pedido de orçamento (omitido em celulares), sem a barra cor de carvão acima."
+
+#: patterns/header.php:3
+msgctxt "Pattern title"
+msgid "Header"
+msgstr "Cabeçalho"
+
+#: patterns/header.php:7
+msgctxt "Pattern description"
+msgid "The template's two rows: a charcoal bar with social links, phone and email, over the logo and the navigation."
+msgstr "As duas linhas do design original: uma barra cor de carvão com links de redes sociais, telefone e e-mail, acima do logotipo e da navegação."
+
+#: patterns/header.php:27
+msgctxt "Block name"
+msgid "Phone and email"
+msgstr "Telefone e e-mail"
+
+#: patterns/hero-quote.php:3
+msgctxt "Pattern title"
+msgid "Hero: with quote form"
+msgstr "Hero: com formulário de orçamento"
+
+#: patterns/hero-quote.php:7
+msgctxt "Pattern description"
+msgid "A full-screen photograph with the headline, a line of copy and three promises beside the quote request form. For the top of a page on the Page without banner template. One quote form per page: remove About with the quote form from the page first."
+msgstr "Uma fotografia em tela cheia com o título, uma linha de texto e três promessas ao lado do formulário de pedido de orçamento. Para o topo de uma página com o modelo Página sem banner. Um formulário de orçamento por página: primeiro remova da página o padrão Sobre com formulário de orçamento."
+
+#: patterns/hero-quote.php:18
+msgid "Engineers on the Hull docks"
+msgstr "Engenheiros nas docas de Hull"
+
+#: patterns/hero-quote.php:22
+msgid "Your next plant job, priced this week"
+msgstr "Seu próximo serviço industrial, orçado ainda esta semana"
+
+#: patterns/hero-quote.php:26
+msgid "Send a few lines about the site, the scope and the timing. A project engineer reads every request and replies within one working day."
+msgstr "Envie algumas linhas sobre o local, o escopo e os prazos. Um engenheiro de projetos lê cada pedido e responde em até um dia útil."
+
+#: patterns/hero-quote.php:31
+msgid "A free site survey by one of our engineers"
+msgstr "Vistoria técnica gratuita feita por um dos nossos engenheiros"
+
+#: patterns/hero-quote.php:35
+msgid "One fixed price for design, fabrication and installation"
+msgstr "Um único preço fechado para projeto, fabricação e montagem"
+
+#: patterns/hero-quote.php:39
+msgid "Breakdown cover day and night, most sites reached within four hours"
+msgstr "Atendimento emergencial dia e noite, com chegada à maioria das instalações em até quatro horas"
+
+#: patterns/hero-split.php:3
+msgctxt "Pattern title"
+msgid "Hero: split"
+msgstr "Hero: dividido"
+
+#: patterns/hero-split.php:7
+msgctxt "Pattern description"
+msgid "The page's headline, a line of copy and two buttons beside a photograph that runs to the edge of the screen. For the top of a page on the Page without banner template."
+msgstr "O título da página, uma linha de texto e dois botões ao lado de uma fotografia que vai até a borda da tela. Para o topo de uma página com o modelo Página sem banner."
+
+#: patterns/hero-split.php:18
+msgid "Engineering contractor since 1984"
+msgstr "Empresa de engenharia desde 1984"
+
+#: patterns/hero-split.php:22
+msgid "Industrial plant, designed and built by one team"
+msgstr "Plantas industriais projetadas e construídas por uma só equipe"
+
+#: patterns/hero-split.php:26
+msgid "Our engineers, welders and electricians on the Hull docks take a job from the first site survey to the maintenance plan: process piping, steelwork, plant rooms and production halls, with nobody else's schedule in the way."
+msgstr "Nossos engenheiros, soldadores e eletricistas nas docas de Hull assumem o serviço da primeira vistoria técnica ao plano de manutenção: tubulação de processo, estruturas metálicas, casas de máquinas e galpões de produção, sem depender da agenda de mais ninguém."
+
+#: patterns/hero-split.php:35
+msgid "See our projects"
+msgstr "Veja nossos projetos"
+
+#: patterns/hero-split.php:42
+#: patterns/projects-all.php:29
+#: patterns/projects.php:29
+msgid "A long, sunlit industrial hall with steel roof trusses and a yellow gantry crane"
+msgstr "Um longo galpão industrial iluminado pelo sol, com treliças de aço na cobertura e uma ponte rolante amarela"
+
+#: patterns/hero-split.php:42
+#: patterns/projects-all.php:29
+#: patterns/projects.php:29
+msgid "Riverside rail works"
+msgstr "Oficinas ferroviárias Riverside"
+
+#: patterns/hero-split.php:42
+#: patterns/projects-all.php:29
+#: patterns/projects.php:29
+msgid "Conversion to a distribution hall"
+msgstr "Conversão em centro de distribuição"
+
+#: patterns/hero.php:3
+msgctxt "Pattern title"
+msgid "Hero"
+msgstr "Hero"
+
+#: patterns/hero.php:7
+msgctxt "Pattern description"
+msgid "Full-screen photograph of a port at dusk with a spaced eyebrow, the headline, a line of copy and a button."
+msgstr "Fotografia em tela cheia de um porto ao entardecer, com um sobretítulo espaçado, o título, uma linha de texto e um botão."
+
+#: patterns/hero.php:17
+msgid "Industrial engineering & construction"
+msgstr "Engenharia e construção industrial"
+
+#: patterns/hero.php:21
+msgid "We build for heavy industry"
+msgstr "Construímos para a indústria pesada"
+
+#: patterns/hero.php:25
+msgid "Plant rooms, process piping, steel structures and planned maintenance for factories, ports and warehouses, delivered by one team from the first survey to the handover."
+msgstr "Casas de máquinas, tubulação de processo, estruturas metálicas e manutenção preventiva para fábricas, portos e armazéns, executadas por uma só equipe, do primeiro levantamento à entrega."
+
+#: patterns/hidden-404-banner.php:3
+msgctxt "Pattern title"
+msgid "Not found banner"
+msgstr "Banner de página não encontrada"
+
+#: patterns/hidden-404-banner.php:5
+msgctxt "Pattern description"
+msgid "The banner of the page that is not there."
+msgstr "O banner da página que não existe."
+
+#: patterns/hidden-404-banner.php:16
+msgid "Page not found"
+msgstr "Página não encontrada"
+
+#: patterns/hidden-404.php:3
+msgctxt "Pattern title"
+msgid "404 content"
+msgstr "Conteúdo 404"
+
+#: patterns/hidden-404.php:5
+msgctxt "Pattern description"
+msgid "What a visitor sees when nothing is there."
+msgstr "O que o visitante vê quando não há nada no endereço."
+
+#: patterns/hidden-404.php:16
+msgid "Nothing on this drawing"
+msgstr "Nada nesta planta"
+
+#: patterns/hidden-404.php:20
+msgid "The address may be old, or the page may have been moved. Try a search, or start again from the home page."
+msgstr "O endereço pode estar desatualizado, ou a página pode ter sido movida. Tente uma pesquisa ou volte à página inicial."
+
+#. translators: Label of the search form on the page-not-found screen.
+#. translators: Label of the search button on the page-not-found screen.
+#. translators: Label of the sidebar search form.
+#. translators: Label of the sidebar search button.
+#: patterns/hidden-404.php:23
+#: patterns/sidebar.php:16
+msgid "Search"
+msgstr "Pesquisar"
+
+#. translators: Label of the search form on the page-not-found screen.
+#: patterns/hidden-404.php:23
+msgid "Search the site"
+msgstr "Pesquisar no site"
+
+#: patterns/hidden-404.php:27
+msgid "Back to the home page"
+msgstr "Voltar à página inicial"
+
+#: patterns/hidden-archive-banner.php:3
+msgctxt "Pattern title"
+msgid "Archive banner"
+msgstr "Banner de arquivo"
+
+#: patterns/hidden-archive-banner.php:5
+msgctxt "Pattern description"
+msgid "The banner an archive title sits on."
+msgstr "O banner sobre o qual fica o título de um arquivo."
+
+#: patterns/hidden-archive-banner.php:23
+msgctxt "Breadcrumb label"
+msgid "Archive"
+msgstr "Arquivo"
+
+#: patterns/hidden-blog-banner.php:3
+msgctxt "Pattern title"
+msgid "Blog banner"
+msgstr "Banner do blog"
+
+#: patterns/hidden-blog-banner.php:5
+msgctxt "Pattern description"
+msgid "The heading for the posts page."
+msgstr "O título da página de posts."
+
+#: patterns/hidden-blog-banner.php:25
+#: patterns/hidden-single-banner.php:23
+msgctxt "Breadcrumb label"
+msgid "Blog"
+msgstr "Blog"
+
+#: patterns/hidden-comments.php:3
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr "Comentários"
+
+#: patterns/hidden-comments.php:5
+msgctxt "Pattern description"
+msgid "The comments and the reply form for a single post."
+msgstr "Os comentários e o formulário de resposta de um post individual."
+
+#: patterns/hidden-page-banner.php:3
+msgctxt "Pattern title"
+msgid "Page banner"
+msgstr "Banner de página"
+
+#: patterns/hidden-page-banner.php:5
+msgctxt "Pattern description"
+msgid "The photograph banner a page title sits on."
+msgstr "O banner com fotografia sobre o qual fica o título de uma página."
+
+#: patterns/hidden-post-meta.php:3
+msgctxt "Pattern title"
+msgid "Post meta"
+msgstr "Metadados do post"
+
+#: patterns/hidden-post-meta.php:5
+msgctxt "Pattern description"
+msgid "Categories, date and author for a single post."
+msgstr "Categorias, data e autor de um post individual."
+
+#: patterns/hidden-posts-list.php:3
+msgctxt "Pattern title"
+msgid "Posts list"
+msgstr "Lista de posts"
+
+#: patterns/hidden-posts-list.php:5
+msgctxt "Pattern description"
+msgid "The post list used by the blog and every archive: photograph, categories, title, excerpt."
+msgstr "A lista de posts usada pelo blog e por todos os arquivos: fotografia, categorias, título e resumo."
+
+#: patterns/hidden-posts-list.php:32
+msgid "Nothing here yet. Try a search, or start again from the home page."
+msgstr "Nada por aqui ainda. Tente uma pesquisa ou volte à página inicial."
+
+#: patterns/hidden-search-banner.php:3
+msgctxt "Pattern title"
+msgid "Search banner"
+msgstr "Banner de pesquisa"
+
+#: patterns/hidden-search-banner.php:5
+msgctxt "Pattern description"
+msgid "The banner search results sit under."
+msgstr "O banner sob o qual ficam os resultados da pesquisa."
+
+#: patterns/hidden-search-banner.php:23
+msgctxt "Breadcrumb label"
+msgid "Search"
+msgstr "Pesquisa"
+
+#: patterns/hidden-single-banner.php:3
+msgctxt "Pattern title"
+msgid "Post banner"
+msgstr "Banner do post"
+
+#: patterns/hidden-single-banner.php:5
+msgctxt "Pattern description"
+msgid "The photograph banner a post title sits on."
+msgstr "O banner com fotografia sobre o qual fica o título de um post."
+
+#: patterns/latest-posts.php:3
+msgctxt "Pattern title"
+msgid "Latest posts: three cards"
+msgstr "Posts recentes: três cartões"
+
+#: patterns/latest-posts.php:7
+msgctxt "Pattern description"
+msgid "The three most recent posts, each with a photograph, author, date, comments and excerpt."
+msgstr "Os três posts mais recentes, cada um com fotografia, autor, data, comentários e resumo."
+
+#: patterns/latest-posts.php:17
+msgid "Latest from our blog"
+msgstr "Novidades do nosso blog"
+
+#: patterns/latest-posts.php:21
+msgid "Site notes, case studies and practical advice from the people who do the work."
+msgstr "Notas de obra, estudos de caso e dicas práticas de quem faz o trabalho."
+
+#: patterns/latest-posts.php:46
+msgid "Notes from our engineers will appear here as soon as the first post is published."
+msgstr "As notas dos nossos engenheiros aparecerão aqui assim que o primeiro post for publicado."
+
+#: patterns/locations.php:3
+msgctxt "Pattern title"
+msgid "Locations: three sites"
+msgstr "Unidades: três locais"
+
+#: patterns/locations.php:7
+msgctxt "Pattern description"
+msgid "Three sites in cards: address, phone, opening hours and a link to the map for each."
+msgstr "Três unidades em cartões: endereço, telefone, horário de atendimento e um link para o mapa de cada uma."
+
+#: patterns/locations.php:17
+msgid "Where to find us"
+msgstr "Onde estamos"
+
+#: patterns/locations.php:21
+msgid "Head office and works in Hull, a depot on Teesside and a regional office in Leeds."
+msgstr "Sede e oficinas em Hull, uma base em Teesside e um escritório regional em Leeds."
+
+#: patterns/locations.php:29
+msgid "Head office and works"
+msgstr "Sede e oficinas"
+
+#: patterns/locations.php:37
+msgid "Hull HU9 5ZW"
+msgstr "Hull HU9 5ZW"
+
+#: patterns/locations.php:49
+#: patterns/locations.php:77
+#: patterns/locations.php:105
+msgid "View on OpenStreetMap"
+msgstr "Ver no OpenStreetMap"
+
+#: patterns/locations.php:57
+msgid "Teesside depot"
+msgstr "Base de Teesside"
+
+#: patterns/locations.php:61
+msgid "Middlesbrough"
+msgstr "Middlesbrough"
+
+#: patterns/locations.php:65
+msgid "Unit 7, Bessemer Way"
+msgstr "Unit 7, Bessemer Way"
+
+#: patterns/locations.php:65
+msgid "Middlesbrough TS2 1YZ"
+msgstr "Middlesbrough TS2 1YZ"
+
+#: patterns/locations.php:73
+msgid "Monday to Friday, 6am to 4pm"
+msgstr "Segunda a sexta, das 6h às 16h"
+
+#: patterns/locations.php:73
+msgid "Spares counter: Saturday, 7am to noon"
+msgstr "Balcão de peças: sábado, das 7h ao meio-dia"
+
+#: patterns/locations.php:85
+msgid "Regional office"
+msgstr "Escritório regional"
+
+#: patterns/locations.php:89
+msgid "Leeds"
+msgstr "Leeds"
+
+#: patterns/locations.php:93
+msgid "Third floor, 18 Wellington Street"
+msgstr "Terceiro andar, 18 Wellington Street"
+
+#: patterns/locations.php:93
+msgid "Leeds LS1 4YX"
+msgstr "Leeds LS1 4YX"
+
+#: patterns/locations.php:101
+msgid "Monday to Friday, 8.30am to 5.30pm"
+msgstr "Segunda a sexta, das 8h30 às 17h30"
+
+#: patterns/locations.php:101
+msgid "Visits by appointment"
+msgstr "Visitas com hora marcada"
+
+#: patterns/page-about.php:3
+msgctxt "Pattern title"
+msgid "Page: about"
+msgstr "Página: sobre"
+
+#: patterns/page-about.php:8
+msgctxt "Pattern description"
+msgid "A complete about page, built from the theme's sections, as the template lays it out."
+msgstr "Uma página Sobre completa, montada com as seções do tema, com o layout do design original."
+
+#: patterns/page-banner-slim.php:3
+msgctxt "Pattern title"
+msgid "Page banner: slim"
+msgstr "Banner de página: estreito"
+
+#: patterns/page-banner-slim.php:7
+msgctxt "Pattern description"
+msgid "A shorter banner for an inner page: the title of the page it is placed on (it appears once inserted), one line of copy and the breadcrumb, on the darkened port. For a page on the Page without banner template."
+msgstr "Um banner mais baixo para uma página interna: o título da página onde ele é colocado (aparece depois de inserido), uma linha de texto e a trilha de navegação, sobre o porto escurecido. Para uma página com o modelo Página sem banner."
+
+#: patterns/page-banner-slim.php:19
+msgid "Engineering, fabrication and maintenance for industrial plant, from one team on the Hull docks."
+msgstr "Engenharia, fabricação e manutenção para plantas industriais, por uma só equipe nas docas de Hull."
+
+#: patterns/page-careers.php:3
+msgctxt "Pattern title"
+msgid "Page: careers"
+msgstr "Página: carreiras"
+
+#: patterns/page-careers.php:8
+msgctxt "Pattern description"
+msgid "Open roles, the company in four figures, what every job comes with, and the apprenticeships."
+msgstr "Vagas abertas, a empresa em quatro números, o que acompanha todas as vagas e o programa de aprendizagem."
+
+#: patterns/page-case-study.php:3
+msgctxt "Pattern title"
+msgid "Page: case study"
+msgstr "Página: estudo de caso"
+
+#: patterns/page-case-study.php:8
+msgctxt "Pattern description"
+msgid "A project told as a page: a photograph banner with the project's name, the key facts beside a summary, the brief, the work and the result, three figures, a gallery, the client's words and a call to request a quote. Use it on a page set to the Page without banner template, since its banner carries the page heading."
+msgstr "Um projeto contado em uma página: um banner com fotografia e o nome do projeto, os dados principais ao lado de um resumo, a demanda, o trabalho e o resultado, três números, uma galeria, as palavras do cliente e uma chamada para pedir orçamento. Use-o em uma página com o modelo Página sem banner, já que o banner dele contém o título da página."
+
+#: patterns/page-contact.php:3
+msgctxt "Pattern title"
+msgid "Page: contact"
+msgstr "Página: contato"
+
+#: patterns/page-contact.php:8
+msgctxt "Pattern description"
+msgid "A complete contact page, built from the theme's sections, as the template lays it out."
+msgstr "Uma página de contato completa, montada com as seções do tema, com o layout do design original."
+
+#: patterns/page-home.php:3
+msgctxt "Pattern title"
+msgid "Page: home"
+msgstr "Página: inicial"
+
+#: patterns/page-home.php:6
+msgctxt "Pattern description"
+msgid "A complete home page, built from the theme's sections, as the template lays it out."
+msgstr "Uma página inicial completa, montada com as seções do tema, com o layout do design original."
+
+#: patterns/page-projects.php:3
+msgctxt "Pattern title"
+msgid "Page: projects"
+msgstr "Página: projetos"
+
+#: patterns/page-projects.php:8
+msgctxt "Pattern description"
+msgid "A complete projects page, built from the theme's sections, as the template lays it out."
+msgstr "Uma página de projetos completa, montada com as seções do tema, com o layout do design original."
+
+#: patterns/page-service-detail.php:3
+msgctxt "Pattern title"
+msgid "Page: service detail"
+msgstr "Página: detalhes do serviço"
+
+#: patterns/page-service-detail.php:8
+msgctxt "Pattern description"
+msgid "One service in detail: an introduction beside a photograph, what the service includes, how a project runs, the sectors it serves, common questions and a call to book a survey. The page banner above it shows the page title."
+msgstr "Um serviço em detalhes: uma introdução ao lado de uma fotografia, o que o serviço inclui, como um projeto é conduzido, os setores atendidos, perguntas frequentes e uma chamada para agendar uma vistoria. O banner de página acima dele mostra o título da página."
+
+#: patterns/page-services.php:3
+msgctxt "Pattern title"
+msgid "Page: services"
+msgstr "Página: serviços"
+
+#: patterns/page-services.php:8
+msgctxt "Pattern description"
+msgid "A complete services page, built from the theme's sections, as the template lays it out."
+msgstr "Uma página de serviços completa, montada com as seções do tema, com o layout do design original."
+
+#: patterns/process.php:3
+msgctxt "Pattern title"
+msgid "Process: four steps"
+msgstr "Processo: quatro etapas"
+
+#: patterns/process.php:7
+msgctxt "Pattern description"
+msgid "Four numbered steps from survey to maintenance, each under a brand-colour rule."
+msgstr "Quatro etapas numeradas, da vistoria à manutenção, cada uma sob um traço na cor da marca."
+
+#: patterns/process.php:17
+msgid "How a project runs"
+msgstr "Como um projeto é conduzido"
+
+#: patterns/process.php:21
+msgid "The same four steps, whether it is one valve or a new building."
+msgstr "As mesmas quatro etapas, seja uma única válvula ou um edifício novo."
+
+#: patterns/process.php:33
+msgid "Survey"
+msgstr "Vistoria"
+
+#: patterns/process.php:37
+msgid "An engineer visits, measures and photographs, and writes down what you actually need."
+msgstr "Um engenheiro visita o local, mede, fotografa e registra o que você realmente precisa."
+
+#: patterns/process.php:49
+msgid "Design"
+msgstr "Projeto"
+
+#: patterns/process.php:53
+msgid "Drawings, calculations and a fixed price, checked by a chartered engineer before you see them."
+msgstr "Desenhos, cálculos e um preço fechado, verificados por um engenheiro habilitado antes de chegarem até você."
+
+#: patterns/process.php:65
+msgid "Build"
+msgstr "Execução"
+
+#: patterns/process.php:69
+msgid "Our own fabrication shop and crews, one site manager, and a written report every Friday."
+msgstr "Nossa própria oficina de fabricação e nossas próprias equipes, um único gerente de obra e um relatório escrito toda sexta-feira."
+
+#: patterns/process.php:81
+msgid "Maintain"
+msgstr "Manutenção"
+
+#: patterns/process.php:85
+msgid "A maintenance plan from the day of handover, so what we built keeps working."
+msgstr "Um plano de manutenção desde o dia da entrega, para que o que construímos continue funcionando."
+
+#: patterns/projects-all.php:3
+msgctxt "Pattern title"
+msgid "Projects: seven photographs"
+msgstr "Projetos: sete fotografias"
+
+#: patterns/projects-all.php:7
+msgctxt "Pattern description"
+msgid "Seven captioned project photographs: the mosaic and a row of three beneath it."
+msgstr "Sete fotografias de projetos com legenda: o mosaico e uma linha de três abaixo dele."
+
+#: patterns/projects-all.php:17
+msgid "Recent projects"
+msgstr "Projetos recentes"
+
+#: patterns/projects-all.php:21
+msgid "From a one-week toolroom refit to a two-year design and build."
+msgstr "De uma reforma de ferramentaria de uma semana a uma obra de projeto e execução de dois anos."
+
+#: patterns/projects-all.php:35
+#: patterns/projects.php:35
+msgid "A workshop lamp lighting a bench grinder and glass jars on a dark workbench"
+msgstr "Uma luminária de oficina iluminando um esmeril de bancada e potes de vidro sobre uma bancada escura"
+
+#: patterns/projects-all.php:35
+#: patterns/projects.php:35
+msgid "Toolroom refit"
+msgstr "Reforma de ferramentaria"
+
+#: patterns/projects-all.php:35
+#: patterns/projects.php:35
+msgid "Maintenance"
+msgstr "Manutenção"
+
+#: patterns/projects-all.php:43
+#: patterns/projects.php:43
+msgid "Rows of cast-iron looms with white cloth beams in a textile mill"
+msgstr "Fileiras de teares de ferro fundido com rolos de tecido branco em uma fábrica têxtil"
+
+#: patterns/projects-all.php:43
+#: patterns/projects.php:43
+msgid "Textile mill machinery"
+msgstr "Maquinário de fábrica têxtil"
+
+#: patterns/projects-all.php:43
+#: patterns/projects.php:43
+msgid "Restoration"
+msgstr "Restauração"
+
+#: patterns/projects-all.php:49
+#: patterns/projects.php:49
+#: patterns/service-detail-intro.php:48
+msgid "Copper hydraulic lines fanning out from a brass manifold on a press"
+msgstr "Linhas hidráulicas de cobre que se abrem em leque a partir de um coletor de latão em uma prensa"
+
+#: patterns/projects-all.php:49
+#: patterns/projects.php:49
+msgid "Hydraulic press rebuild"
+msgstr "Reforma de prensa hidráulica"
+
+#: patterns/projects-all.php:63
+msgid "Two yellow tower cranes against a pale sky"
+msgstr "Duas gruas amarelas contra um céu claro"
+
+#: patterns/projects-all.php:63
+msgid "Harbourside logistics hub"
+msgstr "Centro logístico portuário"
+
+#: patterns/projects-all.php:63
+msgid "Steelwork"
+msgstr "Estruturas metálicas"
+
+#: patterns/projects-all.php:69
+msgid "Tall stainless fermentation tanks lining both sides of a brewery hall"
+msgstr "Tanques de fermentação altos de aço inoxidável enfileirados dos dois lados do salão de uma cervejaria"
+
+#: patterns/projects-all.php:69
+msgid "Brewery tank hall"
+msgstr "Sala de tanques de cervejaria"
+
+#: patterns/projects-all.php:69
+#: patterns/sectors-all.php:116
+msgid "Food and drink"
+msgstr "Alimentos e bebidas"
+
+#: patterns/projects.php:3
+msgctxt "Pattern title"
+msgid "Projects: four photographs"
+msgstr "Projetos: quatro fotografias"
+
+#: patterns/projects.php:7
+msgctxt "Pattern description"
+msgid "Four captioned project photographs in the template's mosaic, enlarging on click."
+msgstr "Quatro fotografias de projetos com legenda no mosaico do design original, que se ampliam ao clicar."
+
+#: patterns/projects.php:17
+msgid "Latest finished projects"
+msgstr "Últimos projetos concluídos"
+
+#: patterns/projects.php:21
+msgid "A few of the jobs our crews signed off this year."
+msgstr "Algumas das obras que as nossas equipes entregaram este ano."
+
+#: patterns/quote-request.php:3
+msgctxt "Pattern title"
+msgid "Quote: full request form"
+msgstr "Orçamento: formulário completo de pedido"
+
+#: patterns/quote-request.php:7
+msgctxt "Pattern description"
+msgid "The full quote request form, with a link to drawings, beside a dark card: what happens next and the breakdown phone line."
+msgstr "O formulário completo de pedido de orçamento, com link para desenhos, ao lado de um cartão escuro: o que acontece em seguida e a linha de emergência."
+
+#: patterns/quote-request.php:23
+msgid "Tell us about the job"
+msgstr "Conte-nos sobre o serviço"
+
+#: patterns/quote-request.php:27
+msgid "Drawings help, but a few lines about the site, the scope and the timing are enough for us to start."
+msgstr "Desenhos ajudam, mas algumas linhas sobre o local, o escopo e os prazos já bastam para começarmos."
+
+#: patterns/quote-request.php:39
+msgid "What happens next"
+msgstr "O que acontece em seguida"
+
+#: patterns/quote-request.php:44
+msgid "We call within one working day"
+msgstr "Ligamos em até um dia útil"
+
+#: patterns/quote-request.php:44
+msgid "An engineer rings to talk through the site, the scope and the timing."
+msgstr "Um engenheiro liga para conversar sobre o local, o escopo e os prazos."
+
+#: patterns/quote-request.php:48
+msgid "A site survey"
+msgstr "Uma vistoria técnica"
+
+#: patterns/quote-request.php:48
+msgid "The same engineer measures up and sees the plant running, at a time that suits your shifts."
+msgstr "O mesmo engenheiro tira as medidas e vê a planta em operação, em um horário que se encaixe nos seus turnos."
+
+#: patterns/quote-request.php:52
+msgid "A fixed price"
+msgstr "Um preço fechado"
+
+#: patterns/quote-request.php:52
+msgid "A written quotation with drawings, a programme and one price that holds."
+msgstr "Uma proposta por escrito com desenhos, um cronograma e um preço único que se mantém."
+
+#: patterns/quote-request.php:61
+msgid "Breakdown?"
+msgstr "Emergência?"
+
+#. translators: %s: the breakdown phone number, as a link.
+#: patterns/quote-request.php:61
+#, php-format
+msgid "Call %s, day or night."
+msgstr "Ligue para %s, dia e noite."
+
+#: patterns/safety-record.php:3
+msgctxt "Pattern title"
+msgid "Safety record: four figures and a commitment"
+msgstr "Histórico de segurança: quatro números e um compromisso"
+
+#: patterns/safety-record.php:7
+msgctxt "Pattern description"
+msgid "A safety commitment over four figures in ringed discs on the accent ground: hours without a lost-time injury, near misses reported and closed out, and training. The figures count up when scrolled into view."
+msgstr "Um compromisso com a segurança sobre quatro números em discos com anel, no fundo de destaque: horas sem acidente com afastamento, quase acidentes relatados e tratados, e treinamento. A contagem dos números começa quando eles aparecem na tela."
+
+#: patterns/safety-record.php:17
+msgid "Everyone goes home safe, every day"
+msgstr "Todos voltam para casa em segurança, todos os dias"
+
+#: patterns/safety-record.php:21
+msgid "Every one of our 640 people can stop a job they think is unsafe, and is thanked for it."
+msgstr "Cada uma das nossas 640 pessoas pode interromper um serviço que considere inseguro, e recebe um agradecimento por isso."
+
+#. translators: Label under a safety figure, such as 3.2m or 98%.
+#: patterns/safety-record.php:33
+msgid "Hours worked since our last lost-time injury"
+msgstr "Horas trabalhadas desde o último acidente com afastamento"
+
+#. translators: Label under a safety figure, such as 3.2m or 98%.
+#: patterns/safety-record.php:45
+msgid "Near misses reported by our crews last year"
+msgstr "Quase acidentes relatados pelas nossas equipes no ano passado"
+
+#. translators: Label under a safety figure, such as 3.2m or 98%.
+#: patterns/safety-record.php:57
+msgid "Near-miss reports closed out within seven days"
+msgstr "Relatos de quase acidentes encerrados em até sete dias"
+
+#. translators: Label under a safety figure, such as 3.2m or 98%.
+#: patterns/safety-record.php:69
+msgid "Hours of safety training last year"
+msgstr "Horas de treinamento em segurança no ano passado"
+
+#: patterns/sectors-all.php:3
+msgctxt "Pattern title"
+msgid "Sectors: six photograph cards"
+msgstr "Setores: seis cartões com fotografia"
+
+#: patterns/sectors-all.php:7
+msgctxt "Pattern description"
+msgid "Six market sectors in two rows of three photograph cards."
+msgstr "Seis setores de atuação em duas linhas de três cartões com fotografia."
+
+#: patterns/sectors-all.php:17
+msgid "What we do, sector by sector"
+msgstr "O que fazemos, setor por setor"
+
+#: patterns/sectors-all.php:21
+msgid "Six industries, one team, and the same engineer on your job from start to finish."
+msgstr "Seis setores, uma só equipe e o mesmo engenheiro na sua obra do início ao fim."
+
+#: patterns/sectors-all.php:34
+#: patterns/sectors.php:33
+msgid "Process and utilities"
+msgstr "Processos e utilidades"
+
+#: patterns/sectors-all.php:38
+#: patterns/sectors.php:37
+msgid "Pump stations, compressed air, steam and cooling water: plant-room piping designed, installed and commissioned."
+msgstr "Estações de bombeamento, ar comprimido, vapor e água de resfriamento: tubulação de casas de máquinas projetada, montada e comissionada."
+
+#: patterns/sectors-all.php:46
+#: patterns/sectors.php:45
+msgid "A multi-level highway interchange lit up at dusk, with a city behind it"
+msgstr "Um viaduto rodoviário de vários níveis iluminado ao entardecer, com uma cidade ao fundo"
+
+#: patterns/sectors-all.php:50
+#: patterns/sectors.php:49
+msgid "Civil and infrastructure"
+msgstr "Obras civis e infraestrutura"
+
+#: patterns/sectors-all.php:54
+#: patterns/sectors.php:53
+msgid "Bridges, access roads, yard surfacing and drainage for ports, depots and the business parks around them."
+msgstr "Pontes, vias de acesso, pavimentação de pátios e drenagem para portos, terminais e os parques empresariais ao redor."
+
+#: patterns/sectors-all.php:62
+#: patterns/sectors.php:61
+msgid "Rocket stages lying side by side on stands in a bright assembly hall"
+msgstr "Estágios de foguete lado a lado sobre suportes em um galpão de montagem iluminado"
+
+#: patterns/sectors-all.php:66
+#: patterns/sectors.php:65
+msgid "Advanced manufacturing"
+msgstr "Manufatura avançada"
+
+#: patterns/sectors-all.php:70
+#: patterns/sectors.php:69
+msgid "Assembly halls, overhead cranes and clean production lines for aerospace and precision engineering."
+msgstr "Galpões de montagem, pontes rolantes e linhas de produção limpas para os setores aeroespacial e de engenharia de precisão."
+
+#: patterns/sectors-all.php:80
+msgid "A long warehouse aisle between blue racking, a forklift at the far end"
+msgstr "Um longo corredor de armazém entre porta-paletes azuis, com uma empilhadeira ao fundo"
+
+#: patterns/sectors-all.php:84
+msgid "Warehousing and logistics"
+msgstr "Armazenagem e logística"
+
+#: patterns/sectors-all.php:88
+msgid "Racking, dock levellers, sprinklers and slab repairs for distribution centres that cannot close for the work."
+msgstr "Porta-paletes, niveladoras de doca, sprinklers e recuperação de pisos para centros de distribuição que não podem parar por causa da obra."
+
+#: patterns/sectors-all.php:96
+msgid "Two engineers in hard hats beside a field of solar panels under a blue sky"
+msgstr "Dois engenheiros de capacete ao lado de um campo de painéis solares sob um céu azul"
+
+#: patterns/sectors-all.php:104
+msgid "Rooftop and ground-mounted solar, substations and battery rooms, from structural survey to grid connection."
+msgstr "Energia solar em telhados e em solo, subestações e salas de baterias, do levantamento estrutural à conexão à rede."
+
+#: patterns/sectors-all.php:112
+msgid "Polished stainless-steel process tanks and pipework in a white production hall"
+msgstr "Tanques de processo e tubulações de aço inoxidável polido em um galpão de produção branco"
+
+#: patterns/sectors-all.php:120
+msgid "Hygienic stainless pipework, tank farms and cleaning systems installed to the standard a food auditor checks."
+msgstr "Tubulação sanitária em aço inoxidável, parques de tanques e sistemas de limpeza instalados no padrão que um auditor de alimentos verifica."
+
+#: patterns/sectors.php:3
+msgctxt "Pattern title"
+msgid "Sectors: three photograph cards"
+msgstr "Setores: três cartões com fotografia"
+
+#: patterns/sectors.php:7
+msgctxt "Pattern description"
+msgid "Three market sectors, each a photograph that zooms on hover, a title and a line of copy."
+msgstr "Três setores de atuação, cada um com uma fotografia que se amplia ao passar o mouse, um título e uma linha de texto."
+
+#: patterns/sectors.php:17
+msgid "Sectors we build for"
+msgstr "Setores que atendemos"
+
+#: patterns/sectors.php:21
+msgid "The industries our engineers know from the inside."
+msgstr "Os setores que os nossos engenheiros conhecem por dentro."
+
+#: patterns/service-detail-cta.php:3
+msgctxt "Pattern title"
+msgid "Service detail: book a survey"
+msgstr "Detalhes do serviço: agendar vistoria"
+
+#: patterns/service-detail-cta.php:7
+msgctxt "Pattern description"
+msgid "A heading, a line and a button to book a survey over a darkened warehouse, with the breakdown line's number beneath."
+msgstr "Um título, uma linha de texto e um botão para agendar uma vistoria sobre um armazém escurecido, com o número da linha de emergência logo abaixo."
+
+#: patterns/service-detail-cta.php:17
+msgid "Book a free maintenance survey"
+msgstr "Agende uma vistoria de manutenção gratuita"
+
+#: patterns/service-detail-cta.php:21
+msgid "An engineer walks your site, lists every asset and its condition, and sends you a fixed monthly price within ten working days."
+msgstr "Um engenheiro percorre a sua planta, lista cada ativo e o seu estado e envia um preço mensal fixo em até dez dias úteis."
+
+#: patterns/service-detail-cta.php:26
+msgid "Book a survey"
+msgstr "Agende uma vistoria"
+
+#. translators: %s: the breakdown line's phone number, as a link.
+#: patterns/service-detail-cta.php:31
+#, php-format
+msgid "Something broken down? Call %s, day or night."
+msgstr "Algo quebrou? Ligue para %s, dia e noite."
+
+#: patterns/service-detail-faq.php:3
+msgctxt "Pattern title"
+msgid "Service detail: questions and answers"
+msgstr "Detalhes do serviço: perguntas e respostas"
+
+#: patterns/service-detail-faq.php:7
+msgctxt "Pattern description"
+msgid "Five questions about the service, each opening to its answer, on the pale ground."
+msgstr "Cinco perguntas sobre o serviço, cada uma se abrindo para a resposta, sobre o fundo claro."
+
+#: patterns/service-detail-faq.php:17
+msgid "Questions about maintenance plans"
+msgstr "Perguntas sobre planos de manutenção"
+
+#: patterns/service-detail-faq.php:21
+msgid "If yours is not here, ask the engineer who comes to survey your site."
+msgstr "Se a sua não estiver aqui, pergunte ao engenheiro que vier fazer a vistoria na sua planta."
+
+#: patterns/service-detail-faq.php:27
+msgid "What does a maintenance plan cost?"
+msgstr "Quanto custa um plano de manutenção?"
+
+#: patterns/service-detail-faq.php:28
+msgid "It depends on how many assets you have and how often they need attention. After the survey you get a fixed monthly price for the site, with the visits, the reports and the statutory examinations included, and a schedule of rates for any repairs beyond that."
+msgstr "Depende de quantos ativos você tem e da frequência com que eles precisam de atenção. Depois da vistoria, você recebe um preço mensal fixo para a planta, com as visitas, os relatórios e as inspeções obrigatórias incluídos, e uma tabela de preços para qualquer reparo além disso."
+
+#: patterns/service-detail-faq.php:33
+msgid "How long is the contract?"
+msgstr "Qual é a duração do contrato?"
+
+#: patterns/service-detail-faq.php:34
+msgid "Plans run for twelve months. After the first year either side can end one with three months' notice, although most of our maintenance clients have stayed with us for more than five years."
+msgstr "Os planos têm duração de doze meses. Depois do primeiro ano, qualquer uma das partes pode encerrá-lo com aviso prévio de três meses, embora a maioria dos nossos clientes de manutenção esteja conosco há mais de cinco anos."
+
+#: patterns/service-detail-faq.php:39
+msgid "Can you maintain plant you did not install?"
+msgstr "Vocês fazem a manutenção de instalações que não montaram?"
+
+#: patterns/service-detail-faq.php:40
+msgid "Yes, and most of what we maintain was built by someone else. The survey records every asset, its condition and its manuals, and where a manual is missing we write the tasks from the maker's data."
+msgstr "Sim, e a maior parte do que mantemos foi construída por outras empresas. A vistoria registra cada ativo, o seu estado e os seus manuais e, quando falta um manual, elaboramos as tarefas a partir dos dados do fabricante."
+
+#: patterns/service-detail-faq.php:45
+msgid "Will the work stop production?"
+msgstr "O trabalho vai parar a produção?"
+
+#: patterns/service-detail-faq.php:46
+msgid "Routine visits are booked around your shifts. Anything that needs an isolation is planned into a shutdown, a weekend or a quiet night shift, and your shift leader signs off every isolation before the work starts."
+msgstr "As visitas de rotina são agendadas de acordo com os seus turnos. Tudo o que exige bloqueio é planejado para uma parada, um fim de semana ou um turno da noite mais tranquilo, e o seu líder de turno autoriza cada bloqueio antes do início do trabalho."
+
+#: patterns/service-detail-faq.php:51
+msgid "What happens if something breaks down between visits?"
+msgstr "O que acontece se algo quebrar entre as visitas?"
+
+#: patterns/service-detail-faq.php:52
+msgid "Call the breakdown line, day or night. Plan customers go to the front of the queue, and the engineer who comes already knows your site."
+msgstr "Ligue para a linha de emergência, de dia ou de noite. Os clientes com plano passam à frente na fila, e o engenheiro que vai até você já conhece a sua planta."
+
+#: patterns/service-detail-included.php:3
+msgctxt "Pattern title"
+msgid "Service detail: what's included"
+msgstr "Detalhes do serviço: o que está incluído"
+
+#: patterns/service-detail-included.php:7
+msgctxt "Pattern description"
+msgid "What the service includes, as a list in three columns, each item beside its own icon, on the dark ground."
+msgstr "O que o serviço inclui, em uma lista de três colunas, cada item ao lado do seu próprio ícone, sobre o fundo escuro."
+
+#: patterns/service-detail-included.php:17
+msgid "What's included"
+msgstr "O que está incluído"
+
+#: patterns/service-detail-included.php:21
+msgid "Every plan covers the same six things. What changes is how often, and for how many assets."
+msgstr "Todos os planos cobrem os mesmos seis itens. O que muda é a frequência e a quantidade de ativos."
+
+#: patterns/service-detail-included.php:27
+msgid "Scheduled inspections"
+msgstr "Inspeções programadas"
+
+#: patterns/service-detail-included.php:27
+msgid "Every asset on a calendar set by its maker, its duty and its age, with visits booked around your production plan."
+msgstr "Cada ativo em um calendário definido pelo fabricante, pelo regime de uso e pela idade, com visitas agendadas de acordo com o seu plano de produção."
+
+#: patterns/service-detail-included.php:31
+msgid "Servicing and repairs"
+msgstr "Revisões e reparos"
+
+#: patterns/service-detail-included.php:31
+msgid "Filters, belts, bearings and seals changed on time, and small faults fixed on the same visit when the part is on the van."
+msgstr "Filtros, correias, rolamentos e vedações trocados no prazo, e pequenas falhas corrigidas na mesma visita quando a peça está na van."
+
+#: patterns/service-detail-included.php:35
+msgid "Statutory examinations"
+msgstr "Inspeções obrigatórias"
+
+#: patterns/service-detail-included.php:35
+msgid "Thorough examinations of cranes, hoists and pressure systems arranged and recorded, so the insurer and the inspector find a complete file."
+msgstr "Inspeções completas de pontes rolantes, talhas e sistemas de pressão, agendadas e registradas, para que a seguradora e o inspetor encontrem a documentação completa."
+
+#: patterns/service-detail-included.php:39
+msgid "Critical spares"
+msgstr "Sobressalentes críticos"
+
+#: patterns/service-detail-included.php:39
+msgid "A spares list for every critical asset, with the parts that take weeks to arrive held in our stores on the docks."
+msgstr "Uma lista de sobressalentes para cada ativo crítico, com as peças que levam semanas para chegar guardadas no nosso almoxarifado nas docas."
+
+#: patterns/service-detail-included.php:43
+msgid "Condition monitoring"
+msgstr "Manutenção preditiva"
+
+#: patterns/service-detail-included.php:43
+msgid "Vibration readings, thermal images and oil samples that show a bearing or a motor failing weeks before it stops the line."
+msgstr "Medições de vibração, termografia e análise de óleo que mostram um rolamento ou um motor falhando semanas antes de parar a linha."
+
+#: patterns/service-detail-included.php:47
+msgid "A report after every visit"
+msgstr "Um relatório após cada visita"
+
+#: patterns/service-detail-included.php:47
+msgid "One page: what we did, what we found and what it will cost to put right, with photographs."
+msgstr "Uma página: o que fizemos, o que encontramos e quanto vai custar para corrigir, com fotografias."
+
+#: patterns/service-detail-intro.php:3
+msgctxt "Pattern title"
+msgid "Service detail: introduction beside a photograph"
+msgstr "Detalhes do serviço: introdução ao lado de fotografia"
+
+#: patterns/service-detail-intro.php:7
+msgctxt "Pattern description"
+msgid "One service introduced: a kicker, a heading, a few paragraphs and a button beside a photograph."
+msgstr "A apresentação de um serviço: um sobretítulo, um título, alguns parágrafos e um botão ao lado de uma fotografia."
+
+#: patterns/service-detail-intro.php:19
+msgid "Maintenance plans for industrial plant"
+msgstr "Planos de manutenção para plantas industriais"
+
+#: patterns/service-detail-intro.php:23
+msgid "Make breakdowns the exception"
+msgstr "Torne as quebras uma exceção"
+
+#: patterns/service-detail-intro.php:27
+msgid "Scheduled inspections, servicing and spares for pumps, compressors, cranes and conveyors, from engineers who know your site."
+msgstr "Inspeções programadas, revisões e peças de reposição para bombas, compressores, pontes rolantes e transportadores, feitas por engenheiros que conhecem a sua planta."
+
+#: patterns/service-detail-intro.php:31
+msgid "Helen Carver, a chartered mechanical engineer, runs our planned-maintenance team. Every site we look after has a named engineer who walks the plant, keeps the asset register up to date and writes a one-page report after every visit: what was done, what was found and what it will cost to put right."
+msgstr "Helen Carver, engenheira mecânica habilitada, comanda a nossa equipe de manutenção preventiva. Cada planta que atendemos tem um engenheiro designado que percorre as instalações, mantém o cadastro de ativos atualizado e escreve um relatório de uma página após cada visita: o que foi feito, o que foi encontrado e quanto vai custar para corrigir."
+
+#: patterns/service-detail-intro.php:35
+msgid "A plan can cover one compressor house or a whole factory, including plant we did not build."
+msgstr "Um plano pode cobrir uma casa de compressores ou uma fábrica inteira, inclusive instalações que não foram construídas por nós."
+
+#: patterns/service-detail-intro.php:40
+msgid "Book a maintenance survey"
+msgstr "Agende uma vistoria de manutenção"
+
+#: patterns/sidebar.php:3
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: patterns/sidebar.php:6
+msgctxt "Pattern description"
+msgid "Search, categories, recent posts, archive and tags, each in a bordered box."
+msgstr "Pesquisa, categorias, posts recentes, arquivo e tags, cada um em uma caixa com borda."
+
+#. translators: Label of the sidebar search form.
+#: patterns/sidebar.php:16
+msgid "Search posts"
+msgstr "Pesquisar posts"
+
+#: patterns/sidebar.php:21
+msgid "Post categories"
+msgstr "Categorias de posts"
+
+#: patterns/sidebar.php:29
+msgid "Recent posts"
+msgstr "Posts recentes"
+
+#: patterns/sidebar.php:37
+msgid "Post archive"
+msgstr "Arquivo de posts"
+
+#: patterns/sidebar.php:45
+msgid "Tag cloud"
+msgstr "Nuvem de tags"
+
+#: patterns/team-contacts.php:3
+msgctxt "Pattern title"
+msgid "Team: key contacts"
+msgstr "Equipe: contatos principais"
+
+#: patterns/team-contacts.php:7
+msgctxt "Pattern description"
+msgid "Four people, each a portrait on a brand-colour rule with a name, a role, one line and an email link. Four across on a desktop, two by two on a tablet, a row each on a phone."
+msgstr "Quatro pessoas, cada uma com um retrato sobre um traço na cor da marca, nome, cargo, uma linha de texto e um link de e-mail. Quatro lado a lado no desktop, duas a duas no tablet e uma por linha no celular."
+
+#: patterns/team-contacts.php:17
+msgid "Key contacts"
+msgstr "Contatos principais"
+
+#: patterns/team-contacts.php:21
+msgid "The people who answer for the work, from the first price to the final inspection."
+msgstr "As pessoas que respondem pelo trabalho, do primeiro orçamento à inspeção final."
+
+#: patterns/team-contacts.php:29
+msgid "A woman in a yellow hard hat and a high-visibility vest, looking straight at the camera"
+msgstr "Uma mulher de capacete amarelo e colete de alta visibilidade, olhando diretamente para a câmera"
+
+#. translators: A job title on the team's key contacts.
+#: patterns/team-contacts.php:37
+msgid "Managing director"
+msgstr "Diretora-geral"
+
+#: patterns/team-contacts.php:41
+msgid "Started here as an apprentice fitter in 1996 and has run the company since 2017."
+msgstr "Começou aqui como aprendiz de mecânica montadora em 1996 e dirige a empresa desde 2017."
+
+#. translators: %s: the first name of the person the email link writes to.
+#: patterns/team-contacts.php:45
+#: patterns/team-contacts.php:69
+#: patterns/team-contacts.php:93
+#: patterns/team-contacts.php:117
+#, php-format
+msgid "Email %s"
+msgstr "Escreva para %s"
+
+#: patterns/team-contacts.php:53
+msgid "A smiling woman in a white hard hat and an orange high-visibility vest"
+msgstr "Uma mulher sorridente de capacete branco e colete laranja de alta visibilidade"
+
+#. translators: A job title on the team's key contacts.
+#: patterns/team-contacts.php:61
+msgid "Head of engineering"
+msgstr "Chefe de engenharia"
+
+#: patterns/team-contacts.php:65
+msgid "Chartered mechanical engineer. Signs off every design before it goes to the fabrication shop."
+msgstr "Engenheira mecânica habilitada. Aprova cada projeto antes de ele seguir para a oficina de fabricação."
+
+#: patterns/team-contacts.php:77
+msgid "A woman in a yellow hard hat and a green neck scarf, turned towards the camera"
+msgstr "Uma mulher de capacete amarelo e lenço verde no pescoço, virada para a câmera"
+
+#. translators: A job title on the team's key contacts.
+#: patterns/team-contacts.php:85
+msgid "Health and safety manager"
+msgstr "Gerente de saúde e segurança"
+
+#: patterns/team-contacts.php:89
+msgid "Writes the safety plan for every site, and can stop any job she is not happy with."
+msgstr "Elabora o plano de segurança de cada obra e pode interromper qualquer serviço com o qual não esteja satisfeita."
+
+#: patterns/team-contacts.php:101
+msgid "A smiling woman with short dark hair in a yellow high-visibility vest"
+msgstr "Uma mulher sorridente de cabelo curto e escuro, com colete amarelo de alta visibilidade"
+
+#. translators: A job title on the team's key contacts.
+#: patterns/team-contacts.php:109
+msgid "Estimating lead"
+msgstr "Líder de orçamentos"
+
+#: patterns/team-contacts.php:113
+msgid "Prices enquiries from drawings or a site survey, usually within five working days."
+msgstr "Orça as solicitações a partir de desenhos ou de uma vistoria técnica, geralmente em até cinco dias úteis."
+
+#: patterns/timeline.php:3
+msgctxt "Pattern title"
+msgid "Timeline: milestones since 1984"
+msgstr "Linha do tempo: marcos desde 1984"
+
+#: patterns/timeline.php:7
+msgctxt "Pattern description"
+msgid "Seven milestones from 1984 to today on a brand-colour rule, the year beside each on a desktop and above it on a phone."
+msgstr "Sete marcos de 1984 até hoje sobre um traço na cor da marca, com o ano ao lado de cada um no desktop e acima dele no celular."
+
+#: patterns/timeline.php:17
+msgid "Four decades on the docks"
+msgstr "Quatro décadas nas docas"
+
+#: patterns/timeline.php:21
+msgid "Milestones from a lock-up on Dock Road to three sites across the North."
+msgstr "Marcos de um pequeno galpão alugado na Dock Road até três unidades no Norte da Inglaterra."
+
+#: patterns/timeline.php:32
+msgid "Founded on the docks"
+msgstr "Fundada nas docas"
+
+#: patterns/timeline.php:36
+msgid "Two pipe fitters rent a lock-up on Dock Road and take on repairs for the ships and warehouses around them."
+msgstr "Dois montadores de tubulação alugam um pequeno galpão na Dock Road e começam a fazer reparos para os navios e armazéns ao redor."
+
+#: patterns/timeline.php:46
+msgid "Our own fabrication shop"
+msgstr "Nossa própria oficina de fabricação"
+
+#: patterns/timeline.php:50
+msgid "We take over the old cooperage next door and fit it out for steel, so our work stops waiting on anyone else's schedule."
+msgstr "Assumimos a antiga tanoaria vizinha e a equipamos para trabalhar com aço, e assim o nosso trabalho deixa de depender da agenda de outras empresas."
+
+#: patterns/timeline.php:60
+msgid "ISO 9001 certification"
+msgstr "Certificação ISO 9001"
+
+#: patterns/timeline.php:64
+msgid "Our quality system is certified to ISO 9001, and our first framework contract with a water utility follows within the year."
+msgstr "Nosso sistema da qualidade é certificado pela ISO 9001, e o nosso primeiro contrato guarda-chuva com uma concessionária de saneamento vem ainda no mesmo ano."
+
+#: patterns/timeline.php:74
+msgid "Our hundredth employee"
+msgstr "Nossa centésima funcionária"
+
+#: patterns/timeline.php:78
+msgid "An apprentice welder becomes the hundredth person on the payroll. Today she runs the fabrication shop."
+msgstr "Uma aprendiz de soldagem se torna a centésima pessoa da folha de pagamento. Hoje ela comanda a oficina de fabricação."
+
+#: patterns/timeline.php:88
+msgid "The Humber bank tank farm"
+msgstr "O parque de tanques às margens do Humber"
+
+#: patterns/timeline.php:92
+msgid "Our largest contract then: twelve process tanks, a pipe bridge and four kilometres of pipework for a chemical plant, built while the old plant kept running."
+msgstr "Nosso maior contrato até então: doze tanques de processo, uma ponte de tubulação e quatro quilômetros de tubulação para uma planta química, construídos enquanto a planta antiga continuava operando."
+
+#: patterns/timeline.php:102
+msgid "A renewables division"
+msgstr "Uma divisão de energias renováveis"
+
+#: patterns/timeline.php:106
+msgid "Our own team for rooftop and ground-mounted solar, battery rooms and substations, and for the wind turbine supply chain on the Humber."
+msgstr "Nossa própria equipe para energia solar em telhados e em solo, salas de baterias e subestações, e para a cadeia de fornecimento de turbinas eólicas no Humber."
+
+#. translators: The last point of the company timeline: the present day.
+#: patterns/timeline.php:112
+msgid "Today"
+msgstr "Hoje"
+
+#: patterns/timeline.php:116
+msgid "640 people on three sites"
+msgstr "640 pessoas em três unidades"
+
+#: patterns/timeline.php:120
+msgid "Engineers, welders, electricians and project managers in Hull, Middlesbrough and Leeds, and still one engineer on every job from the first survey to the handover."
+msgstr "Engenheiros, soldadores, eletricistas e gerentes de projeto em Hull, Middlesbrough e Leeds, e ainda um único engenheiro em cada obra, do primeiro levantamento à entrega."
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Base"
+msgstr "Base"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr "Superfície"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr "Contraste"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr "Suave"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr "Primária"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Primary deep"
+msgstr "Primária escura"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Brand"
+msgstr "Marca"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Destaque"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Accent deep"
+msgstr "Destaque escuro"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "On accent"
+msgstr "Sobre destaque"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Dark"
+msgstr "Escuro"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Charcoal"
+msgstr "Carvão"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Divider"
+msgstr "Divisória"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Overlay"
+msgstr "Sobreposição"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "On dark"
+msgstr "Sobre escuro"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr "Poppins"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Oswald"
+msgstr "Oswald"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System"
+msgstr "Sistema"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Small"
+msgstr "Extra pequeno"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Pequeno"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Médio"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Grande"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Large"
+msgstr "Extra grande"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading"
+msgstr "Título"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr "Enorme"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "20"
+msgstr "20"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "30"
+msgstr "30"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "40"
+msgstr "40"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "50"
+msgstr "50"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "60"
+msgstr "60"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "70"
+msgstr "70"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "80"
+msgstr "80"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Card"
+msgstr "Cartão"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Header"
+msgstr "Cabeçalho"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without banner"
+msgstr "Página sem banner"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page with sidebar"
+msgstr "Página com barra lateral"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post without sidebar"
+msgstr "Post sem barra lateral"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Cabeçalho"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Rodapé"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: styles/colors/colors-1-industry.json
+msgctxt "Style variation name"
+msgid "Industry"
+msgstr "Industry"
+
+#: styles/colors/colors-2-hi-vis.json
+msgctxt "Style variation name"
+msgid "Hi-vis"
+msgstr "Alta visibilidade"
+
+#: styles/colors/colors-3-steel.json
+msgctxt "Style variation name"
+msgid "Steel"
+msgstr "Aço"
+
+#: styles/colors/colors-4-signal.json
+msgctxt "Style variation name"
+msgid "Signal"
+msgstr "Sinalização"
+
+#: styles/colors/colors-5-machine.json
+msgctxt "Style variation name"
+msgid "Machine"
+msgstr "Máquina"
+
+#: styles/colors/colors-6-copper.json
+msgctxt "Style variation name"
+msgid "Copper"
+msgstr "Cobre"
+
+#: styles/colors/colors-7-night-shift.json
+msgctxt "Style variation name"
+msgid "Night shift"
+msgstr "Turno da noite"
+
+#: styles/colors/colors-8-graphite.json
+msgctxt "Style variation name"
+msgid "Graphite"
+msgstr "Grafite"
+
+#: styles/sections/section-1-pale.json
+msgctxt "Style variation name"
+msgid "Pale"
+msgstr "Claro"
+
+#: styles/sections/section-2-dark.json
+msgctxt "Style variation name"
+msgid "Dark"
+msgstr "Escuro"
+
+#: styles/sections/section-3-brand.json
+msgctxt "Style variation name"
+msgid "Brand"
+msgstr "Marca"
+
+#: styles/typography/type-1-poppins.json
+msgctxt "Style variation name"
+msgid "Poppins throughout"
+msgstr "Poppins em tudo"
+
+#: styles/typography/type-2-oswald-poppins.json
+msgctxt "Style variation name"
+msgid "Oswald headings, Poppins text"
+msgstr "Títulos em Oswald, texto em Poppins"
+
+#: styles/typography/type-3-poppins-system.json
+msgctxt "Style variation name"
+msgid "Poppins headings, system text"
+msgstr "Títulos em Poppins, texto do sistema"
+
+#: styles/typography/type-4-oswald-system.json
+msgctxt "Style variation name"
+msgid "Oswald headings, system text"
+msgstr "Títulos em Oswald, texto do sistema"
+
+#: styles/typography/type-5-system.json
+msgctxt "Style variation name"
+msgid "System fonts"
+msgstr "Fontes do sistema"

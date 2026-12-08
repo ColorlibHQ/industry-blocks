@@ -1,0 +1,103 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Dark",
+	"slug": "industry-section-dark",
+	"blockTypes": [
+		"core/group",
+		"core/columns",
+		"core/column"
+	],
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--dark)",
+			"text": "var(--wp--preset--color--on-dark)"
+		},
+		"elements": {
+			"heading": {
+				"color": {
+					"text": "var(--wp--preset--color--overlay)"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--overlay)"
+				},
+				":hover": {
+					"typography": {
+						"textDecoration": "none"
+					}
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--accent)",
+					"text": "var(--wp--preset--color--on-accent)"
+				},
+				"border": {
+					"color": "color-mix(in srgb, var(--wp--preset--color--overlay) 60%, var(--wp--preset--color--accent))"
+				}
+			},
+			"caption": {
+				"color": {
+					"text": "var(--wp--preset--color--on-dark)"
+				}
+			}
+		},
+		"blocks": {
+			"core/navigation": {
+				"color": {
+					"text": "var(--wp--preset--color--overlay)"
+				}
+			},
+			"core/social-links": {
+				"color": {
+					"text": "var(--wp--preset--color--overlay)"
+				}
+			},
+			"core/site-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--overlay)"
+						}
+					}
+				}
+			},
+			"core/post-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "var(--wp--preset--color--overlay)"
+						}
+					}
+				}
+			},
+			"core/quote": {
+				"color": {
+					"background": "transparent"
+				},
+				"border": {
+					"left": {
+						"color": "var(--wp--preset--color--brand)"
+					}
+				}
+			},
+			"core/pullquote": {
+				"border": {
+					"top": {
+						"color": "var(--wp--preset--color--brand)"
+					},
+					"bottom": {
+						"color": "var(--wp--preset--color--brand)"
+					}
+				}
+			},
+			"core/separator": {
+				"color": {
+					"text": "var(--wp--preset--color--on-dark)"
+				}
+			}
+		}
+	}
+}

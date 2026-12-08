@@ -19,12 +19,12 @@ defined( 'ABSPATH' ) || exit;
 <p class="industry-hex industry-icon--tool"></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"style":{"typography":{"textAlign":"center"}},"fontSize":"large"} -->
-<h3 class="wp-block-heading has-text-align-center has-large-font-size">Planned maintenance</h3>
+<!-- wp:heading {"style":{"typography":{"textAlign":"center"}},"fontSize":"large"} -->
+<h2 class="wp-block-heading has-text-align-center has-large-font-size"><?php esc_html_e( 'Planned maintenance', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
-<p class="has-text-align-center">Scheduled inspections, servicing and spares for pumps, compressors, cranes and conveyors, so a breakdown becomes the exception.</p>
+<p class="has-text-align-center"><?php esc_html_e( 'Scheduled inspections, servicing and spares for pumps, compressors, cranes and conveyors, so a breakdown becomes the exception.', 'industry' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -35,12 +35,12 @@ defined( 'ABSPATH' ) || exit;
 <p class="industry-hex industry-icon--building-factory-2"></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"style":{"typography":{"textAlign":"center"}},"fontSize":"large"} -->
-<h3 class="wp-block-heading has-text-align-center has-large-font-size">Design and build</h3>
+<!-- wp:heading {"style":{"typography":{"textAlign":"center"}},"fontSize":"large"} -->
+<h2 class="wp-block-heading has-text-align-center has-large-font-size"><?php esc_html_e( 'Design and build', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
-<p class="has-text-align-center">Plant rooms, mezzanines and production halls designed in-house, fabricated in our own shop and installed by our own crews.</p>
+<p class="has-text-align-center"><?php esc_html_e( 'Plant rooms, mezzanines and production halls designed in-house, fabricated in our own shop and installed by our own crews.', 'industry' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -51,12 +51,12 @@ defined( 'ABSPATH' ) || exit;
 <p class="industry-hex industry-icon--urgent"></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"style":{"typography":{"textAlign":"center"}},"fontSize":"large"} -->
-<h3 class="wp-block-heading has-text-align-center has-large-font-size">Breakdown response</h3>
+<!-- wp:heading {"style":{"typography":{"textAlign":"center"}},"fontSize":"large"} -->
+<h2 class="wp-block-heading has-text-align-center has-large-font-size"><?php esc_html_e( 'Breakdown response', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
-<p class="has-text-align-center">Engineers on call day and night, in vans stocked for the plant they are driving to. Most sites see us within four hours.</p>
+<p class="has-text-align-center"><?php esc_html_e( 'Engineers on call day and night, in vans stocked for the plant they are driving to. Most sites see us within four hours.', 'industry' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>

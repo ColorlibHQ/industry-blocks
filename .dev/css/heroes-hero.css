@@ -1,0 +1,335 @@
+/* Tabler Icons, as the theme's other icons: a mask in the element's colour. */
+.industry-icon--circle-check { --industry-icon: url("assets/icons/circle-check.svg"); }
+
+/* All three carry the page's h1, so their page belongs on the "Page without
+   banner" template. On a template that adds the page banner anyway (the
+   default Pages template every new page gets, Page with sidebar, a post),
+   that banner steps aside: one banner, one h1. Only the template's own
+   banner, a direct child of .wp-site-blocks, is hidden; a slim banner placed
+   in a template stays. */
+.wp-site-blocks:has(.industry-hero--split, .industry-hero--form, .industry-banner--slim) > .industry-banner:not(.industry-banner--slim) {
+	display: none;
+}
+
+/* All three: no word left alone on the last line of a heading, an eyebrow or
+   the copy beneath, whatever the width. */
+.industry-hero--split .industry-hero__title,
+.industry-hero--form .industry-hero__title,
+.industry-hero--split .is-style-industry-eyebrow,
+.industry-hero--form .is-style-industry-eyebrow,
+.industry-banner--slim h1 {
+	text-wrap: balance;
+}
+
+.industry-hero--split .industry-hero__text,
+.industry-hero--form .industry-hero__text,
+.industry-hero__points li,
+.industry-banner--slim .industry-banner__line {
+	text-wrap: pretty;
+}
+
+/* ==========================================================================
+   Hero: split (patterns/hero-split.php)
+
+   The headline on `surface` beside a photograph that runs to the window's
+   edge. The columns span the full width; on a desktop the text column pads
+   its outer side out to the content edge every other section aligns to, so
+   the headline lines up with the logo above it and the sections below it.
+   The columns are a size container so that edge is measured on the page box,
+   not the window: 100vw would count a scrollbar. Sides are logical
+   (inline-start/end), so a right-to-left site mirrors the whole hero.
+   ========================================================================== */
+
+/* A group with a background gets core's 1.25em of padding; the columns carry
+   the height here. */
+.wp-block-group.industry-hero--split {
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+.industry-hero--split > .industry-hero__split {
+	gap: 0;
+	margin-block: 0;
+}
+
+.industry-hero--split .industry-hero__body {
+	box-sizing: border-box;
+	padding-block: var(--wp--preset--spacing--70) var(--wp--preset--spacing--60);
+	padding-inline: var(--wp--style--root--padding-left) var(--wp--style--root--padding-right);
+}
+
+.industry-hero--split .industry-hero__body > * {
+	margin-block: 0;
+}
+
+.industry-hero--split .industry-hero__body > .industry-hero__title {
+	margin-top: 1.25rem;
+	font-weight: 700;
+	line-height: 1.1;
+}
+
+.industry-hero--split .industry-hero__body > .industry-hero__text {
+	margin-top: 1.25rem;
+}
+
+/* The eyebrow leads with a short rule in the brand colour, and a second line
+   keeps its indent. */
+.industry-hero--split .is-style-industry-eyebrow {
+	position: relative;
+	padding-inline-start: 3.5rem;
+}
+
+.industry-hero--split .is-style-industry-eyebrow::before {
+	content: "";
+	position: absolute;
+	inset-inline-start: 0;
+	top: 0.7em;
+	width: 2.5rem;
+	height: 3px;
+	background-color: var(--wp--preset--color--brand);
+}
+
+.wp-block-image.industry-hero__photo {
+	position: relative;
+	margin: 0;
+}
+
+.wp-block-image.industry-hero__photo img {
+	display: block;
+	width: 100%;
+}
+
+/* A photograph given a link (the block's Link control) sits in core's
+   inline-block <a>, which leaves the line's descender as a strip of the
+   ground under it on a phone; as a block the link is the photograph's size.
+   The photograph meets the window's edge, so the link's focus ring is drawn
+   inside it. */
+.wp-block-image.industry-hero__photo a {
+	display: block;
+}
+
+.wp-block-image.industry-hero__photo a:focus-visible {
+	outline-offset: -0.375rem;
+}
+
+/* The caption is the project mosaic's dark tag, on the photograph's foot. Its
+   two lines are split by a line break, so the editor draws it the same. */
+.wp-block-image.industry-hero__photo figcaption {
+	position: absolute;
+	inset-inline-start: 0;
+	bottom: 0;
+	max-width: calc(100% - 2.5rem);
+	margin: 0;
+	padding: 0.625rem 1.125rem;
+	box-sizing: border-box;
+	background-color: var(--wp--preset--color--dark);
+	color: var(--wp--preset--color--on-dark);
+	font-size: var(--wp--preset--font-size--small);
+	line-height: 1.5;
+	text-align: start;
+}
+
+.wp-block-image.industry-hero__photo figcaption strong {
+	color: var(--wp--preset--color--overlay);
+	font-size: var(--wp--preset--font-size--medium);
+	font-weight: 600;
+}
+
+/* On a small phone the tag steps down a size, so it covers less of the
+   photograph. */
+@media (max-width: 480px) {
+	.wp-block-image.industry-hero__photo figcaption {
+		padding: 0.5rem 0.875rem;
+		font-size: var(--wp--preset--font-size--x-small);
+	}
+
+	.wp-block-image.industry-hero__photo figcaption strong {
+		font-size: var(--wp--preset--font-size--small);
+	}
+}
+
+@media (min-width: 782px) {
+	.industry-hero--split > .industry-hero__split {
+		container-type: inline-size;
+		min-height: 36rem;
+	}
+
+	.industry-hero--split .industry-hero__body {
+		padding-block: var(--wp--preset--spacing--80);
+		padding-inline-end: var(--wp--preset--spacing--70);
+		padding-inline-start: var(--wp--style--root--padding-left);
+		padding-inline-start: max(var(--wp--style--root--padding-left), calc((100cqw - var(--wp--style--global--content-size)) / 2));
+	}
+
+	/* The photograph takes the row's height, whatever its own ratio. */
+	.industry-hero--split .industry-hero__media {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.wp-block-image.industry-hero__photo {
+		flex: 1 1 auto;
+		min-height: 20rem;
+	}
+
+	/* `!important` because the editor writes `height: auto` on the image
+	   itself whenever it has an aspect ratio, which is the phone's 4:3.
+	   The column sets the photograph's shape here, so the theme owns the
+	   cover fit: Aspect ratio > Original and a Dimensions reset remove the
+	   block's own `object-fit`, and without this the photograph would be
+	   squeezed into the column. A scale picked in the editor still wins,
+	   since the block writes it on the image. */
+	.wp-block-image.industry-hero__photo img {
+		position: absolute;
+		inset: 0;
+		height: 100% !important;
+		object-fit: cover;
+	}
+
+	/* A link round the photograph takes its place in the column, and the
+	   photograph fills the link in the flow, so the link's focus ring is
+	   drawn over the photograph and outlines all of it. */
+	.wp-block-image.industry-hero__photo a {
+		position: absolute;
+		inset: 0;
+	}
+
+	.wp-block-image.industry-hero__photo a img {
+		position: static;
+	}
+}
+
+/* On a tablet (782 to 959px) an even split leaves the headline four or five
+   lines deep in a 320 to 400px column: there the words take a little more
+   of the row. Only the pattern's own even split changes (core writes a
+   column's width as an inline flex-basis, hence !important); widths set in
+   the editor stay. */
+@media (min-width: 782px) and (max-width: 959px) {
+	.industry-hero--split .industry-hero__body[style*="flex-basis:50%"],
+	.industry-hero--split .industry-hero__body[style*="flex-basis: 50%"] {
+		flex-basis: 58% !important;
+		padding-inline-end: var(--wp--preset--spacing--50);
+	}
+
+	.industry-hero--split .industry-hero__media[style*="flex-basis:50%"],
+	.industry-hero--split .industry-hero__media[style*="flex-basis: 50%"] {
+		flex-basis: 42% !important;
+	}
+}
+
+/* ==========================================================================
+   Hero: with quote form (patterns/hero-quote.php)
+
+   The pitch and three promises on the photograph, the compact quote form on
+   its own `dark` panel beside them. The height is the main hero's
+   (industry-hero--fill): the window less the header.
+   ========================================================================== */
+
+/* Core pads a cover by 1em a side, less than the page's own side padding, so
+   on a phone or a tablet the words would start short of the logo's edge.
+   The slim banner below takes the same edge. */
+.wp-block-cover.industry-hero--form,
+.wp-block-cover.industry-banner--slim {
+	padding-right: var(--wp--style--root--padding-right);
+	padding-left: var(--wp--style--root--padding-left);
+}
+
+.industry-hero--form .wp-block-cover__inner-container > .wp-block-columns {
+	margin-block: 0;
+}
+
+.industry-hero--form .industry-hero__body > * {
+	margin-block: 0;
+}
+
+.industry-hero--form .industry-hero__body > .industry-hero__title {
+	margin-top: 1.25rem;
+	font-weight: 700;
+	line-height: 1.1;
+}
+
+.industry-hero--form .industry-hero__body > .industry-hero__text {
+	margin-top: 1.25rem;
+}
+
+/* Three promises, each behind a check mark in the brand colour. */
+.industry-hero__points {
+	display: grid;
+	gap: 0.875rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-weight: 400;
+}
+
+.industry-hero__points li {
+	position: relative;
+	padding-inline-start: 2.25rem;
+}
+
+.industry-hero__points li::before {
+	content: "";
+	position: absolute;
+	inset-inline-start: 0;
+	top: 0.05em;
+	width: 1.5rem;
+	height: 1.5rem;
+	background-color: var(--wp--preset--color--brand);
+	-webkit-mask: var(--industry-icon) center / contain no-repeat;
+	mask: var(--industry-icon) center / contain no-repeat;
+}
+
+/* The form's own ground, edged in the brand colour along the top. It carries
+   the `quote` anchor the theme's quote buttons link to, so a link lands with
+   the panel's heading clear of the sticky header. */
+.industry-hero__panel {
+	border-top: 4px solid var(--wp--preset--color--brand);
+	box-shadow: 0 24px 48px rgb(0 0 0 / 0.3);
+	scroll-margin-top: calc(var(--industry-header-height) + 1.5rem);
+}
+
+.industry-hero__panel > * {
+	margin-block: 0;
+}
+
+.industry-hero__panel > .wp-block-heading {
+	margin-bottom: 1.25rem;
+}
+
+/* ==========================================================================
+   Page banner: slim (patterns/page-banner-slim.php)
+
+   The template's banner, shorter and left-aligned: the page's title, one line
+   beneath it and the breadcrumb. It keeps every .industry-banner rule and
+   only steps the title down a size, spaces the line and takes the page's
+   side padding (with the quote hero, above).
+   ========================================================================== */
+
+.industry-banner--slim .wp-block-post-title,
+.industry-banner--slim h1 {
+	font-size: var(--wp--preset--font-size--heading);
+}
+
+.industry-banner--slim .wp-block-cover__inner-container .industry-banner__line {
+	margin-top: 0.5rem;
+}
+
+/* The breadcrumb's link is a 44px target without moving the line: the
+   padding makes it taller and the negative margin gives the height back. It
+   grows towards the line's end, never past the edge the title aligns to. */
+.industry-banner--slim .industry-breadcrumb__home a {
+	display: inline-block;
+	min-width: 2.75rem;
+	margin-block: -0.75rem;
+	padding-block: 0.75rem;
+}
+
+/* Every promise gets the check, including one pasted in, which arrives without the item's icon class. */
+.industry-hero__points {
+	--industry-icon: url("assets/icons/circle-check.svg");
+}
+
+/* After a submission the page returns to the form's anchor, 140px above the form in forms.css: enough for a form with nothing over it, but this panel's heading sits 3rem above the form and would land under the sticky header. */
+.industry-hero__panel .industry-form__anchor {
+	top: calc(-1 * (var(--industry-header-height) + 4.5rem));
+}

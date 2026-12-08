@@ -85,6 +85,13 @@
 	outline-offset: 0;
 }
 
+/* Dark mode gives the theme's controls the divider's edge (assets/css/
+   scheme.css, which prints after this file); a focused one still takes the
+   primary edge, or its only cue is the faint outline. */
+.industry-dark .industry-field__control:focus {
+	border-color: var(--wp--preset--color--primary);
+}
+
 /* One height for every single-line control: a date input renders its own
    picker and otherwise comes out taller than the text input beside it. */
 .industry-field__control {
@@ -114,6 +121,18 @@ textarea.industry-field__control {
 
 .industry-field__required {
 	color: var(--wp--preset--color--primary);
+}
+
+/* A line under a control that says what goes in it (the quote form's link to
+   drawings). The control names it with aria-describedby. */
+.industry-field__help {
+	display: block;
+	margin-top: 0.4rem;
+	font-size: var(--wp--preset--font-size--x-small);
+	/* The body's light weight is too thin for words this small. */
+	font-weight: 400;
+	line-height: 1.5;
+	color: var(--wp--preset--color--muted);
 }
 
 /* ---------------------------------------------------------------------------
@@ -199,8 +218,9 @@ textarea.industry-field__control {
 	width: 100%;
 }
 
-/* On a photograph, a visible label is light. */
-.wp-block-cover .industry-field__label {
+/* On a photograph, a visible label is light, and so is a field's help line. */
+.wp-block-cover .industry-field__label,
+.wp-block-cover .industry-field__help {
 	color: var(--wp--preset--color--overlay);
 }
 
@@ -242,6 +262,66 @@ textarea.industry-field__control {
 	.industry-form--split .industry-field--message {
 		grid-column: auto;
 		grid-row: auto;
+	}
+}
+
+/* Full: the quote request section. Labels shown, short answers in pairs,
+   and the fields that need the width (the service, the details, the link to
+   drawings, a contact form's subject) across both columns. Fields keep their
+   order, so the eye and the Tab key travel the same way.
+
+   The pairs are set by the form's own width, not the window's, so a full
+   form in a sidebar or a third of a row is one column too: two columns while
+   two 16rem fields and the gap fit, one under that. A column is never under
+   40% of the form, so a third never fits beside them. */
+.industry-form--full .industry-form__grid {
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, max(16rem, 40%)), 1fr));
+	gap: 1.25rem 1.875rem;
+}
+
+.industry-form--full .industry-field--service,
+.industry-form--full .industry-field--subject,
+.industry-form--full .industry-field--message,
+.industry-form--full .industry-field--drawings {
+	grid-column: 1 / -1;
+}
+
+/* A label that runs to two lines does not leave its * alone on the second. */
+.industry-form--full .industry-field__label {
+	text-wrap: pretty;
+}
+
+/* A textarea sits on the text baseline and leaves a descender's gap under
+   it. The 1.0 layouts keep that gap, as their spacing was set around it; the
+   full layout, and any form with the link to drawings under the message,
+   close it so every row is the same distance from the next. Two rules, so a
+   browser without :has() still reads the first. */
+.industry-form--full textarea.industry-field__control {
+	display: block;
+	min-height: 9.375rem;
+}
+
+.industry-form:has(.industry-field--drawings) textarea.industry-field__control {
+	display: block;
+}
+
+.industry-form--full .industry-form__actions {
+	margin-top: 1.875rem;
+}
+
+/* Capitalised, as the contact form's button, and wider: the one action of
+   the section. */
+.industry-form--full .industry-form__actions .wp-element-button {
+	padding-left: 3.75rem;
+	padding-right: 3.75rem;
+	text-transform: uppercase;
+}
+
+@media (max-width: 599px) {
+	.industry-form--full .industry-form__actions .wp-element-button {
+		width: 100%;
+		padding-left: 1.875rem;
+		padding-right: 1.875rem;
 	}
 }
 

@@ -22,6 +22,7 @@ would be reported, although inc/booking.php builds it for the message field.
 """
 
 import glob
+import json
 import os
 import re
 import sys
@@ -105,6 +106,16 @@ def main():
     all_css = "\n".join(css_text.values())
     unstyled = [name for name in registered if (".is-style-" + name) not in all_css]
     print("%d registered block styles: %s" % (len(registered), ", ".join(registered) or "none"))
+    # Section styles (block style variations, WordPress 6.6+) are registered
+    # by WordPress itself from the JSON files in styles/ that name blockTypes,
+    # not by functions.php. Their colours are in the JSON, so they need no
+    # stylesheet; a rule for one of them is a rule for a registered style.
+    json_styles = set()
+    for path in sorted(glob.glob("styles/**/*.json", recursive=True)):
+        data = json.load(open(path, encoding="utf-8"))
+        if data.get("blockTypes") and data.get("slug"):
+            json_styles.add(data["slug"])
+    print("%d section styles from styles/: %s" % (len(json_styles), ", ".join(sorted(json_styles)) or "none"))
     if unstyled:
         failed = True
         print("\n%d registered block style(s) that no stylesheet styles:" % len(unstyled))
@@ -124,7 +135,8 @@ def main():
                    "is-style-default", "is-style-stripes", "is-style-large", "is-style-plain", "is-style-logos-only",
                    "is-style-pill-shape", "is-style-squared"}
     orphan = sorted(c for c in styled
-                    if c not in emitted_is_style and c[len("is-style-"):] not in registered and c not in core_styles)
+                    if c not in emitted_is_style and c[len("is-style-"):] not in registered
+                    and c[len("is-style-"):] not in json_styles and c not in core_styles)
     if orphan:
         failed = True
         print("\n%d is-style-* rule(s) for a style nothing registers or emits:" % len(orphan))

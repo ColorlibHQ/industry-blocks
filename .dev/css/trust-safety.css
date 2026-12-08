@@ -1,0 +1,38 @@
+/* ==========================================================================
+   Safety record: figures on the accent ground (patterns/safety-record.php)
+
+   The counters' own blocks on the palette's accent, which in the default
+   palette is the yellow of a hi-vis jacket. A disc in the accent would vanish
+   into the band, so the discs turn over: an `on-accent` fill, accent figures
+   and an `on-accent` ring. That is the button pair, reversed, which the
+   palette audit holds at AA in every palette and in dark mode. Two bands of
+   hazard stripes in the same pair edge the band.
+   ========================================================================== */
+
+/* The stripes are two background layers, one along each edge, not ::before
+   and ::after: the editor draws a selected block's outline on ::after, which
+   would pull the bottom band to the top. */
+.industry-safety {
+	background-image:
+		repeating-linear-gradient(-45deg, var(--wp--preset--color--on-accent) 0 0.625rem, transparent 0.625rem 1.25rem),
+		repeating-linear-gradient(-45deg, var(--wp--preset--color--on-accent) 0 0.625rem, transparent 0.625rem 1.25rem);
+	background-position: left top, left bottom;
+	background-size: 100% 0.5rem;
+	background-repeat: no-repeat;
+}
+
+/* Lines of even length, so no word is left alone at a narrow width. */
+.industry-safety .industry-section-head .wp-block-heading {
+	text-wrap: balance;
+}
+
+.industry-safety .industry-counter__number {
+	outline-color: var(--wp--preset--color--on-accent);
+	background-color: var(--wp--preset--color--on-accent);
+	color: var(--wp--preset--color--accent);
+}
+
+/* Two even lines under each figure, never one word left on the second. */
+.industry-safety .industry-counter__label {
+	text-wrap: balance;
+}

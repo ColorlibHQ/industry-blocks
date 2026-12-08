@@ -1,0 +1,143 @@
+/* ==========================================================================
+   Team: key contacts
+
+   Four portraits, each standing on a brand rule like a step's number, with a
+   name, a role, one line and an email link. Four across on a desktop; below
+   1025px each card turns on its side, the portrait beside the words, two to a
+   row down to 782px and one below, so four people do not take four screens.
+   Below 390px a smaller portrait sits beside the name and role only.
+   ========================================================================== */
+
+.industry-team__card > * {
+	margin-block: 0;
+}
+
+.industry-team__card > .wp-block-image.industry-team__photo {
+	margin: 0 0 var(--wp--preset--spacing--40);
+	border-bottom: 3px solid var(--wp--preset--color--brand);
+}
+
+.wp-block-image.industry-team__photo img {
+	display: block;
+	width: 100%;
+}
+
+.industry-team__card > .industry-team__role {
+	color: var(--wp--preset--color--primary);
+	font-weight: 400;
+}
+
+.industry-team__card > .industry-team__line {
+	margin-top: var(--wp--preset--spacing--30);
+}
+
+/* No word left alone on the last line of a paragraph, where supported. */
+.industry-team p {
+	text-wrap: pretty;
+}
+
+/* The link is a 44px target on its own line, behind its envelope. */
+.industry-team__card > .industry-team__contact {
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--20);
+	margin-top: var(--wp--preset--spacing--20);
+}
+
+.industry-team__contact::before {
+	content: "";
+	flex: 0 0 auto;
+	width: 1.25rem;
+	height: 1.25rem;
+	background-color: var(--wp--preset--color--primary);
+	-webkit-mask: var(--industry-icon) center / contain no-repeat;
+	mask: var(--industry-icon) center / contain no-repeat;
+}
+
+.industry-team__contact a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.industry-team__contact a:hover,
+.industry-team__contact a:focus-visible {
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+}
+
+/* Two to a row between 782px and 1024px. Core forbids wrapping above 782px
+   with !important, so the rules name the block as well as the class to
+   outrank it. Below 782px core stacks the columns, one card to a row. */
+@media (min-width: 782px) and (max-width: 1024px) {
+	.wp-block-columns.industry-team__grid {
+		flex-wrap: wrap !important;
+		row-gap: var(--wp--preset--spacing--50) !important;
+	}
+
+	.wp-block-columns.industry-team__grid:not(.is-not-stacked-on-mobile) > .wp-block-column {
+		flex-basis: calc(50% - var(--wp--preset--spacing--40)) !important;
+	}
+}
+
+/* Below 1025px the portrait stands beside the words. The last row takes
+   whatever height the portrait has beyond the words, so short words never
+   get spread out down its side. */
+@media (max-width: 1024px) {
+	.industry-team__card {
+		display: grid;
+		grid-template-columns: 7.5rem minmax(0, 1fr);
+		grid-template-rows: repeat(4, auto) 1fr;
+		column-gap: var(--wp--preset--spacing--40);
+		align-items: start;
+	}
+
+	.industry-team__card > * {
+		grid-column: 2;
+	}
+
+	.industry-team__card > .wp-block-image.industry-team__photo {
+		grid-column: 1;
+		grid-row: 1 / span 5;
+		margin: 0;
+	}
+
+	.industry-team__card > .industry-team__line {
+		margin-top: var(--wp--preset--spacing--20);
+	}
+
+	.industry-team__card > .industry-team__contact {
+		margin-top: 0;
+	}
+}
+
+/* Below 390px the words beside a 7.5rem portrait would get a word or two to
+   a line. The portrait shrinks to 5rem and sits beside the name and role
+   only; the line and the link run the full width underneath. The empty third
+   row takes whatever height the portrait has beyond the name and role. */
+@media (max-width: 389px) {
+	.industry-team__card {
+		grid-template-columns: 5rem minmax(0, 1fr);
+		grid-template-rows: auto auto 1fr auto auto;
+	}
+
+	.industry-team__card > .wp-block-image.industry-team__photo {
+		grid-row: 1 / span 3;
+	}
+
+	.industry-team__card > .industry-team__line,
+	.industry-team__card > .industry-team__contact {
+		grid-column: 1 / -1;
+	}
+
+	.industry-team__card > .industry-team__line {
+		grid-row: 4;
+		margin-top: var(--wp--preset--spacing--30);
+	}
+
+	.industry-team__card > .industry-team__contact {
+		grid-row: 5;
+	}
+}

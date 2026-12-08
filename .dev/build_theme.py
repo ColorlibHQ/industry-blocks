@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Generates theme.json and every style variation from one table of colours.
+Generates theme.json, every style variation and the section styles (Pale,
+Dark, Brand: styles/sections/*.json) from one table of colours.
 
 Industry's brand is the template's safety yellow, #fab700. White on it is
 1.77:1 and it is 1.77:1 against the white page, so it can carry neither a white
@@ -19,7 +20,8 @@ label nor text of its own. The palette therefore splits its jobs:
 
 Nothing here is eyeballed: audit() computes every pair the design produces and
 refuses to write a palette that fails, including the dark-mode palette that
-assets/css/scheme.css derives at runtime.
+assets/css/scheme.css derives at runtime, and every pair each section style
+puts together, under all eight palettes in light and dark mode.
 
 Usage:  python3 .dev/build_theme.py
 """
@@ -196,6 +198,68 @@ DARK_CHECKS = [
     ("on-accent", "accent", 4.5),
     ("accent-deep", "base", 3.0), ("accent-deep", "surface", 3.0),
     ("base", "contrast", 4.5),
+]
+
+# ---------------------------------------------------------------------------
+# Section styles
+# ---------------------------------------------------------------------------
+# Block style variations (WordPress 6.6+ "section styles") for a group, a row
+# of columns or a single column: Styles panel → Pale, Dark or Brand. Each is a
+# theme.json partial in styles/sections/, and its `blockTypes` is what makes
+# WordPress register it as a block style rather than offer it as a whole-site
+# style. Its styles reach inside the section — headings, links, buttons,
+# captions, quotes, separators, the site title, navigation and social icons —
+# and WordPress writes them per block instance, in document order, so a style
+# set on a column inside a section of another style still wins there.
+#
+# One row per style. Colours are palette slugs doing their jobs, or a mix of
+# two, and they hold in all eight palettes and in dark mode: audit() measures
+# every pair below against every palette and against the palette scheme.css
+# derives, and refuses to write anything that falls under AA.
+#
+# - `ground` is the section's background and `body` its running text. The
+#   theme's own components that hard-code a page colour (the kicker, the lede,
+#   step numbers, form labels, the outline and hover button states) take the
+#   body colour inside Dark and Brand: .dev/css/chrome-sections.css sets them
+#   to `inherit`, so `body` on `ground` is their pair too.
+# - `ink` is headings, the site title, navigation and social icons.
+# - Dark is the footer's ground: `overlay` headings and `on-dark` copy, the
+#   pairs CLAUDE.md gives that ground. Its links are `overlay` and underlined;
+#   no slug is a readable coloured text on `dark` in every palette (`primary`
+#   is 3.7:1 there in the template's own colours).
+# - Brand is the button colour: `accent` with `on-accent` words, the one pair
+#   every palette guarantees. Its buttons turn over (`on-accent` fill, `accent`
+#   label), or they would vanish into the ground.
+# - A deep accent (steel blue, signal red) is under 3:1 against `dark`, so a
+#   button on the Dark ground carries the pale hairline the cover buttons use.
+SECTION_BLOCKS = ["core/group", "core/columns", "core/column"]
+
+HAIRLINE = ("mix", "overlay", 60, "accent")
+
+SECTION_STYLES = [
+    {
+        "slug": "industry-section-pale", "title": "Pale",
+        "ground": "surface", "body": "muted", "ink": "contrast",
+        "link": "primary", "link_hover": "primary-deep",
+        "button": ("accent", "on-accent", "accent-deep"),
+        # A quotation keeps its panel: white on the pale ground.
+        "quote": "base", "rule": "brand", "separator": "divider",
+    },
+    {
+        "slug": "industry-section-dark", "title": "Dark",
+        "ground": "dark", "body": "on-dark", "ink": "overlay",
+        "link": "overlay", "link_hover": None,
+        "button": ("accent", "on-accent", HAIRLINE),
+        "quote": None, "rule": "brand", "separator": "on-dark",
+    },
+    {
+        "slug": "industry-section-brand", "title": "Brand",
+        "ground": "accent", "body": "on-accent", "ink": "on-accent",
+        "link": "on-accent", "link_hover": None,
+        "button": ("on-accent", "accent", "on-accent"),
+        # `brand` is the ground itself in half the palettes: rules turn to ink.
+        "quote": None, "rule": "on-accent", "separator": "on-accent",
+    },
 ]
 
 
@@ -418,6 +482,105 @@ def build_type_variation(slug, name, heading, body, weight):
     )
 
 
+def colour_css(expr):
+    """A section style's colour as CSS: a slug, or ("mix", a, percent, b)."""
+    if isinstance(expr, tuple):
+        _, a, percent, b = expr
+        return "color-mix(in srgb, %s %d%%, %s)" % (var(a), percent, var(b))
+    return var(expr)
+
+
+def colour_value(expr, colors):
+    """The same colour as a hex value in one palette, for the audit."""
+    if isinstance(expr, tuple):
+        _, a, percent, b = expr
+        return _mix(colors[a], percent, colors[b])
+    return colors[expr]
+
+
+def link_colour(colour):
+    return od(("color", od(("text", colour_css(colour)))))
+
+
+def build_section_variation(spec):
+    """One section style as a theme.json partial (styles/sections/<slug>.json).
+
+    `slug` names the CSS class (`is-style-<slug>`) and stays fixed; `title`
+    is the label in the Styles panel, translated like every variation title.
+    No padding and no width: a section already has its own, and a padding set
+    here would override the root padding a full-width group lines up with.
+    """
+    fill, label, edge = spec["button"]
+    link = od(("color", od(("text", colour_css(spec["link"])))))
+    if spec["link_hover"]:
+        link[":hover"] = od(("color", od(("text", colour_css(spec["link_hover"])))))
+    else:
+        # The same colour as the words around it: the underline marks a link
+        # and the hover takes it away, as the footer's credit line does.
+        link[":hover"] = od(("typography", od(("textDecoration", "none"))))
+    quote = od()
+    if spec["quote"]:
+        quote["color"] = od(("background", colour_css(spec["quote"])))
+    else:
+        quote["color"] = od(("background", "transparent"))
+    quote["border"] = od(("left", od(("color", colour_css(spec["rule"])))))
+    styles = od(
+        ("color", od(("background", colour_css(spec["ground"])), ("text", colour_css(spec["body"])))),
+        ("elements", od(
+            ("heading", od(("color", od(("text", colour_css(spec["ink"])))))),
+            ("link", link),
+            ("button", od(("color", od(("background", colour_css(fill)), ("text", colour_css(label)))),
+                          ("border", od(("color", colour_css(edge)))))),
+            ("caption", od(("color", od(("text", colour_css(spec["body"])))))),
+        )),
+        ("blocks", od(
+            ("core/navigation", od(("color", od(("text", colour_css(spec["ink"])))))),
+            ("core/social-links", od(("color", od(("text", colour_css(spec["ink"])))))),
+            ("core/site-title", od(("elements", od(("link", link_colour(spec["ink"])))))),
+            ("core/post-title", od(("elements", od(("link", link_colour(spec["ink"])))))),
+            ("core/quote", quote),
+            ("core/pullquote", od(("border", od(("top", od(("color", colour_css(spec["rule"])))),
+                                                ("bottom", od(("color", colour_css(spec["rule"])))))))),
+            ("core/separator", od(("color", od(("text", colour_css(spec["separator"])))))),
+        )),
+    )
+    return od(
+        ("$schema", "https://schemas.wp.org/trunk/theme.json"),
+        ("version", 3), ("title", spec["title"]), ("slug", spec["slug"]),
+        ("blockTypes", SECTION_BLOCKS),
+        ("styles", styles),
+    )
+
+
+def section_checks(spec):
+    """Every pair a section style puts together: (what, foregrounds, background, ratio).
+
+    `foregrounds` is a list, and the best of them counts: a button's edge
+    passes if either its fill or its border stands 3:1 off the ground, which
+    is how .dev/button-boundary.mjs measures it on the page.
+    """
+    fill, label, edge = spec["button"]
+    ground = spec["ground"]
+    checks = [
+        ("text", [spec["body"]], ground, 4.5),
+        ("headings", [spec["ink"]], ground, 4.5),
+        ("links", [spec["link"]], ground, 4.5),
+        ("button label", [label], fill, 4.5),
+        ("button edge", [fill, edge], ground, 3.0),
+    ]
+    if spec["link_hover"]:
+        checks.append(("hovered links", [spec["link_hover"]], ground, 4.5))
+    if spec["quote"]:
+        checks.append(("quotation", [spec["body"]], spec["quote"], 4.5))
+    return checks
+
+
+def section_ratio(check, colors):
+    _, foregrounds, background, _ = check
+    ground = colour_value(background, colors)
+    return max(contrast_ratio(colour_value(fg, colors), ground) for fg in foregrounds)
+
+
 def write(path, data):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
@@ -428,9 +591,15 @@ def write(path, data):
 
 def _mix_with_white(hex_colour, percent):
     """CSS `color-mix(in srgb, <colour> <percent>%, white)`, per channel."""
-    channels = [int(hex_colour[i:i + 2], 16) for i in (1, 3, 5)]
+    return _mix(hex_colour, percent, "#ffffff")
+
+
+def _mix(first, percent, second):
+    """CSS `color-mix(in srgb, <first> <percent>%, <second>)`, per channel."""
+    a = [int(first[i:i + 2], 16) for i in (1, 3, 5)]
+    b = [int(second[i:i + 2], 16) for i in (1, 3, 5)]
     share = percent / 100
-    return "#" + "".join("%02x" % round(c * share + 255 * (1 - share)) for c in channels)
+    return "#" + "".join("%02x" % round(x * share + y * (1 - share)) for x, y in zip(a, b))
 
 
 def _dark_scheme(colors):
@@ -491,6 +660,29 @@ def audit():
     print("\n  for the record: the template's #fab700 is %.2f:1 on white and white on it %.2f:1; #777 is %.2f:1."
           % (contrast_ratio("#fab700", "#ffffff"), contrast_ratio("#ffffff", "#fab700"),
              contrast_ratio("#777777", "#ffffff")))
+
+    # Section styles: every pair of every style, in every palette, light and
+    # dark. The table shows the weakest pair of each, as "light / dark".
+    print("\n  section styles: weakest pair (light / dark mode)")
+    print("  palette       " + "".join("%-16s" % spec["title"] for spec in SECTION_STYLES))
+    for slug, (name, colors) in sorted(COLOR_SETS.items()):
+        dark = _dark_scheme(colors)
+        cells = []
+        for spec in SECTION_STYLES:
+            worst = {}
+            for mode, palette_colors in (("light", colors), ("dark", dark)):
+                for check in section_checks(spec):
+                    ratio = section_ratio(check, palette_colors)
+                    if ratio < check[3]:
+                        problems.append("%s, %s section%s: %s at %.2f, needs %.1f" % (
+                            name, spec["title"], " (dark mode)" if mode == "dark" else "", check[0], ratio, check[3]))
+                    # Judged against what each pair needs: 3:1 edges scale up.
+                    score = ratio * 4.5 / check[3]
+                    worst[mode] = min(worst.get(mode, score), score)
+            cells.append("%5.2f / %-7.2f" % (worst["light"], worst["dark"]))
+        print("  %-13s %s" % (name, " ".join(cells)))
+    print("  (an edge needs 3:1 and is shown scaled to the 4.5 of text, so every cell reads against 4.5)")
+
     if problems:
         raise SystemExit("\nContrast failures:\n  " + "\n  ".join(problems))
 
@@ -509,6 +701,18 @@ def main():
     for slug, (name, heading, body, weight) in sorted(TYPE_SETS.items()):
         written.append(write("styles/typography/%s.json" % slug,
                              build_type_variation(slug, name, heading, body, weight)))
+    # Section styles. WordPress lists them in the order of their file names,
+    # so the files are numbered, as the colour and type variations are. A
+    # style taken out of the table must not linger as a file WordPress would
+    # still register, so the folder holds only these.
+    sections = ["styles/sections/section-%d-%s.json" % (i, spec["slug"].replace("industry-section-", ""))
+                for i, spec in enumerate(SECTION_STYLES, 1)]
+    if os.path.isdir("styles/sections"):
+        for name in os.listdir("styles/sections"):
+            if name.endswith(".json") and "styles/sections/" + name not in sections:
+                os.remove(os.path.join("styles/sections", name))
+    for spec, path in zip(SECTION_STYLES, sections):
+        written.append(write(path, build_section_variation(spec)))
     check_fonts()
     print("\n  %d files written" % len(written))
     for path in written:

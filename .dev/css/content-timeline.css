@@ -1,0 +1,126 @@
+/* ==========================================================================
+   Timeline: milestones on a brand-colour rule (pattern timeline)
+
+   The line is a three-column grid: the years, the rule, the words. Every
+   milestone is a subgrid of it, so all the years share one column, as wide as
+   the widest of them ("Today" in any language), and the rule stays straight.
+   The rule is drawn a segment per milestone, from under its marker to just
+   above the next one; the markers are the theme's hexagon, hollow for the
+   past and filled for the last milestone. On a phone the rule moves to the
+   left edge and the year sits above its title.
+   ========================================================================== */
+
+.industry-timeline .industry-timeline__line {
+	--industry-timeline-gutter: 4.5rem;
+	--industry-timeline-year-size: var(--wp--preset--font-size--heading);
+	--industry-timeline-marker-w: 1.125rem;
+	--industry-timeline-marker-h: 1.3rem;
+	--industry-timeline-marker-top: calc((var(--industry-timeline-year-size) - var(--industry-timeline-marker-h)) / 2);
+	display: grid;
+	grid-template-columns: max-content var(--industry-timeline-gutter) minmax(0, 1fr);
+	max-width: 52rem;
+}
+
+.industry-timeline__line > .industry-timeline__item {
+	position: relative;
+	display: grid;
+	grid-column: 1 / -1;
+	grid-template-columns: subgrid;
+	align-content: start;
+	margin-block: 0;
+	padding-bottom: var(--wp--preset--spacing--50);
+}
+
+.industry-timeline__line > .industry-timeline__item:last-child {
+	padding-bottom: 0;
+}
+
+/* Two classes, or the editor's flow-layout gap wins over the reset. */
+.industry-timeline__line > .industry-timeline__item > * {
+	grid-column: 3;
+	margin-block: 0;
+}
+
+.industry-timeline__item > .industry-timeline__year {
+	grid-column: 1;
+	grid-row: 1 / span 2;
+	color: var(--wp--preset--color--primary);
+	font-size: var(--industry-timeline-year-size);
+	font-weight: 600;
+	line-height: 1;
+	text-align: end;
+	white-space: nowrap;
+}
+
+/* The title's first line sits level with the year beside it. */
+.industry-timeline__item > .wp-block-heading {
+	margin-top: calc((var(--industry-timeline-year-size) - 1.2em) / 2);
+	margin-bottom: 0.5rem;
+}
+
+/* The marker, centred on the rule's column and on the year's line. Both grid
+   lines are named: for an absolutely positioned child an `auto` end line is
+   the container's edge, not the next line. */
+.industry-timeline__item::before {
+	content: "";
+	position: absolute;
+	grid-column: 2 / 3;
+	inset-inline-start: calc(50% - var(--industry-timeline-marker-w) / 2);
+	top: var(--industry-timeline-marker-top);
+	width: var(--industry-timeline-marker-w);
+	height: var(--industry-timeline-marker-h);
+	background-color: var(--wp--preset--color--brand);
+	-webkit-mask: url("assets/icons/hexagon-filled.svg") center / contain no-repeat, url("assets/icons/hexagon-filled.svg") center / 48% no-repeat;
+	mask: url("assets/icons/hexagon-filled.svg") center / contain no-repeat, url("assets/icons/hexagon-filled.svg") center / 48% no-repeat;
+	-webkit-mask-composite: xor;
+	mask-composite: exclude;
+}
+
+/* The rule, from under this marker to just above the next one. */
+.industry-timeline__item::after {
+	content: "";
+	position: absolute;
+	grid-column: 2 / 3;
+	inset-inline-start: calc(50% - 1.5px);
+	top: calc(var(--industry-timeline-marker-top) + var(--industry-timeline-marker-h) + 0.5rem);
+	bottom: calc(0.5rem - var(--industry-timeline-marker-top));
+	width: 3px;
+	background-color: var(--wp--preset--color--brand);
+}
+
+/* Where the line has got to: a filled marker, and no rule beyond it. */
+.industry-timeline__line > .industry-timeline__item:last-child::before {
+	-webkit-mask: url("assets/icons/hexagon-filled.svg") center / contain no-repeat;
+	mask: url("assets/icons/hexagon-filled.svg") center / contain no-repeat;
+}
+
+.industry-timeline__line > .industry-timeline__item:last-child::after {
+	content: none;
+}
+
+@media (max-width: 599px) {
+	.industry-timeline .industry-timeline__line {
+		--industry-timeline-gutter: 2.25rem;
+		--industry-timeline-year-size: var(--wp--preset--font-size--x-large);
+		grid-template-columns: var(--industry-timeline-gutter) minmax(0, 1fr);
+	}
+
+	.industry-timeline__line > .industry-timeline__item > * {
+		grid-column: 2;
+		grid-row: auto;
+	}
+
+	.industry-timeline__item > .industry-timeline__year {
+		margin-bottom: 0.5rem;
+		text-align: start;
+	}
+
+	.industry-timeline__item > .wp-block-heading {
+		margin-top: 0;
+	}
+
+	.industry-timeline__item::before,
+	.industry-timeline__item::after {
+		grid-column: 1 / 2;
+	}
+}

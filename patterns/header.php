@@ -24,8 +24,8 @@ defined( 'ABSPATH' ) || exit;
 <!-- wp:social-link {"url":"#","service":"youtube"} /--></ul>
 <!-- /wp:social-links -->
 
-<!-- wp:paragraph {"className":"industry-topbar__contacts","textColor":"overlay"} -->
-<p class="industry-topbar__contacts has-overlay-color has-text-color"><a href="tel:+441632960214">+44 1632 960 214</a><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></p>
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"industry/site-details","args":{"key":"contact_links"}}},"name":"<?php echo esc_attr_x( 'Phone and email', 'Block name', 'industry' ); ?>"},"className":"industry-topbar__contacts","textColor":"overlay"} -->
+<p class="industry-topbar__contacts has-overlay-color has-text-color"><?php echo wp_kses_post( industry_site_detail( 'contact_links' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -42,7 +42,7 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"industry-scheme-toggle"} -->
-<div class="wp-block-button industry-scheme-toggle"><a class="wp-block-button__link wp-element-button" href="#"><span class="screen-reader-text">Switch between light and dark mode</span></a></div>
+<div class="wp-block-button industry-scheme-toggle"><a class="wp-block-button__link wp-element-button" href="#"><span class="screen-reader-text"><?php esc_html_e( 'Switch between light and dark mode', 'industry' ); ?></span></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

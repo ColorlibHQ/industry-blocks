@@ -15,6 +15,8 @@ Industry is a full site editing theme for industrial manufacturers, engineering 
 
 It is built from the Industry HTML template: the charcoal top bar over the white navigation, the full-screen hero, the hexagon features, the about block beside the quote form, the ringed counters, the project mosaic and the dark footer are all there, as blocks you can edit.
 
+It also has the pages a contractor's site grows into: a case study, a service in depth, careers with open roles and apprenticeships, the team, the company's history, accreditations, a safety record, client logos, locations, downloads for a tender pack and questions and answers. Each comes as a whole page in the dialog a new page opens with, and as sections to insert anywhere. Your phone number, email and address go in once, under Settings → General.
+
 Activate it on a new site and it builds the pages for you — Home, About, Services, Projects, Blog and Contact — with a menu to match. On a site that already has pages it leaves them alone.
 
 Eight colour palettes and five type pairings, each checked for contrast before release rather than by eye. Visitor-facing dark mode that follows the reader's system setting until they choose for themselves. WooCommerce is styled if you install it and loads nothing if you do not.

@@ -6,3 +6,4 @@ node_modules
 # Local only: side-by-side renders (third-party template photos) and the build report.
 .dev/compare/
 .dev/REPORT.md
+__pycache__/

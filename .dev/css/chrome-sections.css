@@ -1,0 +1,235 @@
+/* ==========================================================================
+   Section styles: Pale, Dark and Brand (Styles panel of a group, a row of
+   columns or a column)
+
+   The styles themselves are theme.json partials in styles/sections/, written
+   by .dev/build_theme.py, which audits every pair they make in all eight
+   palettes and in dark mode. WordPress prints them per block instance, so
+   headings, links, buttons, captions, quotes, separators, the site title,
+   navigation and social icons follow whichever style is nearest.
+
+   What theme.json cannot reach is the theme's own components, which take a
+   page colour by class: the kicker and the lede are `primary` and `contrast`,
+   the outline button's label is `contrast`, and every button hover turns the
+   fill to `on-accent`, which is the Brand ground itself and nearly the Dark
+   one. Inside Dark and Brand they take the section's own words instead, by
+   `inherit` and `currentColor` rather than a slug, so they stay right in
+   every palette, in dark mode, and inside a column given another style.
+   Pale is the page's own colours on the pale ground and needs nothing here.
+
+   Nesting. A Pale column inside a Dark or Brand row is the page again, so
+   every rule below stops at it: the subject carries
+       :not(:where(:is(<dark>, <brand>) <pale> *))
+   which adds no specificity. The rules for Brand alone stop at a nested Dark
+   as well (Dark keeps its own yellow marks). A third level of nesting, Dark
+   in Pale in Dark, takes the outer style's rules: not worth the selectors.
+   ========================================================================== */
+
+/* A group, a row of columns or a column given its ground by a section style
+   is padded as core pads a group given a background colour, so its words
+   never touch the edge of the ground. Padding set on the block, and the root
+   padding of a full-width section, win over this. */
+:where(.wp-block-group, .wp-block-columns, .wp-block-column):where([class*="is-style-industry-section-"]) {
+	padding: var(--wp--style--block-background-padding, 1.25em 2.375em);
+}
+
+/* WordPress takes the side padding off any group nested in the padded page
+   (it already sits inside the page's padding), which would put a styled box's
+   words on the edge of its ground. Padding set on the block still wins: it
+   is an inline style. */
+.has-global-padding :is(.wp-block-group, .wp-block-columns)[class*="is-style-industry-section-"]:not(.alignfull) {
+	padding-right: 2.375em;
+	padding-left: 2.375em;
+}
+
+/* Small coloured text, labels and quiet captions take the section's words. */
+:is(.is-style-industry-section-dark, .is-style-industry-section-brand) :is(
+	.industry-kicker,
+	.is-style-industry-eyebrow:not(.has-text-color),
+	.industry-lede,
+	.industry-step__number,
+	.industry-hex,
+	.industry-contact-item strong,
+	.industry-contact-item > .industry-details-value,
+	.wp-block-quote cite,
+	.industry-quote__name,
+	.industry-field__label,
+	.industry-field__required,
+	.industry-news .industry-news__meta,
+	.industry-news .wp-block-post-author__name,
+	.industry-post__meta,
+	.wp-block-query-pagination a,
+	.wp-block-post-navigation-link a,
+	.industry-counts a,
+	.industry-recent .wp-block-latest-posts__post-title,
+	.industry-recent .wp-block-latest-posts__post-date
+):not(:where(:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .is-style-industry-section-pale *)) {
+	color: inherit;
+}
+
+/* Hovers that turn a word `primary` keep the section's words and underline. */
+:is(.is-style-industry-section-dark, .is-style-industry-section-brand) :is(
+	.industry-news .industry-news__title a:hover,
+	.industry-news .industry-news__title a:focus-visible,
+	.industry-contact-item a:hover,
+	.industry-contact-item a:focus-visible,
+	.industry-post__meta a:hover,
+	.wp-block-post-navigation-link a:hover,
+	.industry-counts a:hover,
+	.industry-recent .wp-block-latest-posts__post-title:hover
+):not(:where(:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .is-style-industry-section-pale *)) {
+	color: inherit;
+	text-decoration: underline;
+}
+
+:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .industry-sector:hover > .wp-block-heading:not(:where(:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .is-style-industry-section-pale *)) {
+	color: inherit;
+}
+
+/* Icons drawn in `primary` (the contact details) take the words' colour. */
+:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .industry-contact-item:not(:where(:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .is-style-industry-section-pale *))::before {
+	background-color: currentColor;
+}
+
+/* Hairlines drawn in `divider` are meant for a pale page; on these grounds a
+   faint line in the words' colour does the same job. */
+:is(.is-style-industry-section-dark, .is-style-industry-section-brand) :is(
+	.industry-news .industry-news__meta,
+	.is-style-industry-box,
+	.industry-counts li
+):not(:where(:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .is-style-industry-section-pale *)) {
+	border-color: color-mix(in srgb, currentColor 30%, transparent);
+}
+
+/* A ruled list's hover line is `brand`: kept on Dark, the words' colour on
+   Brand (below), where `brand` can be the ground itself. */
+.is-style-industry-section-dark .industry-counts li:hover:not(:where(:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .is-style-industry-section-pale *)) {
+	border-color: var(--wp--preset--color--brand);
+}
+
+/* --------------------------------------------------------------------------
+   Buttons. The fill, label and edge come from the section style. The theme's
+   hover turns a button over to `on-accent`: on Brand that is the button's
+   own fill, so nothing would change, and on Dark it is a near-black button on
+   a near-black ground. Here a hovered button empties to an outline in the
+   section's words instead, as buttons on a photograph do. The Outline style
+   and the dark-mode switch take the section's words; the Outline style
+   fills under the pointer, as it does on the page, and the Dark style (a
+   `contrast` fill, which cannot show on these grounds) is that fill at rest
+   (below).
+   -------------------------------------------------------------------------- */
+
+:is(.is-style-industry-section-dark, .is-style-industry-section-brand) :is(
+	.wp-block-button:not(.industry-scheme-toggle):not(.industry-play):not(.is-style-industry-outline) > .wp-block-button__link:is(:hover, :focus-visible),
+	.industry-form__actions .wp-element-button:is(:hover, :focus-visible),
+	.wp-block-post-comments-form .wp-element-button:is(:hover, :focus-visible)
+):not(:where(:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .is-style-industry-section-pale *)) {
+	background: transparent;
+	border-color: currentColor;
+	color: inherit;
+}
+
+:is(.is-style-industry-section-dark, .is-style-industry-section-brand) :is(
+	.wp-block-button.is-style-industry-outline > .wp-block-button__link,
+	.wp-block-button.industry-scheme-toggle > .wp-block-button__link,
+	.wp-block-button.industry-scheme-toggle > .wp-block-button__link:is(:hover, :focus-visible)
+):not(:where(:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .is-style-industry-section-pale *)) {
+	color: inherit;
+}
+
+/* Filled in the section's words, lettered in its ground: the pair its
+   headings make (Dark) and its buttons (Brand), both audited. On the page
+   the Outline style fills under the pointer and the Dark style is filled at
+   rest; here they do the same, in the colours that show on the ground. The
+   Dark style empties to the outline under the pointer, as every button here
+   does. Each stops at a nested style of another kind. */
+.is-style-industry-section-dark :is(
+	.wp-block-button.is-style-industry-outline > .wp-block-button__link:is(:hover, :focus-visible),
+	.wp-block-button.is-style-industry-dark > .wp-block-button__link
+):not(:where(.is-style-industry-section-dark :is(.is-style-industry-section-pale, .is-style-industry-section-brand) *)) {
+	background: var(--wp--preset--color--overlay);
+	border-color: var(--wp--preset--color--overlay);
+	color: var(--wp--preset--color--dark);
+}
+
+.is-style-industry-section-brand :is(
+	.wp-block-button.is-style-industry-outline > .wp-block-button__link:is(:hover, :focus-visible),
+	.wp-block-button.is-style-industry-dark > .wp-block-button__link
+):not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *)) {
+	background: var(--wp--preset--color--on-accent);
+	border-color: var(--wp--preset--color--on-accent);
+	color: var(--wp--preset--color--accent);
+}
+
+/* The newsletter's square button is styled by class in forms.css, which
+   outranks the section style's button colours; it takes the same ones here
+   (SECTION_STYLES in .dev/build_theme.py, where they are audited). */
+.is-style-industry-section-dark .industry-form__round:not(:where(:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .is-style-industry-section-pale *)) {
+	border-color: color-mix(in srgb, var(--wp--preset--color--overlay) 60%, var(--wp--preset--color--accent));
+}
+
+.is-style-industry-section-brand .industry-form__round:not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *)) {
+	background: var(--wp--preset--color--on-accent);
+	border-color: var(--wp--preset--color--on-accent);
+	color: var(--wp--preset--color--accent);
+}
+
+:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .industry-form__round:is(:hover, :focus-visible):not(:where(:is(.is-style-industry-section-dark, .is-style-industry-section-brand) .is-style-industry-section-pale *)) {
+	background: transparent;
+	border-color: currentColor;
+	color: inherit;
+}
+
+/* --------------------------------------------------------------------------
+   Brand: `brand` is the ground itself in half the palettes, so what it draws
+   (rules, the logo mark, stars, a filled hexagon, the counters' rings, the
+   reviews slider's current dot) turns to the words' colour, and the
+   counters' accent disc turns over as Brand's buttons do. These stop at a
+   nested Pale or Dark, which keep their own marks.
+   -------------------------------------------------------------------------- */
+
+.is-style-industry-section-brand :is(
+	.wp-block-separator.is-style-industry-bar:not(.is-style-wide):not(.is-style-dots),
+	.industry-step__number
+):not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *)) {
+	border-top-color: currentColor;
+}
+
+/* Pseudo-elements cannot go inside :is(), so these are spelled out. */
+.is-style-industry-section-brand .wp-block-site-title:not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *))::before,
+.is-style-industry-section-brand .industry-stars:not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *))::before,
+.is-style-industry-section-brand .industry-feature:hover .industry-hex:not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *))::before {
+	background-color: currentColor;
+}
+
+.is-style-industry-section-brand .industry-stars:not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *)) {
+	background: color-mix(in srgb, currentColor 30%, transparent);
+}
+
+.is-style-industry-section-brand .industry-feature:hover .industry-hex:not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *))::after {
+	background-color: var(--wp--preset--color--accent);
+}
+
+.is-style-industry-section-brand .industry-counts li:hover:not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *)) {
+	border-color: currentColor;
+}
+
+/* The counter's disc and ring: an `on-accent` disc with an `accent` figure
+   (the pair Brand's buttons use, audited) inside an `on-accent` ring. */
+.is-style-industry-section-brand .industry-counter__number:not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *)) {
+	outline-color: var(--wp--preset--color--on-accent);
+	background-color: var(--wp--preset--color--on-accent);
+	color: var(--wp--preset--color--accent);
+}
+
+/* The reviews slider's dots are buttons, which do not inherit the colour of
+   the words around them; the current one is drawn solid in the words'
+   colour, the others faint in it. */
+.is-style-industry-section-brand .industry-slider__dot:not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *)) {
+	color: inherit;
+	background: color-mix(in srgb, currentColor 40%, transparent);
+}
+
+.is-style-industry-section-brand .industry-slider__dot[aria-current="true"]:not(:where(.is-style-industry-section-brand :is(.is-style-industry-section-pale, .is-style-industry-section-dark) *)) {
+	background: currentColor;
+}

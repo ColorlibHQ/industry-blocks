@@ -52,6 +52,21 @@
 				apply( ! isDark() );
 				Array.prototype.forEach.call( buttons, label );
 			} );
+
+			// It is a link with role="button", and a link answers Enter only.
+			// Space is what a button promises, so take it here: hold the
+			// page still on keydown and switch on keyup, as a button does.
+			button.addEventListener( 'keydown', function ( event ) {
+				if ( ' ' === event.key ) {
+					event.preventDefault();
+				}
+			} );
+			button.addEventListener( 'keyup', function ( event ) {
+				if ( ' ' === event.key ) {
+					event.preventDefault();
+					button.click();
+				}
+			} );
 		} );
 
 		// Follow the system until someone chooses for themselves.

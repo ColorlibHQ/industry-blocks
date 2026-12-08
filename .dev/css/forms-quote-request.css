@@ -1,0 +1,139 @@
+/* ==========================================================================
+   Quote: full request form (patterns/quote-request.php)
+
+   The kicker, the heading, a line of copy and the full quote form in the
+   wide column (the form's own layout is in assets/css/forms.css); beside
+   them a dark card with the three steps that follow the button and the
+   breakdown line.
+   ========================================================================== */
+
+.industry-quote-request__form > * {
+	margin-block: 0;
+}
+
+.industry-quote-request__form > .wp-block-heading {
+	margin-top: 0.625rem;
+}
+
+.industry-quote-request__form > .industry-lede {
+	margin-top: 1.25rem;
+}
+
+/* core/shortcode wraps the form in a paragraph, which the browser closes
+   before the form and opens again after it: two empty paragraphs. */
+.industry-quote-request__form > .industry-form {
+	margin-top: var(--wp--preset--spacing--50);
+}
+
+/* Side by side from 960px, where the header's navigation opens out. Under
+   it a third of the row is too narrow for the card (its heading took two
+   lines and the breakdown number broke in two), so the card goes under the
+   form, as core/columns already puts it under 782px. */
+@media (max-width: 959px) {
+	.industry-quote-request > .wp-block-columns {
+		flex-wrap: wrap !important;
+	}
+
+	.industry-quote-request > .wp-block-columns > .wp-block-column {
+		flex-basis: 100% !important;
+	}
+}
+
+/* The card's lines are short: no step and no line ends on a word alone. */
+.industry-quote-request__next {
+	text-wrap: pretty;
+}
+
+.industry-quote-request__next > * {
+	margin-block: 0;
+}
+
+.industry-quote-request__next > * + * {
+	margin-top: 1.875rem;
+}
+
+.industry-quote-request__next a {
+	color: var(--wp--preset--color--overlay);
+}
+
+.industry-quote-request__next a:hover,
+.industry-quote-request__next a:focus-visible {
+	text-decoration: none;
+}
+
+/* The steps, numbered 01 to 03 as the process section numbers its own. The
+   numbers start on the heading's edge and the words on the breakdown text's.
+   A list marker cannot do that: it ends where the words start, so its left
+   edge moves with the width of its digits. Turning the markers off does not
+   take the list role from an <ol> (Safari's heuristic does that only to an
+   unordered list), and the drawn number is read out before each step. In
+   the editor each step's words sit in a block of their own inside the <li>,
+   so the number is placed, not flowed. */
+.industry-quote-request__steps {
+	padding-inline-start: 2.5rem;
+	list-style-type: none;
+	counter-reset: industry-quote-request-step;
+}
+
+.industry-quote-request__steps > li {
+	position: relative;
+	counter-increment: industry-quote-request-step;
+}
+
+.industry-quote-request__steps > li + li {
+	margin-top: 1.25rem;
+}
+
+/* Large and bold, so the brand colour is held to 3:1 on `dark`, which every
+   palette's brand passes. 1lh is the step's own line height, so the number
+   sits on the title's line; a browser without the unit takes the body's 1.7
+   and sets it a few pixels low. */
+.industry-quote-request__steps > li::before {
+	content: counter(industry-quote-request-step, decimal-leading-zero);
+	position: absolute;
+	top: 0;
+	inset-inline-start: -2.5rem;
+	color: var(--wp--preset--color--brand);
+	font-size: 1.25rem;
+	font-weight: 700;
+	line-height: 1.7;
+	line-height: 1lh;
+}
+
+.industry-quote-request__steps strong {
+	color: var(--wp--preset--color--overlay);
+	font-weight: 600;
+}
+
+/* The breakdown line, under the brand-colour rule, with the phone icon on
+   the heading's edge and the words on the steps' edge. */
+.industry-quote-request__breakdown {
+	position: relative;
+	min-height: 1.75rem;
+	padding-inline-start: 2.5rem;
+}
+
+.industry-quote-request__breakdown::before {
+	content: "";
+	position: absolute;
+	inset-inline-start: 0;
+	top: 0.15rem;
+	width: 1.75rem;
+	height: 1.75rem;
+	background-color: var(--wp--preset--color--brand);
+	-webkit-mask: var(--industry-icon) center / contain no-repeat;
+	mask: var(--industry-icon) center / contain no-repeat;
+}
+
+.industry-quote-request__breakdown strong {
+	color: var(--wp--preset--color--overlay);
+	font-size: var(--wp--preset--font-size--large);
+	font-weight: 600;
+}
+
+/* The number is the card's one urgent action: it keeps to one line. As an
+   inline block it breaks only when a whole line cannot hold it (very large
+   text in a narrow window), where nowrap would push it out of the card. */
+.industry-quote-request__breakdown a {
+	display: inline-block;
+}

@@ -53,6 +53,7 @@ are separate from the theme's.
 ```bash
 python3 .dev/build_theme.py        # theme.json + styles/**; audits every palette (and dark mode), refuses a failing one
 python3 .dev/build_patterns.py     # patterns/*.php (deletes and rewrites them all)
+python3 .dev/build_css.py          # .dev/css/*.css -> the generated block at the end of style.css (one fragment per feature)
 node    .dev/build-fonts.mjs       # assets/fonts: Poppins 300–700 + Oswald variable, latin + latin-ext
 
 # A throwaway WordPress on this theme's port (9493). Restart it after any
@@ -84,8 +85,13 @@ Playground with `.dev/blueprint-themecheck.json`, then `node .dev/theme-check.mj
 | Every section, part body, hidden partial and page | `.dev/build_patterns.py` (+ `.dev/patternlib.py`) → `patterns/*.php` |
 | Header / footer / sidebar parts | `parts/*.html`, each one `wp:pattern` reference |
 | Templates (14) | `templates/*.html` — hand-written, validated by validate-blocks |
-| Components, block styles, header, icons | `style.css` (also the editor stylesheet) |
-| Quote, contact and newsletter forms | `inc/enquiry.php` (`[industry_form type= layout= button=]`) + `assets/css/forms.css` |
+| Components, block styles, header, icons | `style.css` (also the editor stylesheet); new features' CSS in `.dev/css/<feature>.css` via `build_css.py` |
+| New sections / pages | `.dev/sections/<feature>.py` (see its README), helpers in `.dev/sectionlib.py` |
+| Quote, contact and newsletter forms | `inc/enquiry.php` (`[industry_form type= layout= drawings= button=]`) + `inc/forms.php` + `assets/css/forms.css` (loaded only on pages with a form) |
+| Business details (Settings → General), block bindings, JSON-LD | `inc/site-details.php`, `inc/site-details-bindings.php`, `inc/schema.php`; patterns use `detailslib.py` or the `PHONE_LINK`/`EMAIL_LINK`/`*_HREF` constants in `sectionlib.py`, never a literal number |
+| Responsive photographs, srcset/sizes, the page's one priority image | `inc/images.php` + `assets/images/manifest.json` (from `.dev/build_images.mjs`) |
+| Template banner left out under a page's own hero | `inc/page-banner.php` (keep its class list in step with the heroes and the case study banner) |
+| Accessibility helpers (heading levels, skip target) | `inc/accessibility.php` |
 | Starter pages + menu on activation | `inc/front-page-setup.php` |
 | Dark mode | `inc/scheme.php`, `assets/css/scheme.css`, `assets/js/scheme-toggle.js` |
 | Reveals, counters, reviews slider, video popup, header shadow | `assets/js/interactions.js` |
@@ -96,6 +102,14 @@ Playground with `.dev/blueprint-themecheck.json`, then `node .dev/theme-check.mj
 
 ## Conventions that matter
 
+- **Every human-readable pattern string is wrapped** with the helpers in
+  `.dev/sectionlib.py`: `t()` plain text (`esc_html_e`; `context=`/`note=` for
+  ambiguous words), `tm()` text with markup (`wp_kses_post( __() )`), `ta()`
+  attribute values and anything inside a block comment's JSON (`esc_attr__`),
+  `tf()` placeholders (`sprintf`, URLs are arguments, never part of the msgid).
+  Source strings use the plain character (`&`, `\u00a9`), never an entity, and
+  never contain `--`. Not wrapped: person names, phone, email, URLs, figures.
+  Regenerate the .pot after adding strings (command under Release checklist).
 - **Never hand-write pattern markup.** Generate it, then `normalize-blocks.mjs`
   re-serialises it through the real `wp.blocks.serialize`.
 - **Colours are palette slugs that name jobs.** `brand` is the template's
@@ -140,4 +154,5 @@ Playground with `.dev/blueprint-themecheck.json`, then `node .dev/theme-check.mj
 4. `compare.mjs` and look at the renders.
 5. Bump `Version:` (style.css), `INDUSTRY_VERSION` (functions.php), `Stable tag:`
    (readme.txt) and add a changelog entry.
-6. `build-zip.sh`, Theme Check the built theme, regenerate the .pot.
+6. `build-zip.sh`, Theme Check the built theme, regenerate the .pot:
+   `wp i18n make-pot . languages/industry.pot --slug=industry --domain=industry --exclude=.dev,node_modules`.

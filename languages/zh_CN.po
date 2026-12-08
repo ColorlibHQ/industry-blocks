@@ -1,0 +1,3348 @@
+# Simplified Chinese (China) translation of the Industry theme.
+# Copyright (C) 2026 Colorlib
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Industry 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/industry\n"
+"POT-Creation-Date: 2026-12-08T22:29:25+00:00\n"
+"PO-Revision-Date: 2026-12-08 22:43+0000\n"
+"Last-Translator: Colorlib\n"
+"Language-Team: Chinese (China)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: industry\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Industry"
+msgstr "Industry"
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://colorlib.com/wp/themes/industry/"
+msgstr "https://colorlib.com/wp/themes/industry/"
+
+#. Description of the theme
+#: style.css:6
+msgid "A block theme for industrial manufacturers, engineering contractors and construction firms. Services and market sectors, a project mosaic with a lightbox, counters, client reviews beside a video, a quote request form, contact and newsletter forms that need no plugin — eight colour palettes, five type pairings, visitor dark mode and WooCommerce support. Full site editing throughout."
+msgstr "专为工业制造商、工程承包商和建筑企业打造的区块主题。包含服务项目与行业领域、带灯箱的项目拼图墙、数字计数器、与视频并排的客户评价、报价申请表单，以及无需插件的联系表单和新闻通讯订阅表单；提供八套配色方案、五种字体搭配和访客可切换的深色模式，并兼容 WooCommerce。全站均可在站点编辑器中自由定制。"
+
+#. Author of the theme
+#: style.css:4
+msgid "Colorlib"
+msgstr "Colorlib"
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://colorlib.com/"
+msgstr "https://colorlib.com/"
+
+#: functions.php:71
+msgid "Eyebrow"
+msgstr "眉题"
+
+#: functions.php:74
+msgid "Bordered box"
+msgstr "带边框容器"
+
+#: functions.php:77
+msgid "Dark"
+msgstr "深色"
+
+#: functions.php:78
+msgid "Outline"
+msgstr "轮廓"
+
+#: functions.php:81
+msgid "Accent bar"
+msgstr "强调色短线"
+
+#: functions.php:84
+msgid "Plain icons"
+msgstr "简洁图标"
+
+#: functions.php:132
+msgid "Video"
+msgstr "视频"
+
+#: functions.php:133
+msgid "Close video"
+msgstr "关闭视频"
+
+#. translators: %d: slide number.
+#: functions.php:135
+#, php-format
+msgid "Show review %d"
+msgstr "显示第 %d 条评价"
+
+#: functions.php:136
+msgid "Client reviews"
+msgstr "客户评价"
+
+#: functions.php:150
+msgid "Industry: sections"
+msgstr "Industry：版块"
+
+#: functions.php:151
+msgid "Full-width sections for building pages."
+msgstr "用于搭建页面的全宽版块。"
+
+#: functions.php:154
+msgid "Industry: pages"
+msgstr "Industry：页面"
+
+#: functions.php:155
+msgid "Complete page layouts."
+msgstr "完整的页面布局。"
+
+#: inc/enquiry.php:59
+msgid "Your name"
+msgstr "您的姓名"
+
+#: inc/enquiry.php:65
+#: inc/site-details.php:288
+#: inc/site-details.php:578
+msgid "Email address"
+msgstr "电子邮箱地址"
+
+#: inc/enquiry.php:74
+msgid "Service"
+msgstr "服务项目"
+
+#: inc/enquiry.php:78
+msgid "Choose a service"
+msgstr "请选择服务项目"
+
+#: inc/enquiry.php:81
+msgid "Company"
+msgstr "公司名称"
+
+#: inc/enquiry.php:89
+#: inc/site-details.php:269
+#: inc/site-details.php:565
+msgid "Phone number"
+msgstr "电话号码"
+
+#: inc/enquiry.php:95
+msgid "Project details: site, scope and timing"
+msgstr "项目详情：现场位置、工作范围和时间安排"
+
+#: inc/enquiry.php:106
+msgid "Link to drawings or a specification"
+msgstr "图纸或技术规格书链接"
+
+#. translators: Placeholder of the optional drawings link field: how a web address begins.
+#: inc/enquiry.php:110
+msgid "https://"
+msgstr "https://"
+
+#: inc/enquiry.php:111
+msgid "Optional. Paste a link to a shared folder or file; this form cannot take attachments."
+msgstr "选填。请粘贴共享文件夹或文件的链接；本表单不支持上传附件。"
+
+#. translators: Shown by the browser when the drawings link does not start with http:// or https://.
+#: inc/enquiry.php:116
+msgid "A web address that starts with https:// or http://"
+msgstr "以 https:// 或 http:// 开头的网址"
+
+#: inc/enquiry.php:123
+msgid "Subject"
+msgstr "主题"
+
+#: inc/enquiry.php:128
+msgid "Message"
+msgstr "留言内容"
+
+#: inc/enquiry.php:163
+#: patterns/features.php:23
+msgid "Planned maintenance"
+msgstr "预防性维护"
+
+#: inc/enquiry.php:164
+#: patterns/features.php:39
+#: patterns/projects-all.php:57
+msgid "Design and build"
+msgstr "设计施工一体化"
+
+#: inc/enquiry.php:165
+#: patterns/projects-all.php:49
+#: patterns/projects.php:49
+msgid "Breakdown and repair"
+msgstr "故障抢修"
+
+#: inc/enquiry.php:166
+msgid "Process piping and plant rooms"
+msgstr "工艺管道与设备机房"
+
+#: inc/enquiry.php:167
+msgid "Steelwork and structures"
+msgstr "钢结构与构筑物"
+
+#: inc/enquiry.php:168
+msgid "Something else"
+msgstr "其他"
+
+#: inc/enquiry.php:321
+#: patterns/about-quote.php:50
+#: patterns/hero-quote.php:51
+#: patterns/quote-request.php:31
+msgid "Request free quote"
+msgstr "免费获取报价"
+
+#: inc/enquiry.php:322
+#: patterns/contact.php:60
+msgid "Send message"
+msgstr "发送留言"
+
+#: inc/enquiry.php:323
+msgid "Subscribe"
+msgstr "订阅"
+
+#: inc/enquiry.php:367
+msgid "Leave this field empty"
+msgstr "请将此栏留空"
+
+#: inc/enquiry.php:434
+msgid "Thank you — your request is with our estimating team. An engineer will call or email within one working day."
+msgstr "感谢您的询价！您的需求已转交我们的造价团队，工程师将在一个工作日内通过电话或邮件与您联系。"
+
+#: inc/enquiry.php:435
+msgid "Thank you — your message is with us. We will reply by email shortly."
+msgstr "感谢您的留言！我们会尽快通过邮件回复您。"
+
+#: inc/enquiry.php:436
+msgid "Thank you — you are on the list for the next newsletter."
+msgstr "感谢订阅！下一期新闻通讯将发送到您的邮箱。"
+
+#: inc/enquiry.php:441
+msgid "Please check the form: every field marked * needs an answer."
+msgstr "请检查表单：所有标有 * 的栏目均为必填项。"
+
+#: inc/enquiry.php:442
+msgid "That email address does not look right."
+msgstr "该电子邮箱地址的格式似乎不正确。"
+
+#: inc/enquiry.php:443
+msgid "That link does not look right. Paste the whole web address, starting with https://, or leave the field empty."
+msgstr "该链接的格式似乎不正确。请粘贴以 https:// 开头的完整网址，或将此栏留空。"
+
+#: inc/enquiry.php:444
+msgid "Sorry, that could not be sent. Please call or email us instead."
+msgstr "抱歉，发送失败。请改用电话或电子邮件联系我们。"
+
+#: inc/enquiry.php:445
+msgid "That form had been open a while and expired. Please send it again."
+msgstr "表单打开时间过长，已经失效。请重新提交。"
+
+#. translators: %s: site name.
+#: inc/enquiry.php:674
+#, php-format
+msgid "[%s] Quote request"
+msgstr "[%s] 报价申请"
+
+#. translators: %s: site name.
+#: inc/enquiry.php:676
+#, php-format
+msgid "[%s] Website message"
+msgstr "[%s] 网站留言"
+
+#. translators: %s: site name.
+#: inc/enquiry.php:678
+#, php-format
+msgid "[%s] Newsletter sign-up"
+msgstr "[%s] 新闻通讯订阅"
+
+#: inc/front-page-setup.php:33
+msgid "Home"
+msgstr "首页"
+
+#: inc/front-page-setup.php:38
+#: patterns/footer-compact.php:25
+msgid "About"
+msgstr "关于我们"
+
+#: inc/front-page-setup.php:43
+#: patterns/footer-compact.php:29
+msgid "Services"
+msgstr "服务项目"
+
+#: inc/front-page-setup.php:48
+#: patterns/footer-compact.php:33
+msgid "Projects"
+msgstr "工程案例"
+
+#: inc/front-page-setup.php:53
+#: patterns/hidden-blog-banner.php:16
+msgid "Blog"
+msgstr "博客"
+
+#: inc/front-page-setup.php:58
+#: patterns/footer-compact.php:37
+msgid "Contact"
+msgstr "联系我们"
+
+#: inc/front-page-setup.php:316
+msgid "Primary"
+msgstr "主导航"
+
+#: inc/scheme.php:131
+#: inc/scheme.php:164
+msgid "Switch to dark mode"
+msgstr "切换到深色模式"
+
+#: inc/scheme.php:132
+msgid "Switch to light mode"
+msgstr "切换到浅色模式"
+
+#: inc/site-details-bindings.php:44
+#: inc/site-details-bindings.php:172
+#: inc/site-details-bindings.php:174
+#: inc/site-details.php:456
+#: inc/site-details.php:553
+msgid "Business details"
+msgstr "企业信息"
+
+#: inc/site-details-bindings.php:175
+msgid "This block shows the business details from Settings → General, and that is where they are changed."
+msgstr "此区块显示“设置 → 常规”中的企业信息，如需修改，请前往该页面。"
+
+#: inc/site-details-bindings.php:176
+msgid "On the site, this block shows the business details from Settings → General, and that is where they are changed. In this version of WordPress the editor shows the text saved with the block instead."
+msgstr "在前台网站上，此区块显示“设置 → 常规”中的企业信息，如需修改，请前往该页面。在当前版本的 WordPress 中，编辑器显示的是随区块一同保存的文本。"
+
+#: inc/site-details-bindings.php:177
+msgid "Edit the business details"
+msgstr "编辑企业信息"
+
+#: inc/site-details.php:71
+#: patterns/locations.php:37
+msgid "Riverside Works, Dock Road"
+msgstr "Riverside Works, Dock Road"
+
+#. translators: The town in the theme's sample address.
+#: inc/site-details.php:73
+#: patterns/locations.php:33
+msgid "Hull"
+msgstr "Hull"
+
+#. translators: The country in the theme's sample address.
+#: inc/site-details.php:77
+msgid "United Kingdom"
+msgstr "英国"
+
+#: inc/site-details.php:78
+#: patterns/locations.php:45
+msgid "Monday to Friday, 7am to 6pm"
+msgstr "周一至周五 7:00–18:00"
+
+#: inc/site-details.php:275
+msgid "Phone number, linked"
+msgstr "电话号码（带链接）"
+
+#: inc/site-details.php:282
+msgid "Phone number, as a link address"
+msgstr "电话号码（链接地址）"
+
+#: inc/site-details.php:294
+msgid "Email address, linked"
+msgstr "电子邮箱地址（带链接）"
+
+#: inc/site-details.php:301
+msgid "Email address, as a link address"
+msgstr "电子邮箱地址（链接地址）"
+
+#: inc/site-details.php:307
+msgid "Phone number and email address, linked"
+msgstr "电话号码和电子邮箱地址（带链接）"
+
+#: inc/site-details.php:312
+msgid "Address on one line"
+msgstr "地址（单行）"
+
+#: inc/site-details.php:317
+msgid "Address on two lines"
+msgstr "地址（两行）"
+
+#: inc/site-details.php:323
+msgid "Address, first line"
+msgstr "地址第一行"
+
+#: inc/site-details.php:328
+msgid "Address, second line"
+msgstr "地址第二行"
+
+#: inc/site-details.php:333
+#: inc/site-details.php:599
+msgid "Opening hours"
+msgstr "营业时间"
+
+#: inc/site-details.php:457
+msgid "The phone number, email address, postal address and opening hours the theme shows, and whether the home page describes the business to search engines."
+msgstr "主题显示的电话号码、电子邮箱地址、邮寄地址和营业时间，以及首页是否向搜索引擎提供企业信息。"
+
+#: inc/site-details.php:504
+msgid "The business email address was not saved, because it does not look right. Everything else was saved. Check the address, type it in again and save."
+msgstr "企业电子邮箱地址未保存，因为其格式似乎不正确。其他设置均已保存。请检查该地址，重新输入后再保存。"
+
+#: inc/site-details.php:591
+#: inc/site-details.php:674
+msgid "Address"
+msgstr "地址"
+
+#: inc/site-details.php:612
+#: inc/site-details.php:698
+msgid "Search engines"
+msgstr "搜索引擎"
+
+#: inc/site-details.php:624
+msgid "Shown in the header's top bar and in the contact section. Until you fill in any of these fields, the site shows the sample details written in them in grey. Once you have filled in one, only what you type is shown, and a field left empty shows nothing."
+msgstr "这些信息显示在页眉顶栏和联系版块中。在您填写任何一栏之前，网站显示各栏中以灰色呈现的示例信息。只要填写了其中一栏，网站就只显示您输入的内容，留空的栏目不显示任何内容。"
+
+#: inc/site-details.php:625
+msgid "Contact pages and customised headers built with Industry 1.0 keep the text they were built with, which you can still change in the editor. To have them show these details instead, fill in the fields below first. Then insert the contact section again and delete the old one, or reset the header in Appearance → Editor. Resetting the header undoes every change you made to it, its social links included, so note them first and add them back afterwards."
+msgstr "使用 Industry 1.0 搭建的联系页面和自定义页眉会保留搭建时的文本，您仍可在编辑器中修改。若要改为显示此处的信息，请先填写下方各栏，然后重新插入联系版块并删除旧版块，或在“外观 → 编辑器”中重置页眉。重置页眉会撤销您对其所做的全部修改（包括社交链接），因此请先记下这些修改，重置后再重新添加。"
+
+#: inc/site-details.php:626
+msgid "The map in the contact section shows the demo's docks until you change it in the editor."
+msgstr "在您于编辑器中更改之前，联系版块中的地图显示的是演示站点的码头。"
+
+#: inc/site-details.php:667
+msgid "Street address"
+msgstr "街道地址"
+
+#: inc/site-details.php:668
+msgid "Town or city"
+msgstr "城市或城镇"
+
+#: inc/site-details.php:669
+msgid "County, state or region"
+msgstr "省份、州或地区"
+
+#: inc/site-details.php:670
+msgid "Postcode"
+msgstr "邮政编码"
+
+#: inc/site-details.php:671
+msgid "Country"
+msgstr "国家/地区"
+
+#: inc/site-details.php:688
+msgid "Fill in only the lines you use. The contact section shows the first of them on one line and the rest on the next."
+msgstr "只需填写用到的栏目。联系版块会将第一栏单独显示为一行，其余各栏显示在下一行。"
+
+#: inc/site-details.php:704
+msgid "Describe the business to search engines on the home page"
+msgstr "在首页向搜索引擎提供企业信息"
+
+#: inc/site-details.php:707
+msgid "Adds the site title, logo, social profiles and the details above as structured data (schema.org Organization). Only details typed in here are used, never the samples."
+msgstr "将站点标题、徽标、社交账号和上述信息添加为结构化数据（schema.org Organization）。仅使用您在此处输入的信息，绝不使用示例信息。"
+
+#. translators: %s: the name of an SEO plugin, such as Yoast SEO.
+#: inc/site-details.php:713
+#, php-format
+msgid "%s is active and describes the business itself, so the theme leaves this to it."
+msgstr "%s 已启用并会自行提供企业信息，因此主题将此项交由它处理。"
+
+#. translators: 1: the update host, 2: the list of values sent, 3: filter name.
+#: inc/updates.php:198
+#, php-format
+msgid "Industry checks %1$s for updates twice a day and sends %2$s. No personal data and no site name is sent, and the identifier is a one-way hash. Add the %3$s filter to switch it off."
+msgstr "Industry 每天两次向 %1$s 检查更新，并发送 %2$s。不会发送任何个人数据或站点名称，标识符为单向哈希值。添加 %3$s 过滤器即可关闭此功能。"
+
+#: patterns/about-quote.php:3
+msgctxt "Pattern title"
+msgid "About with the quote form"
+msgstr "关于我们（含报价表单）"
+
+#: patterns/about-quote.php:7
+msgctxt "Pattern description"
+msgid "The company's story and a button beside the quote request form on a darkened photograph of valves."
+msgstr "公司简介和一个按钮，旁边是报价申请表单，背景为压暗处理的阀门照片。"
+
+#: patterns/about-quote.php:19
+msgid "Engineering and construction since 1984"
+msgstr "自 1984 年起深耕工程建设"
+
+#: patterns/about-quote.php:23
+msgid "One contractor, <br>survey to handover"
+msgstr "一家承包商，<br>从勘察到移交全程负责"
+
+#: patterns/about-quote.php:27
+msgid "Design, fabrication, installation and maintenance under one contract."
+msgstr "设计、加工、安装和维护，一份合同全部涵盖。"
+
+#: patterns/about-quote.php:31
+msgid "Industry began as a two-man pipe-fitting firm on the docks. Forty years on we are 640 engineers, welders, electricians and project managers working for manufacturers, ports, utilities and logistics firms. Every project is run by one engineer from the first site visit to the final sign-off, and our own fabrication shop turns drawings into steel without waiting on anyone else's schedule."
+msgstr "Industry 最初只是码头边一家两个人的管道安装作坊。四十年后的今天，我们已拥有 640 名工程师、焊工、电工和项目经理，服务于制造企业、港口、公用事业单位和物流企业。每个项目都由一名工程师从首次现场踏勘到最终验收签字全程负责；我们自有的加工车间能将图纸直接变成钢构件，无需受制于他人的排期。"
+
+#: patterns/about-quote.php:36
+msgid "About the company"
+msgstr "了解我们"
+
+#: patterns/about-quote.php:46
+#: patterns/case-study-cta.php:26
+#: patterns/cta-brand.php:32
+#: patterns/cta-photo.php:26
+#: patterns/footer-cta.php:30
+#: patterns/header-centred.php:44
+#: patterns/header-no-top-bar.php:32
+#: patterns/hero-quote.php:47
+#: patterns/hero-split.php:31
+#: patterns/hero.php:30
+#: patterns/quote-request.php:19
+msgid "Request a quote"
+msgstr "获取报价"
+
+#: patterns/accreditations-intro.php:3
+msgctxt "Pattern title"
+msgid "Accreditations: badges beside an introduction"
+msgstr "资质认证：简介与徽章并排"
+
+#: patterns/accreditations-intro.php:7
+msgctxt "Pattern description"
+msgid "A short introduction with a button beside four credential badges on the pale ground: quality, safety, environment and insurance."
+msgstr "浅色背景上，简短介绍和按钮与四枚资质徽章并排：质量、安全、环境和保险。"
+
+#: patterns/accreditations-intro.php:19
+msgid "Accreditations"
+msgstr "资质认证"
+
+#: patterns/accreditations-intro.php:23
+msgid "The certificates buyers ask for"
+msgstr "采购方要求的各项认证证书"
+
+#: patterns/accreditations-intro.php:27
+msgid "Every system we run is certified by an accredited body and audited every year, and copies of the certificates go out with every tender we send."
+msgstr "我们运行的每一套管理体系都经认可机构认证，并每年接受审核；每次投标时，我们都会随附证书副本。"
+
+#: patterns/accreditations-intro.php:32
+msgid "Ask for our certificates"
+msgstr "索取证书"
+
+#: patterns/accreditations-intro.php:53
+#: patterns/accreditations.php:38
+msgid "Quality management"
+msgstr "质量管理"
+
+#: patterns/accreditations-intro.php:71
+#: patterns/accreditations.php:58
+msgid "Health and safety"
+msgstr "职业健康安全"
+
+#: patterns/accreditations-intro.php:91
+#: patterns/accreditations.php:78
+msgid "Environmental management"
+msgstr "环境管理"
+
+#: patterns/accreditations-intro.php:105
+#: patterns/accreditations.php:136
+msgid "£10m insured"
+msgstr "保额 £1000 万"
+
+#: patterns/accreditations-intro.php:109
+#: patterns/accreditations.php:140
+msgid "Employers' and public liability"
+msgstr "雇主责任险与公众责任险"
+
+#: patterns/accreditations.php:3
+msgctxt "Pattern title"
+msgid "Accreditations: six badges"
+msgstr "资质认证：六枚徽章"
+
+#: patterns/accreditations.php:7
+msgctxt "Pattern description"
+msgid "Six credential badges, each an icon in a ringed seal with the standard, what it covers and a line of detail: quality, safety, environment, a safety scheme, a trade body and insurance."
+msgstr "六枚资质徽章，每枚为环形印章中的图标，配有标准名称、涵盖范围和一行说明：质量、安全、环境、安全资格认证、行业协会和保险。"
+
+#: patterns/accreditations.php:17
+msgid "Certified, audited and insured"
+msgstr "认证齐全，审核严格，保障充分"
+
+#: patterns/accreditations.php:21
+msgid "What we are certified to, who we answer to and how we are insured."
+msgstr "我们通过了哪些认证、接受谁的监督，以及投保了哪些保险。"
+
+#: patterns/accreditations.php:42
+msgid "Certified since 1998 and audited every year."
+msgstr "自 1998 年起获得认证，每年接受审核。"
+
+#: patterns/accreditations.php:62
+msgid "Certified since 2019; every live site audited monthly."
+msgstr "自 2019 年起获得认证；所有在建现场每月接受审核。"
+
+#: patterns/accreditations.php:82
+msgid "Certified since 2008; waste and energy measured on every job."
+msgstr "自 2008 年起获得认证；每个项目均计量废弃物和能耗。"
+
+#: patterns/accreditations.php:96
+msgid "Prequalified"
+msgstr "已通过资格预审"
+
+#: patterns/accreditations.php:100
+msgid "Contractor safety scheme"
+msgstr "承包商安全资格认证"
+
+#: patterns/accreditations.php:104
+msgid "Assessed every year, so clients need not audit us again."
+msgstr "每年接受评估，客户无需再对我们重复审核。"
+
+#: patterns/accreditations.php:116
+msgid "Member since 1992"
+msgstr "自 1992 年起成为会员"
+
+#: patterns/accreditations.php:120
+msgid "Engineering trade association"
+msgstr "工程行业协会"
+
+#: patterns/accreditations.php:124
+msgid "Bound by its code of practice and its complaints process."
+msgstr "遵守协会的行业规范和投诉处理程序。"
+
+#: patterns/accreditations.php:144
+msgid "Plus £5m professional indemnity on our design work."
+msgstr "另为设计工作投保 £500 万职业责任险。"
+
+#: patterns/careers-apprenticeships.php:3
+msgctxt "Pattern title"
+msgid "Careers: apprenticeships"
+msgstr "招聘：学徒计划"
+
+#: patterns/careers-apprenticeships.php:7
+msgctxt "Pattern description"
+msgid "A photograph of an apprentice beside what the apprenticeship pays and teaches, a checklist and an Apply button to the contact page."
+msgstr "一张学徒照片，旁边是学徒计划的薪酬和培训内容、要点清单，以及链接至联系页面的申请按钮。"
+
+#: patterns/careers-apprenticeships.php:18
+msgid "A young woman in an orange high-visibility vest, safety glasses pushed up and a yellow hard hat under her arm"
+msgstr "一位身穿橙色反光背心的年轻女性，护目镜推到额头上，腋下夹着一顶黄色安全帽"
+
+#: patterns/careers-apprenticeships.php:25
+#: patterns/careers-benefits.php:50
+msgid "Apprenticeships"
+msgstr "学徒计划"
+
+#: patterns/careers-apprenticeships.php:29
+msgid "Learn a trade on the docks"
+msgstr "在码头学一门真本事"
+
+#: patterns/careers-apprenticeships.php:33
+msgid "Four years to a qualified trade, learned on working plant rather than from a textbook."
+msgstr "四年成为合格技工，在运行中的设备上学习，而不只是啃课本。"
+
+#: patterns/careers-apprenticeships.php:37
+msgid "Every September we take on twelve apprentices in mechanical fitting, welding and electrical maintenance. You spend four days a week with our crews and one at college. Most of our supervisors started this way, and so did our managing director."
+msgstr "每年 9 月，我们招收 12 名机械钳工、焊接和电气维修方向的学徒。学徒每周四天跟随我们的施工班组工作，一天在职业院校上课。我们的大多数主管都是从学徒做起的，我们的总经理也是如此。"
+
+#: patterns/careers-apprenticeships.php:42
+msgid "Paid from your first day, with a rise every year"
+msgstr "入职第一天起即发放工资，每年加薪"
+
+#: patterns/careers-apprenticeships.php:46
+msgid "College fees, tools and workwear paid for"
+msgstr "学费、工具和工作服均由公司承担"
+
+#: patterns/careers-apprenticeships.php:50
+msgid "A mentor who served the same apprenticeship here"
+msgstr "配备一位曾在这里完成同样学徒培训的导师"
+
+#: patterns/careers-apprenticeships.php:54
+msgid "A permanent job offer when you qualify"
+msgstr "取得资格后即获得正式长期岗位"
+
+#: patterns/careers-apprenticeships.php:60
+msgid "Apply for an apprenticeship"
+msgstr "申请学徒岗位"
+
+#: patterns/careers-benefits.php:3
+msgctxt "Pattern title"
+msgid "Careers: why work here"
+msgstr "招聘：为何加入我们"
+
+#: patterns/careers-benefits.php:7
+msgctxt "Pattern description"
+msgid "Six benefits in two rows of three, each under a square icon tile in the button colour."
+msgstr "六项福利，分两行排列，每行三项，每项上方为按钮颜色的方形图标块。"
+
+#: patterns/careers-benefits.php:17
+msgid "Why work here"
+msgstr "为何加入我们"
+
+#: patterns/careers-benefits.php:21
+msgid "What comes with every job here, from the shop floor to the drawing office."
+msgstr "从车间一线到设计室，每个岗位都享有的待遇。"
+
+#: patterns/careers-benefits.php:34
+msgid "Training in work time"
+msgstr "工作时间内培训"
+
+#: patterns/careers-benefits.php:38
+msgid "Courses, tickets and renewals are paid for and booked in working hours, never on your days off."
+msgstr "培训课程、上岗证考取及复审均由公司出资，并安排在工作时间内进行，绝不占用您的休息日。"
+
+#: patterns/careers-benefits.php:54
+msgid "Four-year apprenticeships in fitting, welding and electrical work, for school leavers and career changers alike."
+msgstr "钳工、焊接和电气方向的四年制学徒计划，应届毕业生和转行人士均可报名。"
+
+#: patterns/careers-benefits.php:66
+msgid "Tools and a van"
+msgstr "工具与工程车"
+
+#: patterns/careers-benefits.php:70
+msgid "A full tool kit when you start, and a company van for site roles, fuelled and insured."
+msgstr "入职即配发全套工具；现场岗位配备公司工程车，油费和保险由公司承担。"
+
+#: patterns/careers-benefits.php:84
+msgid "Pension and life cover"
+msgstr "养老金与人寿保险"
+
+#: patterns/careers-benefits.php:88
+msgid "We pay 6 per cent of your salary into your pension, and life cover pays four times your salary."
+msgstr "公司按您工资的 6% 缴纳养老金，人寿保险保额为您年薪的四倍。"
+
+#: patterns/careers-benefits.php:100
+msgid "Shift patterns"
+msgstr "排班制度"
+
+#: patterns/careers-benefits.php:104
+msgid "Rotas posted eight weeks ahead, and overtime paid at time and a half, offered fairly and never assumed."
+msgstr "排班表提前八周公布；加班按 1.5 倍工资计发，公平分配，绝不默认强制加班。"
+
+#: patterns/careers-benefits.php:116
+msgid "Health and time off"
+msgstr "健康与休假"
+
+#: patterns/careers-benefits.php:120
+msgid "25 days' holiday plus bank holidays, a health cash plan and free eye tests."
+msgstr "25 天带薪年假外加法定节假日，另有医疗现金补贴计划和免费视力检查。"
+
+#: patterns/careers-roles.php:3
+msgctxt "Pattern title"
+msgid "Careers: open roles"
+msgstr "招聘：在招职位"
+
+#: patterns/careers-roles.php:7
+msgctxt "Pattern description"
+msgid "Five open roles, each a bordered card with the title, where it is based, the hours and contract, the pay, one line, and an Apply button to the contact page."
+msgstr "五个在招职位，每个为一张带边框的卡片，包含职位名称、工作地点、工时与合同类型、薪酬、一句简介，以及链接至联系页面的申请按钮。"
+
+#: patterns/careers-roles.php:17
+msgid "Open roles"
+msgstr "在招职位"
+
+#: patterns/careers-roles.php:21
+msgid "Every application is read by the manager you would work for."
+msgstr "每份申请都由您未来的直属经理亲自阅读。"
+
+#: patterns/careers-roles.php:29
+msgid "Mechanical fitter"
+msgstr "机修钳工"
+
+#. translators: Where an open role is based.
+#: patterns/careers-roles.php:34
+msgid "Hull and client sites"
+msgstr "Hull 及客户现场"
+
+#. translators: An open role's hours and contract.
+#: patterns/careers-roles.php:38
+#: patterns/careers-roles.php:102
+msgid "Full time, permanent"
+msgstr "全职，长期合同"
+
+#. translators: An open role's pay.
+#: patterns/careers-roles.php:42
+msgid "£36,000 to £40,000 a year"
+msgstr "年薪 £36,000 至 £40,000"
+
+#: patterns/careers-roles.php:47
+msgid "Installing and servicing pumps, compressors and conveyors, in our workshop and on clients' sites."
+msgstr "在公司车间和客户现场安装、维护泵、压缩机和输送机。"
+
+#: patterns/careers-roles.php:53
+#: patterns/careers-roles.php:85
+#: patterns/careers-roles.php:117
+#: patterns/careers-roles.php:149
+#: patterns/careers-roles.php:181
+msgctxt "Button on an open role"
+msgid "Apply"
+msgstr "申请"
+
+#: patterns/careers-roles.php:61
+msgid "Coded pipe welder"
+msgstr "持证管道焊工"
+
+#. translators: Where an open role is based.
+#: patterns/careers-roles.php:66
+msgid "Fabrication shop, Hull"
+msgstr "Hull 加工车间"
+
+#. translators: An open role's hours and contract.
+#: patterns/careers-roles.php:70
+msgid "Full time, days"
+msgstr "全职，白班"
+
+#. translators: An open role's pay.
+#: patterns/careers-roles.php:74
+msgid "£20 to £22 an hour"
+msgstr "时薪 £20 至 £22"
+
+#: patterns/careers-roles.php:79
+msgid "TIG and stick welding of carbon and stainless pipework to coded procedures, mostly in the shop."
+msgstr "按评定合格的焊接工艺规程，对碳钢和不锈钢管道进行氩弧焊和焊条电弧焊，以车间作业为主。"
+
+#: patterns/careers-roles.php:93
+msgid "Electrical and instrument technician"
+msgstr "电气仪表技术员"
+
+#. translators: Where an open role is based.
+#: patterns/careers-roles.php:98
+msgid "Sites across Yorkshire"
+msgstr "Yorkshire 各地现场"
+
+#. translators: An open role's pay.
+#: patterns/careers-roles.php:106
+msgid "£40,000 to £46,000 a year"
+msgstr "年薪 £40,000 至 £46,000"
+
+#: patterns/careers-roles.php:111
+msgid "Wiring, testing and fault-finding on motors, panels and process instruments, from install to handover."
+msgstr "负责电机、控制柜和工艺仪表从安装到移交全过程的接线、测试和故障排查。"
+
+#: patterns/careers-roles.php:125
+msgid "Shift maintenance engineer"
+msgstr "倒班维修工程师"
+
+#. translators: Where an open role is based.
+#: patterns/careers-roles.php:130
+msgid "Client site, East Yorkshire"
+msgstr "客户现场，East Yorkshire"
+
+#. translators: An open role's hours and contract.
+#: patterns/careers-roles.php:134
+msgid "Four on, four off, 12-hour shifts"
+msgstr "做四休四，每班 12 小时"
+
+#. translators: An open role's pay.
+#: patterns/careers-roles.php:138
+msgid "£48,000 a year with shift allowance"
+msgstr "年薪 £48,000，另有倒班津贴"
+
+#: patterns/careers-roles.php:143
+msgid "Planned and breakdown maintenance on a food factory's production lines, in a resident team of six."
+msgstr "作为六人驻场团队的一员，负责一家食品厂生产线的预防性维护和故障维修。"
+
+#: patterns/careers-roles.php:157
+msgid "Project engineer"
+msgstr "项目工程师"
+
+#. translators: Where an open role is based.
+#: patterns/careers-roles.php:162
+msgid "Hull office and sites"
+msgstr "Hull 办公室及项目现场"
+
+#. translators: An open role's hours and contract.
+#: patterns/careers-roles.php:166
+msgid "Full time, hybrid"
+msgstr "全职，混合办公"
+
+#. translators: An open role's pay.
+#: patterns/careers-roles.php:170
+msgid "£50,000 to £58,000 a year"
+msgstr "年薪 £50,000 至 £58,000"
+
+#: patterns/careers-roles.php:175
+msgid "Running plant-room and piping jobs from survey to handover, with one site manager beside you."
+msgstr "负责设备机房和管道项目从勘察到移交的全过程，并有一名现场经理与您协同工作。"
+
+#. translators: %s: the email address CVs go to, as a link.
+#: patterns/careers-roles.php:188
+#, php-format
+msgid "No role that fits? Send your CV to %s and tell us what you do best."
+msgstr "没有合适的职位？请将简历发送至 %s，告诉我们您最擅长什么。"
+
+#: patterns/case-study-banner.php:3
+msgctxt "Pattern title"
+msgid "Case study: photograph banner"
+msgstr "项目案例：照片横幅"
+
+#: patterns/case-study-banner.php:7
+msgctxt "Pattern description"
+msgid "The project's name as the page heading on the theme's page banner, under a Case study label, with a breadcrumb back to the projects. It carries the page's h1: use it on a page set to the Page without banner template."
+msgstr "在主题的页面横幅上，以项目名称作为页面标题，置于“项目案例”标签下方，并带有返回工程案例的面包屑导航。此样板包含页面的 h1 标题：请在使用“无横幅页面”模板的页面上使用。"
+
+#: patterns/case-study-banner.php:17
+msgid "Case study"
+msgstr "项目案例"
+
+#: patterns/case-study-banner.php:21
+#: patterns/case-study-banner.php:34
+#: patterns/projects-all.php:57
+msgid "Biomass boiler house"
+msgstr "生物质锅炉房"
+
+#: patterns/case-study-banner.php:26
+#: patterns/hidden-404-banner.php:21
+#: patterns/hidden-archive-banner.php:19
+#: patterns/hidden-blog-banner.php:21
+#: patterns/hidden-page-banner.php:19
+#: patterns/hidden-search-banner.php:19
+#: patterns/hidden-single-banner.php:19
+#: patterns/page-banner-slim.php:24
+msgctxt "Breadcrumb label"
+msgid "Home"
+msgstr "首页"
+
+#: patterns/case-study-banner.php:30
+msgctxt "Breadcrumb label"
+msgid "Projects"
+msgstr "工程案例"
+
+#: patterns/case-study-cta.php:3
+msgctxt "Pattern title"
+msgid "Case study: request a quote"
+msgstr "项目案例：获取报价"
+
+#: patterns/case-study-cta.php:7
+msgctxt "Pattern description"
+msgid "A heading, a line and a request-a-quote button over a darkened photograph of a foundry, with the phone number beneath."
+msgstr "压暗处理的铸造车间照片上，放置一个标题、一行文字和“获取报价”按钮，下方附电话号码。"
+
+#: patterns/case-study-cta.php:17
+msgid "Planning a boiler house, a plant room or a new line?"
+msgstr "正在规划锅炉房、设备机房或新生产线？"
+
+#: patterns/case-study-cta.php:21
+msgid "Tell us what the job is, where it is and when it needs to be done. An engineer will call you back within one working day to talk it through."
+msgstr "告诉我们项目内容、地点和完成时限，工程师将在一个工作日内回电，与您详细沟通。"
+
+#. translators: %s: the office phone number, as a link.
+#: patterns/case-study-cta.php:31
+#, php-format
+msgid "Or call us on %s."
+msgstr "或致电 %s。"
+
+#: patterns/case-study-gallery.php:3
+msgctxt "Pattern title"
+msgid "Case study: photograph gallery"
+msgstr "项目案例：照片图库"
+
+#: patterns/case-study-gallery.php:7
+msgctxt "Pattern description"
+msgid "Three captioned photographs from the job, the project's own among them, that enlarge on click, as the projects mosaic does."
+msgstr "三张带说明文字的项目现场照片（包括该项目的主图），与项目拼图墙一样，点击即可放大。"
+
+#: patterns/case-study-gallery.php:17
+msgid "On site"
+msgstr "施工现场"
+
+#: patterns/case-study-gallery.php:21
+msgid "From our fabrication shop on the docks to the finished plant room."
+msgstr "从码头边的加工车间，到竣工的设备机房。"
+
+#: patterns/case-study-gallery.php:28
+msgid "A welder in an orange mask working on a steel drum, blue smoke rising beside him"
+msgstr "一名戴橙色焊接面罩的焊工正在焊接钢制筒体，身旁升起蓝色烟雾"
+
+#: patterns/case-study-gallery.php:28
+msgctxt "Case study gallery caption"
+msgid "Fabrication"
+msgstr "加工制作"
+
+#: patterns/case-study-gallery.php:28
+msgid "Flue sections, welded in our shop"
+msgstr "烟囱筒节，在自有车间焊接完成"
+
+#: patterns/case-study-gallery.php:34
+#: patterns/projects-all.php:57
+msgid "A blue steel boiler house under construction beside a green field"
+msgstr "绿色田野旁一座正在建设中的蓝色钢结构锅炉房"
+
+#: patterns/case-study-gallery.php:34
+msgctxt "Case study gallery caption"
+msgid "Steelwork"
+msgstr "钢结构"
+
+#: patterns/case-study-gallery.php:34
+msgid "The boiler house frame going up"
+msgstr "锅炉房钢框架正在吊装"
+
+#: patterns/case-study-gallery.php:40
+#: patterns/sectors-all.php:30
+#: patterns/sectors.php:29
+msgid "Blue pumps in a row along a pump-house floor, with yellow-lagged pipes overhead"
+msgstr "泵房地面上一排蓝色水泵，上方是包覆黄色保温层的管道"
+
+#: patterns/case-study-gallery.php:40
+msgctxt "Case study gallery caption"
+msgid "Plant room"
+msgstr "设备机房"
+
+#: patterns/case-study-gallery.php:40
+msgid "Pumps and lagged heat mains"
+msgstr "水泵与保温供热主管"
+
+#: patterns/case-study-quote.php:3
+msgctxt "Pattern title"
+msgid "Case study: client quote"
+msgstr "项目案例：客户评价"
+
+#: patterns/case-study-quote.php:7
+msgctxt "Pattern description"
+msgid "One client's words about the job, large and centred under a quote mark, with their name and role."
+msgstr "以大字居中显示一位客户对项目的评价，上方为引号，并附客户姓名和职务。"
+
+#: patterns/case-study-quote.php:18
+msgid "We gave them a field and a planning consent, and less than a year later both factories were running on our heat. I had one engineer to call, a report every Friday and no surprises, and the boiler house was handed over two weeks early."
+msgstr "我们交给他们的只是一块空地和一纸规划许可，不到一年，两座工厂就都用上了新锅炉房的热能。全程我只需要对接一位工程师，每周五收到一份报告，没有任何意外，锅炉房还提前两周移交。"
+
+#: patterns/case-study-quote.php:19
+#: patterns/feedback-light.php:94
+#: patterns/feedback.php:94
+msgid "Project director, energy developer"
+msgstr "能源开发商项目总监"
+
+#: patterns/case-study-results.php:3
+msgctxt "Pattern title"
+msgid "Case study: three result figures"
+msgstr "项目案例：三项成果数据"
+
+#: patterns/case-study-results.php:7
+msgctxt "Pattern description"
+msgid "Three large figures from the job, each under a brand-colour rule with a line that explains it, on the dark ground."
+msgstr "深色背景上展示项目的三项大号数据，每项上方为一条品牌色线条，并附一行说明。"
+
+#. translators: Label under a result figure, such as 9 MW or 2 weeks.
+#: patterns/case-study-results.php:23
+msgid "Of heat from one boiler, for both factories"
+msgstr "单台锅炉的供热能力，同时满足两座工厂"
+
+#. translators: A result figure: a length of time.
+#: patterns/case-study-results.php:31
+msgid "2 weeks"
+msgstr "2 周"
+
+#. translators: Label under a result figure, such as 9 MW or 2 weeks.
+#: patterns/case-study-results.php:35
+msgid "Ahead of a 46-week programme"
+msgstr "较 46 周的计划工期提前完成"
+
+#. translators: Label under a result figure, such as 9 MW or 2 weeks.
+#: patterns/case-study-results.php:47
+msgid "Lost-time incidents in 61,000 hours on site"
+msgstr "61,000 小时现场作业中的损工事故"
+
+#: patterns/case-study-story.php:3
+msgctxt "Pattern title"
+msgid "Case study: brief, work and result"
+msgstr "项目案例：需求、实施与成果"
+
+#: patterns/case-study-story.php:7
+msgctxt "Pattern description"
+msgid "Three rows on the pale ground, each a heading beside its copy: the brief, what we did (with a list of the work) and the result."
+msgstr "浅色背景上的三行内容，每行为标题与正文并排：项目需求、我们的工作（附工作清单）和项目成果。"
+
+#: patterns/case-study-story.php:19
+msgid "The brief"
+msgstr "项目需求"
+
+#: patterns/case-study-story.php:26
+msgid "Replace two factories' ageing gas boilers with one biomass plant that could be built beside a working site, run through the night without an operator and be supplying heat before the first cold month of the year."
+msgstr "用一座生物质锅炉房取代两座工厂老化的燃气锅炉：它要能在正常生产的厂区旁建设，夜间无人值守连续运行，并在当年第一个寒冷月份到来之前开始供热。"
+
+#: patterns/case-study-story.php:30
+msgid "The site was a sloping field with a drainage ditch along one side and a busy road along another, and neither factory could lose heat while its old boilers were switched off."
+msgstr "场地是一块坡地，一侧紧邻排水沟，另一侧是繁忙的公路；而且在旧锅炉停用期间，两座工厂都不能中断供热。"
+
+#: patterns/case-study-story.php:39
+msgid "What we did"
+msgstr "我们的工作"
+
+#: patterns/case-study-story.php:46
+msgid "Our engineers designed the building around the boiler maker's layout, and our fabrication shop on the docks made the steel frame, the fuel-store walls and the flue in the order they would go up."
+msgstr "我们的工程师根据锅炉制造商的设备布置设计了厂房，码头边的加工车间则按照安装顺序制作了钢框架、燃料仓墙体和烟囱。"
+
+#: patterns/case-study-story.php:51
+msgid "Designed the foundations, the building and its steel frame in-house"
+msgstr "自主完成基础、厂房及其钢框架的设计"
+
+#: patterns/case-study-story.php:55
+msgid "Fabricated 310 tonnes of steelwork and the 32-metre flue in our own shop"
+msgstr "在自有车间加工制作 310 吨钢结构和 32 米高的烟囱"
+
+#: patterns/case-study-story.php:59
+msgid "Installed the 9 MW boiler, the moving-floor fuel store and the ash handling"
+msgstr "安装 9 MW 锅炉、移动底板式燃料仓和除灰系统"
+
+#: patterns/case-study-story.php:63
+msgid "Laid 1.6 km of pre-insulated heat main to both factories"
+msgstr "敷设 1.6 公里预制保温供热主管，连通两座工厂"
+
+#: patterns/case-study-story.php:67
+msgid "Commissioned the plant and trained the client's operators"
+msgstr "完成系统调试，并为客户的操作人员提供培训"
+
+#: patterns/case-study-story.php:77
+msgid "The result"
+msgstr "项目成果"
+
+#: patterns/case-study-story.php:84
+msgid "The boiler house was handed over in week 44 of a 46-week programme. Both factories changed over to biomass heat on the same weekend, one after the other, without losing a shift."
+msgstr "锅炉房在 46 周计划工期的第 44 周完成移交。两座工厂在同一个周末先后切换为生物质供热，没有耽误一个班次的生产。"
+
+#: patterns/case-study-story.php:88
+msgid "The plant burns around 14,000 tonnes of locally grown wood chip a year, and our maintenance team has looked after it since the day it was handed over."
+msgstr "该锅炉房每年燃烧约 14,000 吨本地出产的木片；自移交之日起，一直由我们的维保团队负责运维。"
+
+#: patterns/case-study-summary.php:3
+msgctxt "Pattern title"
+msgid "Case study: summary and key facts"
+msgstr "项目案例：概述与关键信息"
+
+#: patterns/case-study-summary.php:7
+msgctxt "Pattern description"
+msgid "The project in a few paragraphs beside a panel of key facts: client, sector, location, duration, contract value and scope."
+msgstr "用几段文字概述项目，旁边是关键信息面板：客户、行业、地点、工期、合同金额和工作范围。"
+
+#: patterns/case-study-summary.php:19
+msgid "Design and build for a renewable heat developer"
+msgstr "为可再生能源供热开发商提供设计施工一体化服务"
+
+#: patterns/case-study-summary.php:23
+msgid "Heat for two factories, from a green field in 44 weeks"
+msgstr "44 周，从一片空地到为两座工厂供热"
+
+#: patterns/case-study-summary.php:27
+msgid "A 9 MW wood-chip boiler house, its fuel store and a buried heat main, designed and built under one contract and handed over two weeks early."
+msgstr "一座 9 MW 木片锅炉房及其燃料仓和直埋供热主管，在一份合同下完成设计和建设，并提前两周移交。"
+
+#: patterns/case-study-summary.php:31
+msgid "The client had planning consent for a boiler house on a field beside two food factories in the East Riding, and a contract to heat both of them from the following October. We took the job from the first soil survey to the last heat meter: the design, the steel frame, the boiler and its fuel handling, the heat main and the controls that let the plant run through the night on its own."
+msgstr "客户已取得在 East Riding 两座食品厂旁一块空地上建设锅炉房的规划许可，并签订了自次年 10 月起为这两座工厂供热的合同。我们承担了从首次地质勘察到安装最后一块热量表的全部工作：设计、钢框架、锅炉及燃料输送系统、供热主管，以及让锅炉房能够在夜间自主运行的控制系统。"
+
+#: patterns/case-study-summary.php:35
+msgid "One engineer ran it from start to finish, so the client's project director always had one person to call."
+msgstr "一名工程师从头到尾全程负责，客户的项目总监始终只需联系一个人。"
+
+#: patterns/case-study-summary.php:43
+msgid "Key facts"
+msgstr "关键信息"
+
+#: patterns/case-study-summary.php:48
+msgctxt "Case study fact label"
+msgid "Client"
+msgstr "客户"
+
+#: patterns/case-study-summary.php:48
+msgid "Renewable heat developer"
+msgstr "可再生能源供热开发商"
+
+#: patterns/case-study-summary.php:52
+msgctxt "Case study fact label"
+msgid "Sector"
+msgstr "行业"
+
+#: patterns/case-study-summary.php:52
+#: patterns/sectors-all.php:100
+msgid "Energy and renewables"
+msgstr "能源与可再生能源"
+
+#: patterns/case-study-summary.php:56
+msgctxt "Case study fact label"
+msgid "Location"
+msgstr "地点"
+
+#: patterns/case-study-summary.php:56
+msgid "East Riding of Yorkshire"
+msgstr "East Riding of Yorkshire"
+
+#: patterns/case-study-summary.php:60
+msgctxt "Case study fact label"
+msgid "Duration"
+msgstr "工期"
+
+#: patterns/case-study-summary.php:60
+msgid "44 weeks, two ahead of programme"
+msgstr "44 周，比计划工期提前两周"
+
+#: patterns/case-study-summary.php:64
+msgctxt "Case study fact label"
+msgid "Contract value"
+msgstr "合同金额"
+
+#: patterns/case-study-summary.php:64
+msgid "£6.8 million"
+msgstr "£680 万"
+
+#: patterns/case-study-summary.php:68
+msgctxt "Case study fact label"
+msgid "Scope"
+msgstr "工作范围"
+
+#: patterns/case-study-summary.php:68
+msgid "Design, steelwork, boiler and fuel store, heat main and controls"
+msgstr "设计、钢结构、锅炉与燃料仓、供热主管及控制系统"
+
+#: patterns/clients-logos.php:3
+msgctxt "Pattern title"
+msgid "Clients: logo strip"
+msgstr "客户：徽标展示条"
+
+#: patterns/clients-logos.php:7
+msgctxt "Pattern description"
+msgid "Six client logos under a one-line title, on the pale ground. Keep as many as you like: a short last row stays centred. Replace the samples with your clients' logos as PNGs on a transparent or pure white background; every logo is drawn in one quiet tone that follows the palette and dark mode."
+msgstr "浅色背景上，单行标题下方展示六个客户徽标。数量可随意增减：最后一行不满时会保持居中。请将示例替换为您客户的徽标，使用透明或纯白背景的 PNG 图片；所有徽标均以同一种低调的色调呈现，并随配色方案和深色模式变化。"
+
+#: patterns/clients-logos.php:17
+msgid "Some of the 320 clients who keep coming back"
+msgstr "320 家长期合作客户中的部分代表"
+
+#: patterns/contact.php:3
+msgctxt "Pattern title"
+msgid "Contact: map, details and form"
+msgstr "联系：地图、联系方式与表单"
+
+#: patterns/contact.php:7
+msgctxt "Pattern description"
+msgid "A map across the width, then the address, phone and email beside the message form."
+msgstr "通栏地图，下方为地址、电话和电子邮箱，与留言表单并排。"
+
+#: patterns/contact.php:16
+msgid "Map of the docks around our works"
+msgstr "我们厂区周边的码头地图"
+
+#: patterns/contact.php:26
+msgctxt "Block name"
+msgid "Address"
+msgstr "地址"
+
+#: patterns/contact.php:27
+msgctxt "Block name"
+msgid "Address, first line"
+msgstr "地址第一行"
+
+#: patterns/contact.php:31
+msgctxt "Block name"
+msgid "Address, second line"
+msgstr "地址第二行"
+
+#: patterns/contact.php:36
+msgctxt "Block name"
+msgid "Phone"
+msgstr "电话"
+
+#: patterns/contact.php:37
+msgctxt "Block name"
+msgid "Phone number"
+msgstr "电话号码"
+
+#: patterns/contact.php:41
+msgctxt "Block name"
+msgid "Opening hours"
+msgstr "营业时间"
+
+#: patterns/contact.php:46
+msgctxt "Block name"
+msgid "Email"
+msgstr "电子邮箱"
+
+#: patterns/contact.php:47
+msgctxt "Block name"
+msgid "Email address"
+msgstr "电子邮箱地址"
+
+#: patterns/contact.php:51
+msgctxt "Block name"
+msgid "Breakdown note"
+msgstr "故障抢修提示"
+
+#: patterns/contact.php:52
+#: patterns/locations.php:45
+msgid "Breakdowns: call any time, day or night"
+msgstr "故障抢修：24 小时随时来电"
+
+#: patterns/counters.php:3
+msgctxt "Pattern title"
+msgid "Counters on a photograph"
+msgstr "照片背景计数器"
+
+#: patterns/counters.php:7
+msgctxt "Pattern description"
+msgid "Four figures in ringed brand-colour discs over a darkened warehouse; they count up when scrolled into view."
+msgstr "压暗处理的仓库照片上，四个数字置于带环的品牌色圆盘中；滚动到可视区域时，数字会递增计数。"
+
+#. translators: Label under a counter figure, such as 640 or 1,800+.
+#: patterns/counters.php:23
+msgid "Projects delivered"
+msgstr "已交付项目"
+
+#. translators: Label under a counter figure, such as 640 or 1,800+.
+#: patterns/counters.php:35
+msgid "Engineers and trades"
+msgstr "工程师与技术工人"
+
+#. translators: Label under a counter figure, such as 640 or 1,800+.
+#: patterns/counters.php:47
+msgid "Repeat clients"
+msgstr "长期合作客户"
+
+#. translators: Label under a counter figure, such as 640 or 1,800+.
+#: patterns/counters.php:59
+msgid "Years on site"
+msgstr "年现场经验"
+
+#: patterns/cta-brand.php:3
+msgctxt "Pattern title"
+msgid "CTA: brand band"
+msgstr "行动号召：品牌色横幅"
+
+#: patterns/cta-brand.php:7
+msgctxt "Pattern description"
+msgid "A band in the brand colour with a headline, a quote button and the breakdown phone line, edged with a strip of hazard stripes."
+msgstr "品牌色横幅，包含标题、报价按钮和故障抢修热线，边缘饰以警示斜纹条。"
+
+#: patterns/cta-brand.php:19
+msgid "Planning a shutdown, a new line or a repair?"
+msgstr "正在规划停产检修、新生产线或维修工程？"
+
+#: patterns/cta-brand.php:23
+msgid "Tell us about the job and an engineer will call you back within one working day."
+msgstr "告诉我们项目情况，工程师将在一个工作日内回电。"
+
+#. translators: %s: the phone number, as a link.
+#: patterns/cta-brand.php:37
+#, php-format
+msgid "Breakdown? Call %s, day or night."
+msgstr "设备故障？请拨打 %s，24 小时随时响应。"
+
+#: patterns/cta-photo.php:3
+msgctxt "Pattern title"
+msgid "CTA: photograph"
+msgstr "行动号召：照片背景"
+
+#: patterns/cta-photo.php:7
+msgctxt "Pattern description"
+msgid "A headline, a line of copy and two buttons, centred on the darkened foundry."
+msgstr "压暗处理的铸造车间照片上，居中放置标题、一行文字和两个按钮。"
+
+#: patterns/cta-photo.php:17
+msgid "Have a project on the drawing board?"
+msgstr "有项目正在规划中？"
+
+#: patterns/cta-photo.php:21
+msgid "Send us the drawings, or a few lines about the site. An engineer will visit, measure up and come back with a fixed price."
+msgstr "发送图纸给我们，或简单介绍现场情况。工程师将上门勘察测量，并给出固定总价。"
+
+#: patterns/cta-photo.php:30
+msgid "Talk to an engineer"
+msgstr "咨询工程师"
+
+#: patterns/downloads.php:3
+msgctxt "Pattern title"
+msgid "Downloads: five documents"
+msgstr "下载：五份文件"
+
+#: patterns/downloads.php:7
+msgctxt "Pattern description"
+msgid "Five documents in ruled rows, each with a file-type icon, its size and a button that asks for a copy through the contact form."
+msgstr "五份文件以分隔线逐行排列，每份附文件类型图标、文件大小，以及通过联系表单索取副本的按钮。"
+
+#: patterns/downloads.php:17
+msgid "Documents for your tender pack"
+msgstr "投标资料文件"
+
+#: patterns/downloads.php:21
+msgid "Ask for any of these and we will email it the same working day."
+msgstr "索取以下任何文件，我们都会在同一工作日内通过电子邮件发送给您。"
+
+#: patterns/downloads.php:29
+msgid "Company brochure"
+msgstr "公司宣传册"
+
+#: patterns/downloads.php:33
+msgid "Who we are, the sectors we build for and a dozen recent projects, in 24 pages."
+msgstr "共 24 页，介绍我们的公司、服务的行业领域和十几个近期项目。"
+
+#. translators: File type and size of a downloadable document.
+#: patterns/downloads.php:37
+msgid "PDF, 4.8 MB"
+msgstr "PDF，4.8 MB"
+
+#: patterns/downloads.php:43
+#: patterns/downloads.php:65
+#: patterns/downloads.php:87
+#: patterns/downloads.php:109
+#: patterns/downloads.php:131
+msgid "Request a copy"
+msgstr "索取副本"
+
+#: patterns/downloads.php:51
+msgid "Capability statement"
+msgstr "企业能力说明书"
+
+#: patterns/downloads.php:55
+msgid "Two pages for a tender file: services, capacity, plant, insurance and key people."
+msgstr "两页纸的投标附件：服务范围、产能、设备、保险和核心人员。"
+
+#. translators: File type and size of a downloadable document.
+#: patterns/downloads.php:59
+msgid "PDF, 1.2 MB"
+msgstr "PDF，1.2 MB"
+
+#: patterns/downloads.php:73
+msgid "Health and safety policy"
+msgstr "职业健康安全方针"
+
+#: patterns/downloads.php:77
+msgid "Our signed policy statement, how we organise safety on site, and five years of accident figures."
+msgstr "包括我们签署的方针声明、现场安全管理的组织方式，以及近五年的事故统计数据。"
+
+#. translators: File type and size of a downloadable document.
+#: patterns/downloads.php:81
+msgid "PDF, 860 KB"
+msgstr "PDF，860 KB"
+
+#: patterns/downloads.php:95
+msgid "Quality certificates"
+msgstr "质量认证证书"
+
+#: patterns/downloads.php:99
+msgid "Current ISO 9001, ISO 14001 and ISO 45001 certificates, with our steelwork and welding approvals."
+msgstr "现行有效的 ISO 9001、ISO 14001 和 ISO 45001 证书，以及我们的钢结构和焊接资质。"
+
+#. translators: File type and size of a downloadable document.
+#: patterns/downloads.php:103
+msgid "ZIP, 3.1 MB"
+msgstr "ZIP，3.1 MB"
+
+#: patterns/downloads.php:117
+msgid "Sample method statement"
+msgstr "施工方案样本"
+
+#: patterns/downloads.php:121
+msgid "A real method statement from a pump replacement, names removed, to show how we plan work."
+msgstr "一份真实的水泵更换施工方案（已隐去名称），展示我们如何策划施工。"
+
+#. translators: File type and size of a downloadable document.
+#: patterns/downloads.php:125
+msgid "PDF, 1.6 MB"
+msgstr "PDF，1.6 MB"
+
+#: patterns/faq-centred.php:3
+msgctxt "Pattern title"
+msgid "FAQ: questions in one column"
+msgstr "常见问题：单栏问题列表"
+
+#: patterns/faq-centred.php:7
+msgctxt "Pattern description"
+msgid "Seven questions a client asks before hiring a contractor, each opening in place under a centred heading, with a line to the contact page beneath."
+msgstr "居中标题下列出客户在选聘承包商前常问的七个问题，每个问题均可原位展开，下方附一行链接至联系页面的文字。"
+
+#: patterns/faq-centred.php:17
+msgid "Questions we are asked most"
+msgstr "客户最常问的问题"
+
+#: patterns/faq-centred.php:21
+msgid "Straight answers for plant managers, buyers and project directors."
+msgstr "为工厂经理、采购人员和项目总监提供直截了当的回答。"
+
+#: patterns/faq-centred.php:27
+#: patterns/faq-split.php:45
+msgid "How quickly can you get an engineer to site?"
+msgstr "工程师多快能到达现场？"
+
+#: patterns/faq-centred.php:28
+#: patterns/faq-split.php:46
+msgid "Breakdown calls are answered by an engineer, not a call centre, day and night, and most sites in the North of England see one of our vans within four hours. Planned work is booked in within ten working days of an order."
+msgstr "故障报修电话全天 24 小时由工程师而非呼叫中心接听；在英格兰北部，大多数现场都能在四小时内等到我们的工程车。计划性工作在下单后十个工作日内排期。"
+
+#: patterns/faq-centred.php:33
+#: patterns/faq-split.php:51
+msgid "What insurance and accreditations do you hold?"
+msgstr "你们有哪些保险和资质认证？"
+
+#: patterns/faq-centred.php:34
+#: patterns/faq-split.php:52
+msgid "We carry £10 million employer's and public liability cover and £5 million professional indemnity. Our management systems are certified to ISO 9001, ISO 14001 and ISO 45001, our structural steelwork to BS EN 1090 execution class 2, and our welders are qualified to BS EN ISO 9606. We send copies with every tender."
+msgstr "我们投保了保额 £1000 万的雇主责任险与公众责任险，以及 £500 万的职业责任险。我们的管理体系通过了 ISO 9001、ISO 14001 和 ISO 45001 认证，钢结构工程通过 BS EN 1090 执行等级 2 认证，焊工均按 BS EN ISO 9606 取得资格。每次投标时我们都会随附证书副本。"
+
+#: patterns/faq-centred.php:39
+#: patterns/faq-split.php:57
+msgid "Can you work on a live site or during a shutdown?"
+msgstr "你们能在不停产的现场或停产检修期间施工吗？"
+
+#: patterns/faq-centred.php:40
+#: patterns/faq-split.php:58
+msgid "Most of our work happens around running plant. We plan to your production calendar, work nights, weekends and bank holidays, and follow your permit-to-work system. For a planned shutdown we book crews, cranes and spares weeks ahead and agree an hour-by-hour plan with your engineers."
+msgstr "我们的大部分工作都是在设备运行状态下进行的。我们会按照您的生产日程安排施工，可在夜间、周末和法定节假日作业，并遵守贵方的作业许可制度。对于计划内的停产检修，我们会提前数周预订施工班组、起重机和备件，并与贵方工程师商定精确到小时的施工计划。"
+
+#: patterns/faq-centred.php:45
+#: patterns/faq-split.php:63
+msgid "What warranty do you give?"
+msgstr "你们提供什么质保？"
+
+#: patterns/faq-centred.php:46
+#: patterns/faq-split.php:64
+msgid "Twelve months on our workmanship from the day of handover, and the manufacturer's warranty on any equipment we supply, which we claim on your behalf. Design and build projects carry a twelve-month defects period, with a free inspection visit before it ends."
+msgstr "自移交之日起，我们对施工质量提供十二个月质保；我们供应的设备享有制造商质保，并由我们代您办理索赔。设计施工一体化项目设有十二个月的缺陷责任期，期满前我们会免费上门检查一次。"
+
+#: patterns/faq-centred.php:51
+#: patterns/faq-split.php:69
+msgid "Who takes responsibility for the design?"
+msgstr "设计责任由谁承担？"
+
+#: patterns/faq-centred.php:52
+#: patterns/faq-split.php:70
+msgid "When we design it, we do: a chartered engineer signs off every calculation and drawing, and our professional indemnity insurance stands behind them. When your consultant designs it, we build to their drawings and tell you before fabrication if anything will not work. Under CDM 2015 we can act as principal designer, principal contractor or both."
+msgstr "由我们设计时，责任由我们承担：每一份计算书和图纸都由特许工程师签字确认，并由我们的职业责任险提供保障。由您的咨询顾问设计时，我们按其图纸施工，如发现任何不可行之处，会在加工制作前告知您。根据 CDM 2015 法规，我们可以担任主设计方、主承包商，或同时担任两者。"
+
+#: patterns/faq-centred.php:57
+#: patterns/faq-split.php:75
+msgid "Which areas do you cover?"
+msgstr "你们的服务覆盖哪些地区？"
+
+#: patterns/faq-centred.php:58
+#: patterns/faq-split.php:76
+msgid "Day-to-day work across the North of England and the Midlands, from our works in Hull, our depot in Middlesbrough and our office in Leeds. For projects and planned shutdowns we work anywhere in the UK."
+msgstr "依托 Hull 的厂区、Middlesbrough 的基地和 Leeds 的办事处，我们的日常业务覆盖英格兰北部和中部地区。对于工程项目和计划性停产检修，我们可在英国任何地方施工。"
+
+#: patterns/faq-centred.php:63
+#: patterns/faq-split.php:81
+msgid "How do you price a job?"
+msgstr "你们如何报价？"
+
+#: patterns/faq-centred.php:64
+#: patterns/faq-split.php:82
+msgid "After a site survey you get a fixed price for defined work, broken down into labour, materials and plant hire so you can see where the money goes. Breakdowns and small works are charged at day rates we publish every April, and larger projects can be priced as a target cost with open-book accounting."
+msgstr "现场勘察后，我们会针对明确的工作内容给出固定总价，并细分为人工、材料和机械租赁费用，让您清楚每一笔钱花在哪里。故障抢修和小型工程按我们每年 4 月公布的日费率计费；较大的项目可采用目标成本计价，并实行成本公开核算。"
+
+#. translators: %1$s: link to the contact page. %2$s: the phone number, as a link.
+#: patterns/faq-centred.php:70
+#, php-format
+msgid "Something we have not covered? <a href=\"%1$s\">Send us a message</a> or call %2$s."
+msgstr "还有其他问题？<a href=\"%1$s\">给我们留言</a>或致电 %2$s。"
+
+#: patterns/faq-split.php:3
+msgctxt "Pattern title"
+msgid "FAQ: heading beside the questions"
+msgstr "常见问题：标题与问题并排"
+
+#: patterns/faq-split.php:7
+msgctxt "Pattern description"
+msgid "A heading, a short introduction and a button on the left; seven questions that open in place on the right."
+msgstr "左侧为标题、简短介绍和按钮；右侧为七个可原位展开的问题。"
+
+#: patterns/faq-split.php:19
+msgid "Questions and answers"
+msgstr "常见问答"
+
+#: patterns/faq-split.php:23
+msgid "What clients ask us first"
+msgstr "客户最先关心的问题"
+
+#: patterns/faq-split.php:27
+msgid "Plant managers and buyers ask the same handful of questions before they put a contractor on their tender list. Here are our answers."
+msgstr "工厂经理和采购人员在将承包商列入投标邀请名单之前，问的总是那么几个问题。以下是我们的回答。"
+
+#. translators: %1$s: link to the contact page. %2$s: the phone number, as a link.
+#: patterns/faq-split.php:31
+#, php-format
+msgid "Something else? <a href=\"%1$s\">Send us a message</a> or call %2$s and an engineer will answer."
+msgstr "还有其他问题？<a href=\"%1$s\">给我们留言</a>，或致电 %2$s，由工程师为您解答。"
+
+#: patterns/faq-split.php:36
+msgid "Ask a question"
+msgstr "咨询问题"
+
+#: patterns/features.php:3
+msgctxt "Pattern title"
+msgid "Features: three hexagon icons"
+msgstr "特色：三个六边形图标"
+
+#: patterns/features.php:7
+msgctxt "Pattern description"
+msgid "Three services, each under a hexagon icon that fills with the brand colour on hover."
+msgstr "三项服务，每项上方为六边形图标，鼠标悬停时填充品牌色。"
+
+#: patterns/features.php:27
+msgid "Scheduled inspections, servicing and spares for pumps, compressors, cranes and conveyors, so a breakdown becomes the exception."
+msgstr "为泵、压缩机、起重机和输送机提供定期检查、维护保养和备件供应，让故障成为例外。"
+
+#: patterns/features.php:43
+msgid "Plant rooms, mezzanines and production halls designed in-house, fabricated in our own shop and installed by our own crews."
+msgstr "设备机房、钢平台夹层和生产厂房，由我们自主设计、在自有车间加工制作，并由自有施工班组安装。"
+
+#: patterns/features.php:55
+msgid "Breakdown response"
+msgstr "故障应急响应"
+
+#: patterns/features.php:59
+msgid "Engineers on call day and night, in vans stocked for the plant they are driving to. Most sites see us within four hours."
+msgstr "工程师 24 小时待命，工程车上备有目标设备所需的配件。大多数现场我们都能在四小时内到达。"
+
+#: patterns/feedback-light.php:3
+msgctxt "Pattern title"
+msgid "Client reviews on a pale ground"
+msgstr "浅色背景客户评价"
+
+#: patterns/feedback-light.php:7
+msgctxt "Pattern description"
+msgid "The reviews and the play tile on the pale ground, as the template's inner pages have it."
+msgstr "浅色背景上的客户评价和视频播放块，与模板内页的样式一致。"
+
+#: patterns/feedback-light.php:17
+#: patterns/feedback.php:17
+msgid "What our clients say"
+msgstr "听听客户怎么说"
+
+#: patterns/feedback-light.php:21
+#: patterns/feedback.php:21
+msgid "Plant managers and project directors on working with our crews."
+msgstr "工厂经理和项目总监谈与我们团队合作的体验。"
+
+#: patterns/feedback-light.php:30
+#: patterns/feedback.php:30
+msgid "Play the film: a power plant built in time-lapse"
+msgstr "播放视频：延时摄影记录电厂建设全过程"
+
+#. translators: %d: a client's star rating from 1 to 5, for screen readers.
+#: patterns/feedback-light.php:45
+#: patterns/feedback-light.php:65
+#: patterns/feedback-light.php:85
+#: patterns/feedback.php:45
+#: patterns/feedback.php:65
+#: patterns/feedback.php:85
+#, php-format
+msgid "Rated %d out of 5"
+msgstr "评分：%d 分（满分 5 分）"
+
+#: patterns/feedback-light.php:50
+#: patterns/feedback.php:50
+msgid "They rebuilt our main hydraulic press over a bank-holiday weekend, and we were pressing parts again on the Tuesday morning. The engineer rang with an update every few hours."
+msgstr "他们利用法定假日的周末大修了我们的主液压机，周二早上我们就恢复了冲压生产。工程师每隔几个小时就打电话通报进展。"
+
+#: patterns/feedback-light.php:54
+#: patterns/feedback.php:54
+msgid "Plant manager, automotive supplier"
+msgstr "汽车零部件供应商工厂经理"
+
+#: patterns/feedback-light.php:70
+#: patterns/feedback.php:70
+msgid "We have used three contractors for planned maintenance in ten years. Industry is the first whose reports we actually read, because they are short and they are right."
+msgstr "十年里我们先后请过三家承包商做预防性维护。Industry 是第一家让我们真正去读报告的公司，因为他们的报告简明扼要，而且准确无误。"
+
+#: patterns/feedback-light.php:74
+#: patterns/feedback.php:74
+msgid "Engineering manager, food manufacturer"
+msgstr "食品制造企业工程经理"
+
+#: patterns/feedback-light.php:90
+#: patterns/feedback.php:90
+msgid "The new boiler house came in two weeks early. Their site manager handled the cranes, the neighbours and the building inspector without once needing me."
+msgstr "新锅炉房提前两周竣工。起重机、周边邻里和建筑检查员，都由他们的现场经理一手搞定，从没需要我出面。"
+
+#: patterns/feedback.php:3
+msgctxt "Pattern title"
+msgid "Client reviews on a photograph"
+msgstr "照片背景客户评价"
+
+#: patterns/feedback.php:7
+msgctxt "Pattern description"
+msgid "A play tile that opens the film, beside a slider of client reviews with star ratings, over a darkened foundry."
+msgstr "压暗处理的铸造车间照片上，视频播放块与带星级评分的客户评价轮播并排。"
+
+#: patterns/footer-compact.php:3
+msgctxt "Pattern title"
+msgid "Footer: compact"
+msgstr "页脚：紧凑"
+
+#: patterns/footer-compact.php:8
+msgctxt "Pattern description"
+msgid "One row on the dark ground: the logo, a short menu, social links and the copyright line. Select its outer group to make it Pale or Brand in the Styles panel."
+msgstr "深色背景上的单行页脚：徽标、简短菜单、社交链接和版权信息。选中其外层编组，即可在样式面板中将其切换为“浅色”或“品牌色”。"
+
+#. translators: %s: link to the theme author, Colorlib.
+#: patterns/footer-compact.php:52
+#: patterns/footer.php:26
+#, php-format
+msgid "© Industry. All rights reserved. Theme by %s."
+msgstr "© Industry 版权所有。主题由 %s 提供。"
+
+#: patterns/footer-cta.php:3
+msgctxt "Pattern title"
+msgid "Footer: with call to action"
+msgstr "页脚：含行动号召"
+
+#: patterns/footer-cta.php:8
+msgctxt "Pattern description"
+msgid "A quote request and the phone number on the brand colour, above the three-column footer."
+msgstr "三栏页脚上方，在品牌色背景上放置报价申请和电话号码。"
+
+#: patterns/footer-cta.php:20
+msgid "Planning a shutdown, a refit or a new building?"
+msgstr "正在规划停产检修、设备改造或新建厂房？"
+
+#: patterns/footer-cta.php:24
+msgid "Send us the drawings, or a few lines about the job, and an engineer will call you back within one working day."
+msgstr "发送图纸给我们，或简单介绍项目情况，工程师将在一个工作日内回电。"
+
+#. translators: %s: the firm's phone number.
+#: patterns/footer-cta.php:34
+#, php-format
+msgid "Call %s"
+msgstr "致电 %s"
+
+#: patterns/footer.php:3
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr "页脚"
+
+#: patterns/footer.php:7
+msgctxt "Pattern description"
+msgid "Three columns on the dark ground — about and copyright, a newsletter sign-up, and social links."
+msgstr "深色背景上的三栏：公司简介与版权信息、新闻通讯订阅，以及社交链接。"
+
+#: patterns/footer.php:18
+msgid "About us"
+msgstr "关于我们"
+
+#: patterns/footer.php:22
+msgid "Industry designs, builds and maintains industrial plant for manufacturers, ports, utilities and logistics firms, with engineers on call around the clock."
+msgstr "Industry 为制造企业、港口、公用事业单位和物流企业设计、建设和维护工业设施，工程师 24 小时待命。"
+
+#: patterns/footer.php:32
+msgid "Newsletter"
+msgstr "新闻通讯"
+
+#: patterns/footer.php:36
+msgid "Site notes and case studies from our engineers, once a month."
+msgstr "每月一期，分享我们工程师的现场手记和项目案例。"
+
+#: patterns/footer.php:46
+msgid "Follow us"
+msgstr "关注我们"
+
+#: patterns/footer.php:50
+msgid "Photos from the yard, the shop floor and the road."
+msgstr "来自堆场、车间和施工途中的照片。"
+
+#: patterns/header-centred.php:3
+msgctxt "Pattern title"
+msgid "Header: centred"
+msgstr "页眉：居中"
+
+#: patterns/header-centred.php:8
+msgctxt "Pattern description"
+msgid "The logo centred on white between the social links and a Request a quote button, with the navigation centred on a ruled line beneath it."
+msgstr "白色背景上，徽标居中，两侧分别为社交链接和“获取报价”按钮；下方分隔线上居中显示导航。"
+
+#: patterns/header-centred.php:35
+#: patterns/header-no-top-bar.php:24
+msgid "Main menu"
+msgstr "主菜单"
+
+#: patterns/header-centred.php:40
+#: patterns/header-no-top-bar.php:28
+#: patterns/header.php:45
+msgid "Switch between light and dark mode"
+msgstr "在浅色和深色模式之间切换"
+
+#: patterns/header-no-top-bar.php:3
+msgctxt "Pattern title"
+msgid "Header: no top bar"
+msgstr "页眉：无顶栏"
+
+#: patterns/header-no-top-bar.php:8
+msgctxt "Pattern description"
+msgid "One white row: the logo, the navigation, the dark-mode switch and a Request a quote button (left out on phones), with no charcoal bar above it."
+msgstr "单行白色页眉：徽标、导航、深色模式开关和“获取报价”按钮（手机上不显示），上方没有炭灰色顶栏。"
+
+#: patterns/header.php:3
+msgctxt "Pattern title"
+msgid "Header"
+msgstr "页眉"
+
+#: patterns/header.php:7
+msgctxt "Pattern description"
+msgid "The template's two rows: a charcoal bar with social links, phone and email, over the logo and the navigation."
+msgstr "模板的双行页眉：炭灰色顶栏包含社交链接、电话和电子邮箱，下方为徽标和导航。"
+
+#: patterns/header.php:27
+msgctxt "Block name"
+msgid "Phone and email"
+msgstr "电话和电子邮箱"
+
+#: patterns/hero-quote.php:3
+msgctxt "Pattern title"
+msgid "Hero: with quote form"
+msgstr "首屏：含报价表单"
+
+#: patterns/hero-quote.php:7
+msgctxt "Pattern description"
+msgid "A full-screen photograph with the headline, a line of copy and three promises beside the quote request form. For the top of a page on the Page without banner template. One quote form per page: remove About with the quote form from the page first."
+msgstr "全屏照片上，标题、一行文字和三项承诺与报价申请表单并排。适用于使用“无横幅页面”模板的页面顶部。每个页面只能有一个报价表单：请先从页面中移除“关于我们（含报价表单）”样板。"
+
+#: patterns/hero-quote.php:18
+msgid "Engineers on the Hull docks"
+msgstr "扎根 Hull 码头的工程团队"
+
+#: patterns/hero-quote.php:22
+msgid "Your next plant job, priced this week"
+msgstr "您的下一个工厂项目，本周即可报价"
+
+#: patterns/hero-quote.php:26
+msgid "Send a few lines about the site, the scope and the timing. A project engineer reads every request and replies within one working day."
+msgstr "简单介绍现场情况、工作范围和时间安排即可。每份申请都由项目工程师亲自阅读，并在一个工作日内回复。"
+
+#: patterns/hero-quote.php:31
+msgid "A free site survey by one of our engineers"
+msgstr "由我们的工程师免费现场勘察"
+
+#: patterns/hero-quote.php:35
+msgid "One fixed price for design, fabrication and installation"
+msgstr "设计、加工、安装，一个固定总价"
+
+#: patterns/hero-quote.php:39
+msgid "Breakdown cover day and night, most sites reached within four hours"
+msgstr "24 小时故障抢修保障，大多数现场四小时内到达"
+
+#: patterns/hero-split.php:3
+msgctxt "Pattern title"
+msgid "Hero: split"
+msgstr "首屏：左右分栏"
+
+#: patterns/hero-split.php:7
+msgctxt "Pattern description"
+msgid "The page's headline, a line of copy and two buttons beside a photograph that runs to the edge of the screen. For the top of a page on the Page without banner template."
+msgstr "页面标题、一行文字和两个按钮，旁边是一直延伸到屏幕边缘的照片。适用于使用“无横幅页面”模板的页面顶部。"
+
+#: patterns/hero-split.php:18
+msgid "Engineering contractor since 1984"
+msgstr "始于 1984 年的工程承包商"
+
+#: patterns/hero-split.php:22
+msgid "Industrial plant, designed and built by one team"
+msgstr "工业设施，一个团队完成设计与建设"
+
+#: patterns/hero-split.php:26
+msgid "Our engineers, welders and electricians on the Hull docks take a job from the first site survey to the maintenance plan: process piping, steelwork, plant rooms and production halls, with nobody else's schedule in the way."
+msgstr "我们扎根 Hull 码头的工程师、焊工和电工，承担从首次现场勘察到后期维保计划的全过程工作：工艺管道、钢结构、设备机房和生产厂房，不受任何他人排期的掣肘。"
+
+#: patterns/hero-split.php:35
+msgid "See our projects"
+msgstr "查看工程案例"
+
+#: patterns/hero-split.php:42
+#: patterns/projects-all.php:29
+#: patterns/projects.php:29
+msgid "A long, sunlit industrial hall with steel roof trusses and a yellow gantry crane"
+msgstr "一座阳光照射下的狭长工业厂房，屋顶为钢桁架，内有一台黄色门式起重机"
+
+#: patterns/hero-split.php:42
+#: patterns/projects-all.php:29
+#: patterns/projects.php:29
+msgid "Riverside rail works"
+msgstr "Riverside 铁路厂房"
+
+#: patterns/hero-split.php:42
+#: patterns/projects-all.php:29
+#: patterns/projects.php:29
+msgid "Conversion to a distribution hall"
+msgstr "改造为物流配送厂房"
+
+#: patterns/hero.php:3
+msgctxt "Pattern title"
+msgid "Hero"
+msgstr "首屏"
+
+#: patterns/hero.php:7
+msgctxt "Pattern description"
+msgid "Full-screen photograph of a port at dusk with a spaced eyebrow, the headline, a line of copy and a button."
+msgstr "黄昏港口的全屏照片，配有字距加宽的眉题、标题、一行文字和一个按钮。"
+
+#: patterns/hero.php:17
+msgid "Industrial engineering & construction"
+msgstr "工业工程与建设"
+
+#: patterns/hero.php:21
+msgid "We build for heavy industry"
+msgstr "我们为重工业而建"
+
+#: patterns/hero.php:25
+msgid "Plant rooms, process piping, steel structures and planned maintenance for factories, ports and warehouses, delivered by one team from the first survey to the handover."
+msgstr "为工厂、港口和仓储设施提供设备机房、工艺管道、钢结构和预防性维护服务，从首次勘察到竣工移交，由一个团队全程负责。"
+
+#: patterns/hidden-404-banner.php:3
+msgctxt "Pattern title"
+msgid "Not found banner"
+msgstr "页面未找到横幅"
+
+#: patterns/hidden-404-banner.php:5
+msgctxt "Pattern description"
+msgid "The banner of the page that is not there."
+msgstr "页面不存在时显示的横幅。"
+
+#: patterns/hidden-404-banner.php:16
+msgid "Page not found"
+msgstr "页面未找到"
+
+#: patterns/hidden-404.php:3
+msgctxt "Pattern title"
+msgid "404 content"
+msgstr "404 内容"
+
+#: patterns/hidden-404.php:5
+msgctxt "Pattern description"
+msgid "What a visitor sees when nothing is there."
+msgstr "访客访问不存在的页面时看到的内容。"
+
+#: patterns/hidden-404.php:16
+msgid "Nothing on this drawing"
+msgstr "这张图纸上空空如也"
+
+#: patterns/hidden-404.php:20
+msgid "The address may be old, or the page may have been moved. Try a search, or start again from the home page."
+msgstr "该网址可能已失效，或页面已被移动。请尝试搜索，或返回首页重新开始。"
+
+#. translators: Label of the search form on the page-not-found screen.
+#. translators: Label of the search button on the page-not-found screen.
+#. translators: Label of the sidebar search form.
+#. translators: Label of the sidebar search button.
+#: patterns/hidden-404.php:23
+#: patterns/sidebar.php:16
+msgid "Search"
+msgstr "搜索"
+
+#. translators: Label of the search form on the page-not-found screen.
+#: patterns/hidden-404.php:23
+msgid "Search the site"
+msgstr "搜索本站"
+
+#: patterns/hidden-404.php:27
+msgid "Back to the home page"
+msgstr "返回首页"
+
+#: patterns/hidden-archive-banner.php:3
+msgctxt "Pattern title"
+msgid "Archive banner"
+msgstr "归档横幅"
+
+#: patterns/hidden-archive-banner.php:5
+msgctxt "Pattern description"
+msgid "The banner an archive title sits on."
+msgstr "承载归档标题的横幅。"
+
+#: patterns/hidden-archive-banner.php:23
+msgctxt "Breadcrumb label"
+msgid "Archive"
+msgstr "归档"
+
+#: patterns/hidden-blog-banner.php:3
+msgctxt "Pattern title"
+msgid "Blog banner"
+msgstr "博客横幅"
+
+#: patterns/hidden-blog-banner.php:5
+msgctxt "Pattern description"
+msgid "The heading for the posts page."
+msgstr "文章页的标题。"
+
+#: patterns/hidden-blog-banner.php:25
+#: patterns/hidden-single-banner.php:23
+msgctxt "Breadcrumb label"
+msgid "Blog"
+msgstr "博客"
+
+#: patterns/hidden-comments.php:3
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr "评论"
+
+#: patterns/hidden-comments.php:5
+msgctxt "Pattern description"
+msgid "The comments and the reply form for a single post."
+msgstr "单篇文章的评论和回复表单。"
+
+#: patterns/hidden-page-banner.php:3
+msgctxt "Pattern title"
+msgid "Page banner"
+msgstr "页面横幅"
+
+#: patterns/hidden-page-banner.php:5
+msgctxt "Pattern description"
+msgid "The photograph banner a page title sits on."
+msgstr "承载页面标题的照片横幅。"
+
+#: patterns/hidden-post-meta.php:3
+msgctxt "Pattern title"
+msgid "Post meta"
+msgstr "文章元数据"
+
+#: patterns/hidden-post-meta.php:5
+msgctxt "Pattern description"
+msgid "Categories, date and author for a single post."
+msgstr "单篇文章的分类、日期和作者。"
+
+#: patterns/hidden-posts-list.php:3
+msgctxt "Pattern title"
+msgid "Posts list"
+msgstr "文章列表"
+
+#: patterns/hidden-posts-list.php:5
+msgctxt "Pattern description"
+msgid "The post list used by the blog and every archive: photograph, categories, title, excerpt."
+msgstr "博客页和所有归档页使用的文章列表：照片、分类、标题和摘要。"
+
+#: patterns/hidden-posts-list.php:32
+msgid "Nothing here yet. Try a search, or start again from the home page."
+msgstr "这里暂时还没有内容。请尝试搜索，或返回首页重新开始。"
+
+#: patterns/hidden-search-banner.php:3
+msgctxt "Pattern title"
+msgid "Search banner"
+msgstr "搜索横幅"
+
+#: patterns/hidden-search-banner.php:5
+msgctxt "Pattern description"
+msgid "The banner search results sit under."
+msgstr "搜索结果上方的横幅。"
+
+#: patterns/hidden-search-banner.php:23
+msgctxt "Breadcrumb label"
+msgid "Search"
+msgstr "搜索"
+
+#: patterns/hidden-single-banner.php:3
+msgctxt "Pattern title"
+msgid "Post banner"
+msgstr "文章横幅"
+
+#: patterns/hidden-single-banner.php:5
+msgctxt "Pattern description"
+msgid "The photograph banner a post title sits on."
+msgstr "承载文章标题的照片横幅。"
+
+#: patterns/latest-posts.php:3
+msgctxt "Pattern title"
+msgid "Latest posts: three cards"
+msgstr "最新文章：三张卡片"
+
+#: patterns/latest-posts.php:7
+msgctxt "Pattern description"
+msgid "The three most recent posts, each with a photograph, author, date, comments and excerpt."
+msgstr "最近发布的三篇文章，每篇附照片、作者、日期、评论数和摘要。"
+
+#: patterns/latest-posts.php:17
+msgid "Latest from our blog"
+msgstr "博客最新动态"
+
+#: patterns/latest-posts.php:21
+msgid "Site notes, case studies and practical advice from the people who do the work."
+msgstr "来自一线施工人员的现场手记、项目案例和实用建议。"
+
+#: patterns/latest-posts.php:46
+msgid "Notes from our engineers will appear here as soon as the first post is published."
+msgstr "第一篇文章发布后，我们工程师的手记就会显示在这里。"
+
+#: patterns/locations.php:3
+msgctxt "Pattern title"
+msgid "Locations: three sites"
+msgstr "办公地点：三处"
+
+#: patterns/locations.php:7
+msgctxt "Pattern description"
+msgid "Three sites in cards: address, phone, opening hours and a link to the map for each."
+msgstr "以卡片形式展示三处地点，每处包含地址、电话、营业时间和地图链接。"
+
+#: patterns/locations.php:17
+msgid "Where to find us"
+msgstr "我们的位置"
+
+#: patterns/locations.php:21
+msgid "Head office and works in Hull, a depot on Teesside and a regional office in Leeds."
+msgstr "总部及厂区位于 Hull，在 Teesside 设有基地，在 Leeds 设有区域办事处。"
+
+#: patterns/locations.php:29
+msgid "Head office and works"
+msgstr "总部及厂区"
+
+#: patterns/locations.php:37
+msgid "Hull HU9 5ZW"
+msgstr "Hull HU9 5ZW"
+
+#: patterns/locations.php:49
+#: patterns/locations.php:77
+#: patterns/locations.php:105
+msgid "View on OpenStreetMap"
+msgstr "在 OpenStreetMap 上查看"
+
+#: patterns/locations.php:57
+msgid "Teesside depot"
+msgstr "Teesside 基地"
+
+#: patterns/locations.php:61
+msgid "Middlesbrough"
+msgstr "Middlesbrough"
+
+#: patterns/locations.php:65
+msgid "Unit 7, Bessemer Way"
+msgstr "Unit 7, Bessemer Way"
+
+#: patterns/locations.php:65
+msgid "Middlesbrough TS2 1YZ"
+msgstr "Middlesbrough TS2 1YZ"
+
+#: patterns/locations.php:73
+msgid "Monday to Friday, 6am to 4pm"
+msgstr "周一至周五 6:00–16:00"
+
+#: patterns/locations.php:73
+msgid "Spares counter: Saturday, 7am to noon"
+msgstr "备件柜台：周六 7:00–12:00"
+
+#: patterns/locations.php:85
+msgid "Regional office"
+msgstr "区域办事处"
+
+#: patterns/locations.php:89
+msgid "Leeds"
+msgstr "Leeds"
+
+#: patterns/locations.php:93
+msgid "Third floor, 18 Wellington Street"
+msgstr "Third floor, 18 Wellington Street"
+
+#: patterns/locations.php:93
+msgid "Leeds LS1 4YX"
+msgstr "Leeds LS1 4YX"
+
+#: patterns/locations.php:101
+msgid "Monday to Friday, 8.30am to 5.30pm"
+msgstr "周一至周五 8:30–17:30"
+
+#: patterns/locations.php:101
+msgid "Visits by appointment"
+msgstr "来访请提前预约"
+
+#: patterns/page-about.php:3
+msgctxt "Pattern title"
+msgid "Page: about"
+msgstr "页面：关于我们"
+
+#: patterns/page-about.php:8
+msgctxt "Pattern description"
+msgid "A complete about page, built from the theme's sections, as the template lays it out."
+msgstr "由主题版块组成的完整“关于我们”页面，布局与模板一致。"
+
+#: patterns/page-banner-slim.php:3
+msgctxt "Pattern title"
+msgid "Page banner: slim"
+msgstr "页面横幅：窄版"
+
+#: patterns/page-banner-slim.php:7
+msgctxt "Pattern description"
+msgid "A shorter banner for an inner page: the title of the page it is placed on (it appears once inserted), one line of copy and the breadcrumb, on the darkened port. For a page on the Page without banner template."
+msgstr "用于内页的较矮横幅：在压暗处理的港口照片上，显示所在页面的标题（插入后即会出现）、一行文字和面包屑导航。适用于使用“无横幅页面”模板的页面。"
+
+#: patterns/page-banner-slim.php:19
+msgid "Engineering, fabrication and maintenance for industrial plant, from one team on the Hull docks."
+msgstr "工业设施的工程设计、加工制作与维护保养，由 Hull 码头的同一个团队全程负责。"
+
+#: patterns/page-careers.php:3
+msgctxt "Pattern title"
+msgid "Page: careers"
+msgstr "页面：招聘"
+
+#: patterns/page-careers.php:8
+msgctxt "Pattern description"
+msgid "Open roles, the company in four figures, what every job comes with, and the apprenticeships."
+msgstr "在招职位、用四个数字介绍公司、每个岗位的待遇，以及学徒计划。"
+
+#: patterns/page-case-study.php:3
+msgctxt "Pattern title"
+msgid "Page: case study"
+msgstr "页面：项目案例"
+
+#: patterns/page-case-study.php:8
+msgctxt "Pattern description"
+msgid "A project told as a page: a photograph banner with the project's name, the key facts beside a summary, the brief, the work and the result, three figures, a gallery, the client's words and a call to request a quote. Use it on a page set to the Page without banner template, since its banner carries the page heading."
+msgstr "用一个页面讲述一个项目：带项目名称的照片横幅、与概述并排的关键信息、项目需求、实施工作与成果、三项数据、图库、客户评价，以及获取报价的行动号召。由于其横幅包含页面标题，请在使用“无横幅页面”模板的页面上使用。"
+
+#: patterns/page-contact.php:3
+msgctxt "Pattern title"
+msgid "Page: contact"
+msgstr "页面：联系我们"
+
+#: patterns/page-contact.php:8
+msgctxt "Pattern description"
+msgid "A complete contact page, built from the theme's sections, as the template lays it out."
+msgstr "由主题版块组成的完整联系页面，布局与模板一致。"
+
+#: patterns/page-home.php:3
+msgctxt "Pattern title"
+msgid "Page: home"
+msgstr "页面：首页"
+
+#: patterns/page-home.php:6
+msgctxt "Pattern description"
+msgid "A complete home page, built from the theme's sections, as the template lays it out."
+msgstr "由主题版块组成的完整首页，布局与模板一致。"
+
+#: patterns/page-projects.php:3
+msgctxt "Pattern title"
+msgid "Page: projects"
+msgstr "页面：工程案例"
+
+#: patterns/page-projects.php:8
+msgctxt "Pattern description"
+msgid "A complete projects page, built from the theme's sections, as the template lays it out."
+msgstr "由主题版块组成的完整工程案例页面，布局与模板一致。"
+
+#: patterns/page-service-detail.php:3
+msgctxt "Pattern title"
+msgid "Page: service detail"
+msgstr "页面：服务详情"
+
+#: patterns/page-service-detail.php:8
+msgctxt "Pattern description"
+msgid "One service in detail: an introduction beside a photograph, what the service includes, how a project runs, the sectors it serves, common questions and a call to book a survey. The page banner above it shows the page title."
+msgstr "详细介绍一项服务：与照片并排的简介、服务内容、项目实施流程、服务的行业领域、常见问题，以及预约勘察的行动号召。上方的页面横幅显示页面标题。"
+
+#: patterns/page-services.php:3
+msgctxt "Pattern title"
+msgid "Page: services"
+msgstr "页面：服务项目"
+
+#: patterns/page-services.php:8
+msgctxt "Pattern description"
+msgid "A complete services page, built from the theme's sections, as the template lays it out."
+msgstr "由主题版块组成的完整服务项目页面，布局与模板一致。"
+
+#: patterns/process.php:3
+msgctxt "Pattern title"
+msgid "Process: four steps"
+msgstr "流程：四个步骤"
+
+#: patterns/process.php:7
+msgctxt "Pattern description"
+msgid "Four numbered steps from survey to maintenance, each under a brand-colour rule."
+msgstr "从勘察到维护的四个编号步骤，每个步骤上方为一条品牌色线条。"
+
+#: patterns/process.php:17
+msgid "How a project runs"
+msgstr "项目实施流程"
+
+#: patterns/process.php:21
+msgid "The same four steps, whether it is one valve or a new building."
+msgstr "无论是更换一个阀门，还是新建一座厂房，都遵循同样的四个步骤。"
+
+#: patterns/process.php:33
+msgid "Survey"
+msgstr "勘察"
+
+#: patterns/process.php:37
+msgid "An engineer visits, measures and photographs, and writes down what you actually need."
+msgstr "工程师上门勘察、测量和拍照，记录您的真实需求。"
+
+#: patterns/process.php:49
+msgid "Design"
+msgstr "设计"
+
+#: patterns/process.php:53
+msgid "Drawings, calculations and a fixed price, checked by a chartered engineer before you see them."
+msgstr "图纸、计算书和固定总价，在提交给您之前均经特许工程师审核。"
+
+#: patterns/process.php:65
+msgid "Build"
+msgstr "施工"
+
+#: patterns/process.php:69
+msgid "Our own fabrication shop and crews, one site manager, and a written report every Friday."
+msgstr "自有加工车间和施工班组，一名现场经理全程负责，每周五提交书面报告。"
+
+#: patterns/process.php:81
+msgid "Maintain"
+msgstr "维护"
+
+#: patterns/process.php:85
+msgid "A maintenance plan from the day of handover, so what we built keeps working."
+msgstr "自移交之日起执行维保计划，确保我们建造的设施持续稳定运行。"
+
+#: patterns/projects-all.php:3
+msgctxt "Pattern title"
+msgid "Projects: seven photographs"
+msgstr "工程案例：七张照片"
+
+#: patterns/projects-all.php:7
+msgctxt "Pattern description"
+msgid "Seven captioned project photographs: the mosaic and a row of three beneath it."
+msgstr "七张带说明文字的项目照片：拼图墙及其下方一行三张照片。"
+
+#: patterns/projects-all.php:17
+msgid "Recent projects"
+msgstr "近期项目"
+
+#: patterns/projects-all.php:21
+msgid "From a one-week toolroom refit to a two-year design and build."
+msgstr "从为期一周的工具车间改造，到历时两年的设计施工一体化项目。"
+
+#: patterns/projects-all.php:35
+#: patterns/projects.php:35
+msgid "A workshop lamp lighting a bench grinder and glass jars on a dark workbench"
+msgstr "一盏车间台灯照亮深色工作台上的台式砂轮机和玻璃罐"
+
+#: patterns/projects-all.php:35
+#: patterns/projects.php:35
+msgid "Toolroom refit"
+msgstr "工具车间改造"
+
+#: patterns/projects-all.php:35
+#: patterns/projects.php:35
+msgid "Maintenance"
+msgstr "维护保养"
+
+#: patterns/projects-all.php:43
+#: patterns/projects.php:43
+msgid "Rows of cast-iron looms with white cloth beams in a textile mill"
+msgstr "纺织厂里一排排装有白色卷布辊的铸铁织机"
+
+#: patterns/projects-all.php:43
+#: patterns/projects.php:43
+msgid "Textile mill machinery"
+msgstr "纺织厂机械设备"
+
+#: patterns/projects-all.php:43
+#: patterns/projects.php:43
+msgid "Restoration"
+msgstr "修复翻新"
+
+#: patterns/projects-all.php:49
+#: patterns/projects.php:49
+#: patterns/service-detail-intro.php:48
+msgid "Copper hydraulic lines fanning out from a brass manifold on a press"
+msgstr "压力机上从黄铜集成块呈扇形引出的铜制液压管路"
+
+#: patterns/projects-all.php:49
+#: patterns/projects.php:49
+msgid "Hydraulic press rebuild"
+msgstr "液压机大修"
+
+#: patterns/projects-all.php:63
+msgid "Two yellow tower cranes against a pale sky"
+msgstr "淡色天空下的两台黄色塔吊"
+
+#: patterns/projects-all.php:63
+msgid "Harbourside logistics hub"
+msgstr "港畔物流枢纽"
+
+#: patterns/projects-all.php:63
+msgid "Steelwork"
+msgstr "钢结构"
+
+#: patterns/projects-all.php:69
+msgid "Tall stainless fermentation tanks lining both sides of a brewery hall"
+msgstr "啤酒厂车间两侧排列着高大的不锈钢发酵罐"
+
+#: patterns/projects-all.php:69
+msgid "Brewery tank hall"
+msgstr "啤酒厂发酵罐车间"
+
+#: patterns/projects-all.php:69
+#: patterns/sectors-all.php:116
+msgid "Food and drink"
+msgstr "食品饮料"
+
+#: patterns/projects.php:3
+msgctxt "Pattern title"
+msgid "Projects: four photographs"
+msgstr "工程案例：四张照片"
+
+#: patterns/projects.php:7
+msgctxt "Pattern description"
+msgid "Four captioned project photographs in the template's mosaic, enlarging on click."
+msgstr "四张带说明文字的项目照片，以模板的拼图墙布局排列，点击即可放大。"
+
+#: patterns/projects.php:17
+msgid "Latest finished projects"
+msgstr "最新竣工项目"
+
+#: patterns/projects.php:21
+msgid "A few of the jobs our crews signed off this year."
+msgstr "我们的施工班组今年完成验收的部分项目。"
+
+#: patterns/quote-request.php:3
+msgctxt "Pattern title"
+msgid "Quote: full request form"
+msgstr "报价：完整申请表单"
+
+#: patterns/quote-request.php:7
+msgctxt "Pattern description"
+msgid "The full quote request form, with a link to drawings, beside a dark card: what happens next and the breakdown phone line."
+msgstr "完整的报价申请表单（含图纸链接栏），旁边是一张深色卡片：后续流程说明和故障抢修热线。"
+
+#: patterns/quote-request.php:23
+msgid "Tell us about the job"
+msgstr "介绍一下您的项目"
+
+#: patterns/quote-request.php:27
+msgid "Drawings help, but a few lines about the site, the scope and the timing are enough for us to start."
+msgstr "有图纸当然更好，但只需简单介绍现场情况、工作范围和时间安排，我们就可以着手了。"
+
+#: patterns/quote-request.php:39
+msgid "What happens next"
+msgstr "后续流程"
+
+#: patterns/quote-request.php:44
+msgid "We call within one working day"
+msgstr "一个工作日内回电"
+
+#: patterns/quote-request.php:44
+msgid "An engineer rings to talk through the site, the scope and the timing."
+msgstr "工程师会来电与您沟通现场情况、工作范围和时间安排。"
+
+#: patterns/quote-request.php:48
+msgid "A site survey"
+msgstr "现场勘察"
+
+#: patterns/quote-request.php:48
+msgid "The same engineer measures up and sees the plant running, at a time that suits your shifts."
+msgstr "由同一位工程师在您方便的班次时间上门测量，并查看设备运行情况。"
+
+#: patterns/quote-request.php:52
+msgid "A fixed price"
+msgstr "固定总价"
+
+#: patterns/quote-request.php:52
+msgid "A written quotation with drawings, a programme and one price that holds."
+msgstr "提供书面报价，附图纸、进度计划和一个不再变动的价格。"
+
+#: patterns/quote-request.php:61
+msgid "Breakdown?"
+msgstr "设备故障？"
+
+#. translators: %s: the breakdown phone number, as a link.
+#: patterns/quote-request.php:61
+#, php-format
+msgid "Call %s, day or night."
+msgstr "请拨打 %s，24 小时随时响应。"
+
+#: patterns/safety-record.php:3
+msgctxt "Pattern title"
+msgid "Safety record: four figures and a commitment"
+msgstr "安全记录：四项数据与一项承诺"
+
+#: patterns/safety-record.php:7
+msgctxt "Pattern description"
+msgid "A safety commitment over four figures in ringed discs on the accent ground: hours without a lost-time injury, near misses reported and closed out, and training. The figures count up when scrolled into view."
+msgstr "强调色背景上，安全承诺下方是四个置于带环圆盘中的数字：无损工事故工时、上报及关闭的未遂事件，以及培训。滚动到可视区域时，数字会递增计数。"
+
+#: patterns/safety-record.php:17
+msgid "Everyone goes home safe, every day"
+msgstr "每个人，每一天，都平安回家"
+
+#: patterns/safety-record.php:21
+msgid "Every one of our 640 people can stop a job they think is unsafe, and is thanked for it."
+msgstr "我们 640 名员工中的每一个人，只要认为作业不安全，都有权叫停，并会因此受到感谢。"
+
+#. translators: Label under a safety figure, such as 3.2m or 98%.
+#: patterns/safety-record.php:33
+msgid "Hours worked since our last lost-time injury"
+msgstr "自上一次损工事故以来的累计工时"
+
+#. translators: Label under a safety figure, such as 3.2m or 98%.
+#: patterns/safety-record.php:45
+msgid "Near misses reported by our crews last year"
+msgstr "去年施工班组上报的未遂事件"
+
+#. translators: Label under a safety figure, such as 3.2m or 98%.
+#: patterns/safety-record.php:57
+msgid "Near-miss reports closed out within seven days"
+msgstr "七天内关闭的未遂事件报告"
+
+#. translators: Label under a safety figure, such as 3.2m or 98%.
+#: patterns/safety-record.php:69
+msgid "Hours of safety training last year"
+msgstr "去年安全培训总学时"
+
+#: patterns/sectors-all.php:3
+msgctxt "Pattern title"
+msgid "Sectors: six photograph cards"
+msgstr "行业领域：六张照片卡片"
+
+#: patterns/sectors-all.php:7
+msgctxt "Pattern description"
+msgid "Six market sectors in two rows of three photograph cards."
+msgstr "六个市场领域，以两行、每行三张照片卡片展示。"
+
+#: patterns/sectors-all.php:17
+msgid "What we do, sector by sector"
+msgstr "我们的业务，按行业一览"
+
+#: patterns/sectors-all.php:21
+msgid "Six industries, one team, and the same engineer on your job from start to finish."
+msgstr "六大行业，一个团队，同一位工程师从头到尾负责您的项目。"
+
+#: patterns/sectors-all.php:34
+#: patterns/sectors.php:33
+msgid "Process and utilities"
+msgstr "工艺与公用工程"
+
+#: patterns/sectors-all.php:38
+#: patterns/sectors.php:37
+msgid "Pump stations, compressed air, steam and cooling water: plant-room piping designed, installed and commissioned."
+msgstr "泵站、压缩空气、蒸汽和冷却水：设备机房管道的设计、安装与调试。"
+
+#: patterns/sectors-all.php:46
+#: patterns/sectors.php:45
+msgid "A multi-level highway interchange lit up at dusk, with a city behind it"
+msgstr "黄昏时分灯火通明的多层公路立交桥，背后是城市"
+
+#: patterns/sectors-all.php:50
+#: patterns/sectors.php:49
+msgid "Civil and infrastructure"
+msgstr "土建与基础设施"
+
+#: patterns/sectors-all.php:54
+#: patterns/sectors.php:53
+msgid "Bridges, access roads, yard surfacing and drainage for ports, depots and the business parks around them."
+msgstr "为港口、场站及周边商业园区建设桥梁、进场道路、堆场铺面和排水设施。"
+
+#: patterns/sectors-all.php:62
+#: patterns/sectors.php:61
+msgid "Rocket stages lying side by side on stands in a bright assembly hall"
+msgstr "明亮的总装厂房内，火箭各级并排摆放在支架上"
+
+#: patterns/sectors-all.php:66
+#: patterns/sectors.php:65
+msgid "Advanced manufacturing"
+msgstr "先进制造"
+
+#: patterns/sectors-all.php:70
+#: patterns/sectors.php:69
+msgid "Assembly halls, overhead cranes and clean production lines for aerospace and precision engineering."
+msgstr "为航空航天和精密工程企业建设总装厂房、桥式起重机和洁净生产线。"
+
+#: patterns/sectors-all.php:80
+msgid "A long warehouse aisle between blue racking, a forklift at the far end"
+msgstr "蓝色货架之间狭长的仓库通道，尽头停着一台叉车"
+
+#: patterns/sectors-all.php:84
+msgid "Warehousing and logistics"
+msgstr "仓储物流"
+
+#: patterns/sectors-all.php:88
+msgid "Racking, dock levellers, sprinklers and slab repairs for distribution centres that cannot close for the work."
+msgstr "为无法停业施工的配送中心提供货架、登车桥、喷淋系统和地坪修复服务。"
+
+#: patterns/sectors-all.php:96
+msgid "Two engineers in hard hats beside a field of solar panels under a blue sky"
+msgstr "蓝天下，两名戴安全帽的工程师站在一片太阳能电池板旁"
+
+#: patterns/sectors-all.php:104
+msgid "Rooftop and ground-mounted solar, substations and battery rooms, from structural survey to grid connection."
+msgstr "屋顶及地面光伏、变电站和电池储能室，从结构勘察到并网全程负责。"
+
+#: patterns/sectors-all.php:112
+msgid "Polished stainless-steel process tanks and pipework in a white production hall"
+msgstr "白色生产车间内抛光的不锈钢工艺储罐和管道"
+
+#: patterns/sectors-all.php:120
+msgid "Hygienic stainless pipework, tank farms and cleaning systems installed to the standard a food auditor checks."
+msgstr "按食品审核员检查的标准安装卫生级不锈钢管道、储罐区和清洗系统。"
+
+#: patterns/sectors.php:3
+msgctxt "Pattern title"
+msgid "Sectors: three photograph cards"
+msgstr "行业领域：三张照片卡片"
+
+#: patterns/sectors.php:7
+msgctxt "Pattern description"
+msgid "Three market sectors, each a photograph that zooms on hover, a title and a line of copy."
+msgstr "三个市场领域，每个包含一张鼠标悬停时放大的照片、一个标题和一行文字。"
+
+#: patterns/sectors.php:17
+msgid "Sectors we build for"
+msgstr "服务行业"
+
+#: patterns/sectors.php:21
+msgid "The industries our engineers know from the inside."
+msgstr "我们的工程师了如指掌的行业。"
+
+#: patterns/service-detail-cta.php:3
+msgctxt "Pattern title"
+msgid "Service detail: book a survey"
+msgstr "服务详情：预约勘察"
+
+#: patterns/service-detail-cta.php:7
+msgctxt "Pattern description"
+msgid "A heading, a line and a button to book a survey over a darkened warehouse, with the breakdown line's number beneath."
+msgstr "压暗处理的仓库照片上，放置一个标题、一行文字和预约勘察按钮，下方附故障抢修热线号码。"
+
+#: patterns/service-detail-cta.php:17
+msgid "Book a free maintenance survey"
+msgstr "预约免费维保勘察"
+
+#: patterns/service-detail-cta.php:21
+msgid "An engineer walks your site, lists every asset and its condition, and sends you a fixed monthly price within ten working days."
+msgstr "工程师实地巡查您的厂区，逐一登记每台设备及其状况，并在十个工作日内向您提供固定月度价格。"
+
+#: patterns/service-detail-cta.php:26
+msgid "Book a survey"
+msgstr "预约勘察"
+
+#. translators: %s: the breakdown line's phone number, as a link.
+#: patterns/service-detail-cta.php:31
+#, php-format
+msgid "Something broken down? Call %s, day or night."
+msgstr "设备出故障了？请拨打 %s，24 小时随时响应。"
+
+#: patterns/service-detail-faq.php:3
+msgctxt "Pattern title"
+msgid "Service detail: questions and answers"
+msgstr "服务详情：常见问答"
+
+#: patterns/service-detail-faq.php:7
+msgctxt "Pattern description"
+msgid "Five questions about the service, each opening to its answer, on the pale ground."
+msgstr "浅色背景上关于该服务的五个问题，每个问题均可展开查看答案。"
+
+#: patterns/service-detail-faq.php:17
+msgid "Questions about maintenance plans"
+msgstr "关于维保计划的常见问题"
+
+#: patterns/service-detail-faq.php:21
+msgid "If yours is not here, ask the engineer who comes to survey your site."
+msgstr "如果这里没有您想问的问题，可以直接询问上门勘察的工程师。"
+
+#: patterns/service-detail-faq.php:27
+msgid "What does a maintenance plan cost?"
+msgstr "维保计划的费用是多少？"
+
+#: patterns/service-detail-faq.php:28
+msgid "It depends on how many assets you have and how often they need attention. After the survey you get a fixed monthly price for the site, with the visits, the reports and the statutory examinations included, and a schedule of rates for any repairs beyond that."
+msgstr "这取决于您的设备数量以及所需的维护频率。勘察完成后，我们会为您的厂区给出固定月度价格，包含上门服务、报告和法定检验；超出范围的维修则按费率表计费。"
+
+#: patterns/service-detail-faq.php:33
+msgid "How long is the contract?"
+msgstr "合同期限是多久？"
+
+#: patterns/service-detail-faq.php:34
+msgid "Plans run for twelve months. After the first year either side can end one with three months' notice, although most of our maintenance clients have stayed with us for more than five years."
+msgstr "维保计划为期十二个月。第一年期满后，任何一方均可提前三个月通知终止，不过我们的大多数维保客户都已合作五年以上。"
+
+#: patterns/service-detail-faq.php:39
+msgid "Can you maintain plant you did not install?"
+msgstr "不是你们安装的设备也能维护吗？"
+
+#: patterns/service-detail-faq.php:40
+msgid "Yes, and most of what we maintain was built by someone else. The survey records every asset, its condition and its manuals, and where a manual is missing we write the tasks from the maker's data."
+msgstr "可以，事实上我们维护的大部分设备都是由其他单位建造的。勘察时我们会记录每台设备及其状况和使用手册；如果缺少手册，我们会根据制造商的技术资料编制维护任务。"
+
+#: patterns/service-detail-faq.php:45
+msgid "Will the work stop production?"
+msgstr "维护工作会影响生产吗？"
+
+#: patterns/service-detail-faq.php:46
+msgid "Routine visits are booked around your shifts. Anything that needs an isolation is planned into a shutdown, a weekend or a quiet night shift, and your shift leader signs off every isolation before the work starts."
+msgstr "例行上门服务会围绕您的班次安排。凡是需要隔离的作业，都会安排在停产检修期间、周末或生产较少的夜班进行，并且每次隔离在作业开始前都须经您的值班班长签字确认。"
+
+#: patterns/service-detail-faq.php:51
+msgid "What happens if something breaks down between visits?"
+msgstr "两次上门服务之间设备出了故障怎么办？"
+
+#: patterns/service-detail-faq.php:52
+msgid "Call the breakdown line, day or night. Plan customers go to the front of the queue, and the engineer who comes already knows your site."
+msgstr "请拨打故障抢修热线，24 小时有人接听。维保计划客户享有优先响应，前来处理的工程师也早已熟悉您的厂区。"
+
+#: patterns/service-detail-included.php:3
+msgctxt "Pattern title"
+msgid "Service detail: what's included"
+msgstr "服务详情：服务内容"
+
+#: patterns/service-detail-included.php:7
+msgctxt "Pattern description"
+msgid "What the service includes, as a list in three columns, each item beside its own icon, on the dark ground."
+msgstr "深色背景上，以三栏列表展示服务内容，每一项旁边配有专属图标。"
+
+#: patterns/service-detail-included.php:17
+msgid "What's included"
+msgstr "服务内容"
+
+#: patterns/service-detail-included.php:21
+msgid "Every plan covers the same six things. What changes is how often, and for how many assets."
+msgstr "每份维保计划都涵盖相同的六项内容，区别只在于频率和设备数量。"
+
+#: patterns/service-detail-included.php:27
+msgid "Scheduled inspections"
+msgstr "定期检查"
+
+#: patterns/service-detail-included.php:27
+msgid "Every asset on a calendar set by its maker, its duty and its age, with visits booked around your production plan."
+msgstr "根据制造商要求、运行工况和使用年限，为每台设备制定检查日程，并围绕您的生产计划安排上门时间。"
+
+#: patterns/service-detail-included.php:31
+msgid "Servicing and repairs"
+msgstr "保养与维修"
+
+#: patterns/service-detail-included.php:31
+msgid "Filters, belts, bearings and seals changed on time, and small faults fixed on the same visit when the part is on the van."
+msgstr "按时更换滤芯、皮带、轴承和密封件；如果工程车上备有配件，小故障当场即可修复。"
+
+#: patterns/service-detail-included.php:35
+msgid "Statutory examinations"
+msgstr "法定检验"
+
+#: patterns/service-detail-included.php:35
+msgid "Thorough examinations of cranes, hoists and pressure systems arranged and recorded, so the insurer and the inspector find a complete file."
+msgstr "安排起重机、升降机和压力系统的全面检验并做好记录，让保险公司和检查人员看到完整的档案。"
+
+#: patterns/service-detail-included.php:39
+msgid "Critical spares"
+msgstr "关键备件"
+
+#: patterns/service-detail-included.php:39
+msgid "A spares list for every critical asset, with the parts that take weeks to arrive held in our stores on the docks."
+msgstr "为每台关键设备编制备件清单，需要数周才能到货的部件存放在我们码头边的仓库中。"
+
+#: patterns/service-detail-included.php:43
+msgid "Condition monitoring"
+msgstr "状态监测"
+
+#: patterns/service-detail-included.php:43
+msgid "Vibration readings, thermal images and oil samples that show a bearing or a motor failing weeks before it stops the line."
+msgstr "通过振动检测、红外热成像和油样分析，在轴承或电机导致停线的数周之前发现故障征兆。"
+
+#: patterns/service-detail-included.php:47
+msgid "A report after every visit"
+msgstr "每次上门后提交报告"
+
+#: patterns/service-detail-included.php:47
+msgid "One page: what we did, what we found and what it will cost to put right, with photographs."
+msgstr "一页纸讲清楚：我们做了什么、发现了什么、整改需要多少费用，并附照片。"
+
+#: patterns/service-detail-intro.php:3
+msgctxt "Pattern title"
+msgid "Service detail: introduction beside a photograph"
+msgstr "服务详情：简介与照片并排"
+
+#: patterns/service-detail-intro.php:7
+msgctxt "Pattern description"
+msgid "One service introduced: a kicker, a heading, a few paragraphs and a button beside a photograph."
+msgstr "介绍一项服务：眉题、标题、几段文字和一个按钮，旁边配有一张照片。"
+
+#: patterns/service-detail-intro.php:19
+msgid "Maintenance plans for industrial plant"
+msgstr "工业设施维保计划"
+
+#: patterns/service-detail-intro.php:23
+msgid "Make breakdowns the exception"
+msgstr "让故障成为例外"
+
+#: patterns/service-detail-intro.php:27
+msgid "Scheduled inspections, servicing and spares for pumps, compressors, cranes and conveyors, from engineers who know your site."
+msgstr "由熟悉您厂区的工程师，为泵、压缩机、起重机和输送机提供定期检查、维护保养和备件供应。"
+
+#: patterns/service-detail-intro.php:31
+msgid "Helen Carver, a chartered mechanical engineer, runs our planned-maintenance team. Every site we look after has a named engineer who walks the plant, keeps the asset register up to date and writes a one-page report after every visit: what was done, what was found and what it will cost to put right."
+msgstr "我们的预防性维护团队由特许机械工程师 Helen Carver 领导。我们负责的每个厂区都有一名专属工程师，负责巡检设备、及时更新设备台账，并在每次上门后撰写一页纸的报告：做了什么、发现了什么、整改需要多少费用。"
+
+#: patterns/service-detail-intro.php:35
+msgid "A plan can cover one compressor house or a whole factory, including plant we did not build."
+msgstr "维保计划既可以只覆盖一座空压站，也可以覆盖整座工厂，包括并非由我们建造的设备。"
+
+#: patterns/service-detail-intro.php:40
+msgid "Book a maintenance survey"
+msgstr "预约维保勘察"
+
+#: patterns/sidebar.php:3
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr "侧边栏"
+
+#: patterns/sidebar.php:6
+msgctxt "Pattern description"
+msgid "Search, categories, recent posts, archive and tags, each in a bordered box."
+msgstr "搜索、分类、近期文章、归档和标签，各自置于带边框的容器中。"
+
+#. translators: Label of the sidebar search form.
+#: patterns/sidebar.php:16
+msgid "Search posts"
+msgstr "搜索文章"
+
+#: patterns/sidebar.php:21
+msgid "Post categories"
+msgstr "文章分类"
+
+#: patterns/sidebar.php:29
+msgid "Recent posts"
+msgstr "近期文章"
+
+#: patterns/sidebar.php:37
+msgid "Post archive"
+msgstr "文章归档"
+
+#: patterns/sidebar.php:45
+msgid "Tag cloud"
+msgstr "标签云"
+
+#: patterns/team-contacts.php:3
+msgctxt "Pattern title"
+msgid "Team: key contacts"
+msgstr "团队：主要联系人"
+
+#: patterns/team-contacts.php:7
+msgctxt "Pattern description"
+msgid "Four people, each a portrait on a brand-colour rule with a name, a role, one line and an email link. Four across on a desktop, two by two on a tablet, a row each on a phone."
+msgstr "四位成员，每人一张位于品牌色线条上的肖像照，并附姓名、职务、一句简介和邮件链接。桌面端一行四人，平板端两行两列，手机端每人一行。"
+
+#: patterns/team-contacts.php:17
+msgid "Key contacts"
+msgstr "主要联系人"
+
+#: patterns/team-contacts.php:21
+msgid "The people who answer for the work, from the first price to the final inspection."
+msgstr "从首次报价到最终验收，为工作质量负责的人。"
+
+#: patterns/team-contacts.php:29
+msgid "A woman in a yellow hard hat and a high-visibility vest, looking straight at the camera"
+msgstr "一位戴黄色安全帽、穿反光背心的女性，直视镜头"
+
+#. translators: A job title on the team's key contacts.
+#: patterns/team-contacts.php:37
+msgid "Managing director"
+msgstr "总经理"
+
+#: patterns/team-contacts.php:41
+msgid "Started here as an apprentice fitter in 1996 and has run the company since 2017."
+msgstr "1996 年以学徒钳工身份加入公司，自 2017 年起执掌公司。"
+
+#. translators: %s: the first name of the person the email link writes to.
+#: patterns/team-contacts.php:45
+#: patterns/team-contacts.php:69
+#: patterns/team-contacts.php:93
+#: patterns/team-contacts.php:117
+#, php-format
+msgid "Email %s"
+msgstr "发邮件给 %s"
+
+#: patterns/team-contacts.php:53
+msgid "A smiling woman in a white hard hat and an orange high-visibility vest"
+msgstr "一位戴白色安全帽、穿橙色反光背心的女性，面带微笑"
+
+#. translators: A job title on the team's key contacts.
+#: patterns/team-contacts.php:61
+msgid "Head of engineering"
+msgstr "工程总监"
+
+#: patterns/team-contacts.php:65
+msgid "Chartered mechanical engineer. Signs off every design before it goes to the fabrication shop."
+msgstr "特许机械工程师。每份设计在送交加工车间之前均需经其签字确认。"
+
+#: patterns/team-contacts.php:77
+msgid "A woman in a yellow hard hat and a green neck scarf, turned towards the camera"
+msgstr "一位戴黄色安全帽、系绿色围巾的女性，转身面向镜头"
+
+#. translators: A job title on the team's key contacts.
+#: patterns/team-contacts.php:85
+msgid "Health and safety manager"
+msgstr "职业健康安全经理"
+
+#: patterns/team-contacts.php:89
+msgid "Writes the safety plan for every site, and can stop any job she is not happy with."
+msgstr "负责编制每个现场的安全计划，对任何她不放心的作业都有权叫停。"
+
+#: patterns/team-contacts.php:101
+msgid "A smiling woman with short dark hair in a yellow high-visibility vest"
+msgstr "一位深色短发、穿黄色反光背心的女性，面带微笑"
+
+#. translators: A job title on the team's key contacts.
+#: patterns/team-contacts.php:109
+msgid "Estimating lead"
+msgstr "造价主管"
+
+#: patterns/team-contacts.php:113
+msgid "Prices enquiries from drawings or a site survey, usually within five working days."
+msgstr "根据图纸或现场勘察对询价进行报价，通常在五个工作日内完成。"
+
+#: patterns/timeline.php:3
+msgctxt "Pattern title"
+msgid "Timeline: milestones since 1984"
+msgstr "时间线：1984 年以来的里程碑"
+
+#: patterns/timeline.php:7
+msgctxt "Pattern description"
+msgid "Seven milestones from 1984 to today on a brand-colour rule, the year beside each on a desktop and above it on a phone."
+msgstr "品牌色线条上展示从 1984 年至今的七个里程碑，桌面端年份显示在旁边，手机端显示在上方。"
+
+#: patterns/timeline.php:17
+msgid "Four decades on the docks"
+msgstr "扎根码头四十年"
+
+#: patterns/timeline.php:21
+msgid "Milestones from a lock-up on Dock Road to three sites across the North."
+msgstr "从 Dock Road 的一间小库房，到遍布英格兰北部的三处基地。"
+
+#: patterns/timeline.php:32
+msgid "Founded on the docks"
+msgstr "创立于码头"
+
+#: patterns/timeline.php:36
+msgid "Two pipe fitters rent a lock-up on Dock Road and take on repairs for the ships and warehouses around them."
+msgstr "两名管道工在 Dock Road 租下一间小库房，为周边的船舶和仓库承接维修业务。"
+
+#: patterns/timeline.php:46
+msgid "Our own fabrication shop"
+msgstr "建立自有加工车间"
+
+#: patterns/timeline.php:50
+msgid "We take over the old cooperage next door and fit it out for steel, so our work stops waiting on anyone else's schedule."
+msgstr "我们接手了隔壁的旧制桶作坊，将其改造为钢结构加工车间，从此不再受制于他人的排期。"
+
+#: patterns/timeline.php:60
+msgid "ISO 9001 certification"
+msgstr "获得 ISO 9001 认证"
+
+#: patterns/timeline.php:64
+msgid "Our quality system is certified to ISO 9001, and our first framework contract with a water utility follows within the year."
+msgstr "我们的质量管理体系通过 ISO 9001 认证，同年还与一家水务公司签订了首份框架合同。"
+
+#: patterns/timeline.php:74
+msgid "Our hundredth employee"
+msgstr "第一百名员工"
+
+#: patterns/timeline.php:78
+msgid "An apprentice welder becomes the hundredth person on the payroll. Today she runs the fabrication shop."
+msgstr "一名学徒焊工成为公司第一百名员工。如今，她已是加工车间的负责人。"
+
+#: patterns/timeline.php:88
+msgid "The Humber bank tank farm"
+msgstr "Humber 河岸储罐区"
+
+#: patterns/timeline.php:92
+msgid "Our largest contract then: twelve process tanks, a pipe bridge and four kilometres of pipework for a chemical plant, built while the old plant kept running."
+msgstr "这是我们当时规模最大的合同：为一家化工厂建造十二座工艺储罐、一座管廊和四公里管道，施工期间老装置始终保持运行。"
+
+#: patterns/timeline.php:102
+msgid "A renewables division"
+msgstr "成立可再生能源事业部"
+
+#: patterns/timeline.php:106
+msgid "Our own team for rooftop and ground-mounted solar, battery rooms and substations, and for the wind turbine supply chain on the Humber."
+msgstr "组建专门团队，承接屋顶及地面光伏、电池储能室和变电站项目，并服务 Humber 地区的风电机组供应链。"
+
+#. translators: The last point of the company timeline: the present day.
+#: patterns/timeline.php:112
+msgid "Today"
+msgstr "如今"
+
+#: patterns/timeline.php:116
+msgid "640 people on three sites"
+msgstr "三处基地，640 名员工"
+
+#: patterns/timeline.php:120
+msgid "Engineers, welders, electricians and project managers in Hull, Middlesbrough and Leeds, and still one engineer on every job from the first survey to the handover."
+msgstr "工程师、焊工、电工和项目经理分布在 Hull、Middlesbrough 和 Leeds，每个项目依然由一名工程师从首次勘察到竣工移交全程负责。"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Base"
+msgstr "基础色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr "表面色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr "对比色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr "柔和色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr "主色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Primary deep"
+msgstr "深主色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Brand"
+msgstr "品牌色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "强调色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Accent deep"
+msgstr "深强调色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "On accent"
+msgstr "强调色上的文字"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Dark"
+msgstr "深色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Charcoal"
+msgstr "炭灰色"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Divider"
+msgstr "分隔线"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "Overlay"
+msgstr "遮罩"
+
+#: theme.json
+#: styles/colors/colors-1-industry.json
+#: styles/colors/colors-2-hi-vis.json
+#: styles/colors/colors-3-steel.json
+#: styles/colors/colors-4-signal.json
+#: styles/colors/colors-5-machine.json
+#: styles/colors/colors-6-copper.json
+#: styles/colors/colors-7-night-shift.json
+#: styles/colors/colors-8-graphite.json
+msgctxt "Color name"
+msgid "On dark"
+msgstr "深色上的文字"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr "Poppins"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Oswald"
+msgstr "Oswald"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System"
+msgstr "系统字体"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Small"
+msgstr "特小"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "小"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "中"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "大"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Large"
+msgstr "特大"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading"
+msgstr "标题"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr "展示"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "20"
+msgstr "20"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "30"
+msgstr "30"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "40"
+msgstr "40"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "50"
+msgstr "50"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "60"
+msgstr "60"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "70"
+msgstr "70"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "80"
+msgstr "80"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Card"
+msgstr "卡片"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Header"
+msgstr "页眉"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without banner"
+msgstr "无横幅页面"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page with sidebar"
+msgstr "带侧边栏的页面"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post without sidebar"
+msgstr "无侧边栏的文章"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "页眉"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "页脚"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr "侧边栏"
+
+#: styles/colors/colors-1-industry.json
+msgctxt "Style variation name"
+msgid "Industry"
+msgstr "Industry"
+
+#: styles/colors/colors-2-hi-vis.json
+msgctxt "Style variation name"
+msgid "Hi-vis"
+msgstr "荧光警示"
+
+#: styles/colors/colors-3-steel.json
+msgctxt "Style variation name"
+msgid "Steel"
+msgstr "钢铁"
+
+#: styles/colors/colors-4-signal.json
+msgctxt "Style variation name"
+msgid "Signal"
+msgstr "信号"
+
+#: styles/colors/colors-5-machine.json
+msgctxt "Style variation name"
+msgid "Machine"
+msgstr "机械"
+
+#: styles/colors/colors-6-copper.json
+msgctxt "Style variation name"
+msgid "Copper"
+msgstr "紫铜"
+
+#: styles/colors/colors-7-night-shift.json
+msgctxt "Style variation name"
+msgid "Night shift"
+msgstr "夜班"
+
+#: styles/colors/colors-8-graphite.json
+msgctxt "Style variation name"
+msgid "Graphite"
+msgstr "石墨"
+
+#: styles/sections/section-1-pale.json
+msgctxt "Style variation name"
+msgid "Pale"
+msgstr "浅色"
+
+#: styles/sections/section-2-dark.json
+msgctxt "Style variation name"
+msgid "Dark"
+msgstr "深色"
+
+#: styles/sections/section-3-brand.json
+msgctxt "Style variation name"
+msgid "Brand"
+msgstr "品牌色"
+
+#: styles/typography/type-1-poppins.json
+msgctxt "Style variation name"
+msgid "Poppins throughout"
+msgstr "全站 Poppins"
+
+#: styles/typography/type-2-oswald-poppins.json
+msgctxt "Style variation name"
+msgid "Oswald headings, Poppins text"
+msgstr "Oswald 标题，Poppins 正文"
+
+#: styles/typography/type-3-poppins-system.json
+msgctxt "Style variation name"
+msgid "Poppins headings, system text"
+msgstr "Poppins 标题，系统字体正文"
+
+#: styles/typography/type-4-oswald-system.json
+msgctxt "Style variation name"
+msgid "Oswald headings, system text"
+msgstr "Oswald 标题，系统字体正文"
+
+#: styles/typography/type-5-system.json
+msgctxt "Style variation name"
+msgid "System fonts"
+msgstr "系统字体"

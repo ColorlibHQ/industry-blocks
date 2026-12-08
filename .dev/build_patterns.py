@@ -19,129 +19,18 @@ blog cards and the three-column dark footer. The copy is one engineering and
 construction contractor's, start to finish.
 """
 
-import json
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from patternlib import (  # noqa: E402
-    button, buttons, column, columns, cover, group, heading, image,
-    paragraph, shortcode, sp, spacer,
+from sectionlib import (  # noqa: E402
+    PAGES, PATTERNS, PHONE, PHONE_HREF, EMAIL, SECTIONS, VIDEO, WRITTEN, banner, box, breadcrumb,
+    button, buttons, column, columns, cover, eyebrow, flex_row, group, heading, home, icon, image,
+    kicker, paragraph, ref, register_page, section, section_head, shortcode, social_links, sp,
+    spacer, t, ta, tf, tm, write,
 )
-
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PATTERNS = os.path.join(ROOT, "patterns")
-WRITTEN = []
-
-SECTIONS = ["industry-sections"]
-PAGES = ["industry-pages"]
-
-PHONE = "+44 1632 960 214"
-PHONE_HREF = "tel:+441632960214"
-EMAIL = "hello@yourdomain.com"
-# Tennessee Valley Authority's own time-lapse of a power plant going up:
-# public, embeddable, and exactly what this firm does.
-VIDEO = "https://www.youtube.com/watch?v=3Cy5Kgls0U8"
-
-
-def write(slug, title, content, categories=None, keywords=None,
-          description=None, inserter=True, block_types=None):
-    header = ["Title: " + title, "Slug: industry/" + slug]
-    if categories:
-        header.append("Categories: " + ", ".join(categories))
-    if keywords:
-        header.append("Keywords: " + ", ".join(keywords))
-    if block_types:
-        header.append("Block Types: " + ", ".join(block_types))
-    if description:
-        header.append("Description: " + description)
-    if not inserter:
-        header.append("Inserter: no")
-
-    body = (
-        "<?php\n/**\n * " + "\n * ".join(header) + "\n *\n * @package Industry\n */\n\n"
-        "defined( 'ABSPATH' ) || exit;\n?>\n" + content.strip() + "\n"
-    )
-    with open(os.path.join(PATTERNS, slug + ".php"), "w") as fh:
-        fh.write(body)
-    WRITTEN.append(slug)
-
-
-def home(path="/"):
-    """A link to one of the starter pages, resolved when the pattern loads.
-
-    A literal `/contact/` breaks on a site installed in a subdirectory; `#`
-    goes nowhere. The pattern is PHP, so it can ask WordPress, and the link is
-    correct in the page activation builds from it.
-    """
-    return "<?php echo esc_url( home_url( '%s' ) ); ?>" % path
-
-
-def icon(name):
-    """The class that draws a Tabler icon on the block that carries it.
-
-    style.css draws the icon from the class with a mask filled in the text
-    colour, so it follows the palette and dark mode, shows in the editor (an
-    empty inline element would not), and changing it is an edit to Advanced →
-    Additional CSS class(es). Every name needs a `.industry-icon--<name>` rule;
-    .dev/dead-selectors.py checks it."""
-    return "industry-icon--%s" % name
-
-
-def flex_row(inner, justify=None, gap=None, wrap="wrap", vertical="center", extra_class=None):
-    """A horizontal group, written directly; normalize-blocks.mjs canonicalises it."""
-    layout = {"type": "flex", "flexWrap": wrap}
-    if justify:
-        layout["justifyContent"] = justify
-    if vertical:
-        layout["verticalAlignment"] = vertical
-    data = {}
-    if extra_class:
-        data["className"] = extra_class
-    if gap is not None:
-        data["style"] = {"spacing": {"blockGap": sp(gap) if gap != "0" else "0"}}
-    data["layout"] = layout
-    cls = "wp-block-group" + (" " + extra_class if extra_class else "")
-    return '<!-- wp:group %s -->\n<div class="%s">\n%s\n</div>\n<!-- /wp:group -->' % (
-        json.dumps(data, separators=(",", ":")), cls, inner
-    )
-
-
-def eyebrow(text, align=None, color=None):
-    """The small spaced capitals above the hero's headline."""
-    return paragraph(text, align=align, color=color, style="industry-eyebrow")
-
-
-def kicker(text):
-    """The template's coloured line above a heading, in sentence case."""
-    return paragraph(text, extra_class="industry-kicker")
-
-
-def section_head(title, blurb=None, color=None, blurb_color=None, align="center"):
-    """A section title and one line beneath it, 60px above the content."""
-    parts = [heading(title, level=2, align=align, color=color)]
-    if blurb:
-        parts.append(paragraph(blurb, align=align, color=blurb_color))
-    return group("\n".join(parts), layout="constrained", content_size="730px" if align else None,
-                 gap="20", extra_class="industry-section-head")
-
-
-def social_links(style="industry-plain", justify="left", services=("facebook", "x", "linkedin", "youtube")):
-    data = {"size": "has-small-icon-size", "className": "is-style-" + style,
-            "layout": {"type": "flex", "justifyContent": justify, "flexWrap": "wrap"}}
-    return (
-        '<!-- wp:social-links %s -->\n'
-        '<ul class="wp-block-social-links has-small-icon-size is-style-%s">%s</ul>\n'
-        '<!-- /wp:social-links -->' % (
-            json.dumps(data, separators=(",", ":")), style,
-            "".join('<!-- wp:social-link {"url":"#","service":"%s"} /-->' % s for s in services))
-    )
-
-
-def section(inner, background=None, padding="80", anchor=None, extra_class=None):
-    return group(inner, align="full", background=background, padding_y=padding,
-                 layout="constrained", anchor=anchor, extra_class=extra_class)
+from detailslib import bind, detail, named  # noqa: E402
 
 
 # ---------------------------------------------------------------------------
@@ -150,11 +39,15 @@ def section(inner, background=None, padding="80", anchor=None, extra_class=None)
 def build_header():
     # The switch needs text inside it: an empty core/button renders nothing at
     # all. The label is for screen readers; inc/scheme.php adds the pressed state.
-    toggle = buttons([button('<span class="screen-reader-text">Switch between light and dark mode</span>', "#",
+    toggle = buttons([button('<span class="screen-reader-text">%s</span>' % t("Switch between light and dark mode"), "#",
                              extra_class="industry-scheme-toggle")])
 
-    contacts = paragraph('<a href="%s">%s</a><a href="mailto:%s">%s</a>' % (PHONE_HREF, PHONE, EMAIL, EMAIL),
-                         color="overlay", extra_class="industry-topbar__contacts")
+    # The phone number and email address from Settings → General → Business
+    # details, bound as one paragraph: a binding replaces a block's whole text,
+    # and the two links have always been one paragraph, which stored 1.0
+    # headers and their CSS (`a + a`) keep.
+    contacts = named(bind(paragraph(detail("contact_links"), color="overlay", extra_class="industry-topbar__contacts"),
+                          "contact_links"), ta("Phone and email", context="Block name"))
     topbar = group(flex_row(social_links(style="industry-plain") + "\n" + contacts,
                             justify="space-between", gap="30", wrap="nowrap", extra_class="industry-topbar__row"),
                    align="full", background="charcoal", text="overlay", layout="constrained",
@@ -181,20 +74,22 @@ def build_header():
 def build_footer():
     title = lambda text: heading(text, level=2, size="large", color="overlay", extra_class="industry-footer__title")
     col_about = column("\n".join([
-        title("About us"),
-        paragraph("Industry designs, builds and maintains industrial plant for manufacturers, ports, "
-                  "utilities and logistics firms, with engineers on call around the clock.", color="on-dark"),
-        paragraph('&copy; Industry. All rights reserved. Theme by <a href="https://colorlib.com/" rel="nofollow">Colorlib</a>.',
+        title(t("About us")),
+        paragraph(t("Industry designs, builds and maintains industrial plant for manufacturers, ports, "
+                    "utilities and logistics firms, with engineers on call around the clock."), color="on-dark"),
+        paragraph(tf('\u00a9 Industry. All rights reserved. Theme by %s.',
+                     "'<a href=\"https://colorlib.com/\" rel=\"nofollow\">Colorlib</a>'",
+                     note="%s: link to the theme author, Colorlib."),
                   color="on-dark", size="small", extra_class="industry-footer__legal"),
     ]), width="41.66%")
     col_news = column("\n".join([
-        title("Newsletter"),
-        paragraph("Site notes and case studies from our engineers, once a month.", color="on-dark"),
+        title(t("Newsletter")),
+        paragraph(t("Site notes and case studies from our engineers, once a month."), color="on-dark"),
         shortcode('[industry_form type="newsletter"]'),
     ]), width="41.66%")
     col_social = column("\n".join([
-        title("Follow us"),
-        paragraph("Photos from the yard, the shop floor and the road.", color="on-dark"),
+        title(t("Follow us")),
+        paragraph(t("Photos from the yard, the shop floor and the road."), color="on-dark"),
         social_links(style="industry-plain"),
     ]), width="16.66%")
     body = columns([col_about, col_news, col_social], gap="60", extra_class="industry-footer__columns")
@@ -207,22 +102,15 @@ def build_footer():
           block_types=["core/template-part/footer"])
 
 
-def box(title, inner):
-    """One of the sidebar's bordered boxes."""
-    parts = []
-    if title:
-        parts.append(heading(title, level=2, size="large"))
-    parts.append(inner)
-    return group("\n".join(parts), layout="constrained", gap="40", style="industry-box")
-
 
 def build_sidebar():
     inner = "\n".join([
-        box(None, '<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search posts","buttonText":"Search","buttonPosition":"button-inside","buttonUseIcon":true} /-->'),
-        box("Post categories", '<!-- wp:categories {"showPostCounts":true,"className":"industry-counts"} /-->'),
-        box("Recent posts", '<!-- wp:latest-posts {"postsToShow":4,"displayPostDate":true,"displayFeaturedImage":true,"featuredImageSizeSlug":"thumbnail","featuredImageAlign":"left","featuredImageSizeWidth":75,"featuredImageSizeHeight":75,"className":"industry-recent"} /-->'),
-        box("Post archive", '<!-- wp:archives {"showPostCounts":true,"className":"industry-counts"} /-->'),
-        box("Tag cloud", '<!-- wp:tag-cloud {"smallestFontSize":"0.875rem","largestFontSize":"0.875rem","className":"industry-tags"} /-->'),
+        box(None, '<!-- wp:search {"label":"%s","showLabel":false,"placeholder":"%s","buttonText":"%s","buttonPosition":"button-inside","buttonUseIcon":true} /-->'
+            % (ta("Search", note="Label of the sidebar search form."), ta("Search posts"), ta("Search", note="Label of the sidebar search button."))),
+        box(t("Post categories"), '<!-- wp:categories {"showPostCounts":true,"className":"industry-counts"} /-->'),
+        box(t("Recent posts"), '<!-- wp:latest-posts {"postsToShow":4,"displayPostDate":true,"displayFeaturedImage":true,"featuredImageSizeSlug":"thumbnail","featuredImageAlign":"left","featuredImageSizeWidth":75,"featuredImageSizeHeight":75,"className":"industry-recent"} /-->'),
+        box(t("Post archive"), '<!-- wp:archives {"showPostCounts":true,"className":"industry-counts"} /-->'),
+        box(t("Tag cloud"), '<!-- wp:tag-cloud {"smallestFontSize":"0.875rem","largestFontSize":"0.875rem","className":"industry-tags"} /-->'),
     ])
     write("sidebar", "Sidebar", group(inner, layout="constrained", gap="50", extra_class="industry-sidebar"),
           keywords=["sidebar"], inserter=False,
@@ -234,13 +122,13 @@ def build_sidebar():
 # ---------------------------------------------------------------------------
 def build_hero():
     inner = "\n".join([
-        eyebrow("Industrial engineering &amp; construction", align="center", color="overlay"),
-        heading("We build for heavy industry", level=1, align="center", color="overlay",
+        eyebrow(t("Industrial engineering & construction"), align="center", color="overlay"),
+        heading(t("We build for heavy industry"), level=1, align="center", color="overlay",
                 size="display", extra_class="industry-hero__title"),
-        paragraph("Plant rooms, process piping, steel structures and planned maintenance for factories, "
-                  "ports and warehouses, delivered by one team from the first survey to the handover.",
+        paragraph(t("Plant rooms, process piping, steel structures and planned maintenance for factories, "
+                    "ports and warehouses, delivered by one team from the first survey to the handover."),
                   align="center", color="overlay", extra_class="industry-hero__text"),
-        buttons([button("Request a quote", home("/#quote"), extra_class="industry-caps")], align="center"),
+        buttons([button(t("Request a quote"), home("/#quote"), extra_class="industry-caps")], align="center"),
     ])
     # Dimmed 40 on the `dark` ground: the template dims 50% black, but this
     # photograph is a dusk shot and already darker than the template's. The height
@@ -268,11 +156,14 @@ FEATURES = [
 
 
 def build_features():
+    # The titles are h2 at the `large` size the template draws them at. On the
+    # home page they follow the hero's h1 with no section title of their own,
+    # and h3 there skipped a level (h1 -> h3) for anyone moving by headings.
     def item(name, title, text):
         return column(group("\n".join([
             paragraph("", extra_class="industry-hex " + icon(name), placeholder=" "),
-            heading(title, level=3, align="center", size="large"),
-            paragraph(text, align="center"),
+            heading(t(title), level=2, align="center", size="large"),
+            paragraph(t(text), align="center"),
         ]), layout="constrained", gap="30", extra_class="industry-feature"))
 
     write("features", "Features: three hexagon icons",
@@ -283,20 +174,20 @@ def build_features():
 
 def build_about_quote():
     text = "\n".join([
-        kicker("Engineering and construction since 1984"),
-        heading("One contractor, <br>survey to handover", level=2),
-        paragraph("Design, fabrication, installation and maintenance under one contract.",
+        kicker(t("Engineering and construction since 1984")),
+        heading(tm("One contractor, <br>survey to handover"), level=2),
+        paragraph(t("Design, fabrication, installation and maintenance under one contract."),
                   extra_class="industry-lede"),
-        paragraph("Industry began as a two-man pipe-fitting firm on the docks. Forty years on we are 640 "
-                  "engineers, welders, electricians and project managers working for manufacturers, ports, "
-                  "utilities and logistics firms. Every project is run by one engineer from the first site "
-                  "visit to the final sign-off, and our own fabrication shop turns drawings into steel "
-                  "without waiting on anyone else's schedule."),
-        buttons([button("About the company", home("/about/"), extra_class="industry-wide")]),
+        paragraph(t("Industry began as a two-man pipe-fitting firm on the docks. Forty years on we are 640 "
+                    "engineers, welders, electricians and project managers working for manufacturers, ports, "
+                    "utilities and logistics firms. Every project is run by one engineer from the first site "
+                    "visit to the final sign-off, and our own fabrication shop turns drawings into steel "
+                    "without waiting on anyone else's schedule.")),
+        buttons([button(t("About the company"), home("/about/"), extra_class="industry-wide")]),
     ])
     form = cover(group("\n".join([
-        heading("Request a quote", level=2, size="x-large", color="overlay"),
-        shortcode('[industry_form type="quote" layout="compact" button="Request free quote"]'),
+        heading(t("Request a quote"), level=2, size="x-large", color="overlay"),
+        shortcode('[industry_form type="quote" layout="compact" button="%s"]' % ta("Request free quote")),
     ]), layout="constrained", gap="30"), "quote", dim=80, align=None, extra_class="industry-quote-panel")
     write("about-quote", "About with the quote form",
           section(columns([
@@ -337,23 +228,23 @@ SECTORS = [
 
 def sector_card(slug, alt, title, text):
     return column(group("\n".join([
-        image(slug, alt, ratio="360/250", extra_class="industry-sector__photo"),
-        heading(title, level=3, size="large"),
-        paragraph(text),
+        image(slug, ta(alt), ratio="360/250", extra_class="industry-sector__photo"),
+        heading(t(title), level=3, size="large"),
+        paragraph(t(text)),
     ]), layout="constrained", gap="30", extra_class="industry-sector"))
 
 
 def build_sectors():
-    inner = section_head("Sectors we build for",
-                         "The industries our engineers know from the inside.")
+    inner = section_head(t("Sectors we build for"),
+                         t("The industries our engineers know from the inside."))
     write("sectors", "Sectors: three photograph cards",
           section(inner + "\n" + columns([sector_card(*s) for s in SECTORS[:3]], gap="40"), anchor="sectors"),
           categories=SECTIONS, keywords=["services", "sectors", "cards"],
           description="Three market sectors, each a photograph that zooms on hover, a title and a line of copy.")
 
     rows = "\n".join(columns([sector_card(*s) for s in SECTORS[i:i + 3]], gap="40") for i in (0, 3))
-    inner = section_head("What we do, sector by sector",
-                         "Six industries, one team, and the same engineer on your job from start to finish.")
+    inner = section_head(t("What we do, sector by sector"),
+                         t("Six industries, one team, and the same engineer on your job from start to finish."))
     write("sectors-all", "Sectors: six photograph cards",
           section(inner + "\n" + group(rows, layout="constrained", gap="60"), anchor="sectors"),
           categories=SECTIONS, keywords=["services", "sectors", "cards"],
@@ -372,7 +263,8 @@ def build_counters():
     def item(number, label):
         return column(group("\n".join([
             paragraph(number, align="center", extra_class="industry-counter__number"),
-            paragraph(label, align="center", color="overlay", extra_class="industry-counter__label"),
+            paragraph(t(label, note="Label under a counter figure, such as 640 or 1,800+."), align="center", color="overlay",
+                      extra_class="industry-counter__label"),
         ]), layout="constrained", gap="30", extra_class="industry-counter"))
 
     write("counters", "Counters on a photograph",
@@ -408,9 +300,9 @@ def project(slug, alt, title, kind, ratio, fill=False):
     row's height from its neighbour instead of its own ratio, so the two end
     level, as the template's 750x380 and 360x380 do. Stacked on a phone it
     keeps its ratio."""
-    img = image(slug, alt, ratio=ratio, lightbox=True,
+    img = image(slug, ta(alt), ratio=ratio, lightbox=True,
                 extra_class="industry-project" + (" industry-project--fill" if fill else ""))
-    caption = '<figcaption class="wp-element-caption"><strong>%s</strong> %s</figcaption>' % (title, kind)
+    caption = '<figcaption class="wp-element-caption"><strong>%s</strong> %s</figcaption>' % (t(title), t(kind))
     return img.replace("/></figure>", "/>" + caption + "</figure>")
 
 
@@ -421,7 +313,7 @@ def build_projects():
                  column(project(*p[1], ratio="360/380", fill=True), width="33.33%")], gap="40"),
         columns([column(project(*p[2], ratio="555/380")), column(project(*p[3], ratio="555/380"))], gap="40"),
     ])
-    inner = section_head("Latest finished projects", "A few of the jobs our crews signed off this year.")
+    inner = section_head(t("Latest finished projects"), t("A few of the jobs our crews signed off this year."))
     write("projects", "Projects: four photographs",
           section(inner + "\n" + group(grid, layout="constrained", gap="40", extra_class="industry-projects"),
                   anchor="projects"),
@@ -429,8 +321,8 @@ def build_projects():
           description="Four captioned project photographs in the template's mosaic, enlarging on click.")
 
     grid = grid + "\n" + columns([column(project(*x, ratio="360/380")) for x in p[4:7]], gap="40")
-    inner = section_head("Recent projects",
-                         "From a one-week toolroom refit to a two-year design and build.")
+    inner = section_head(t("Recent projects"),
+                         t("From a one-week toolroom refit to a two-year design and build."))
     write("projects-all", "Projects: seven photographs",
           section(inner + "\n" + group(grid, layout="constrained", gap="40", extra_class="industry-projects"),
                   anchor="projects"),
@@ -458,18 +350,20 @@ def quote(text, name, role, stars, light):
     return group("\n".join([
         flex_row("\n".join([
             paragraph(name, color=None if light else "overlay", size="large", extra_class="industry-quote__name"),
-            paragraph('<span class="screen-reader-text">Rated %d out of 5</span>' % stars,
+            paragraph('<span class="screen-reader-text">%s</span>' % tf(
+                          "Rated %d out of 5", str(stars), html=False,
+                          note="%d: a client's star rating from 1 to 5, for screen readers."),
                       extra_class="industry-stars industry-stars--%d" % stars),
         ]), gap="40", wrap="wrap"),
-        paragraph(text, color=None if light else "overlay"),
-        paragraph(role, color=body, size="small", extra_class="industry-quote__role"),
+        paragraph(t(text), color=None if light else "overlay"),
+        paragraph(t(role), color=body, size="small", extra_class="industry-quote__role"),
     ]), layout="constrained", gap="20", extra_class="industry-quote industry-slide")
 
 
 def feedback_row(light):
     slider = group("\n".join(quote(*q, light=light) for q in QUOTES), layout="default",
                    extra_class="industry-slider")
-    play = buttons([button('<span class="screen-reader-text">Play the film: a power plant built in time-lapse</span>',
+    play = buttons([button('<span class="screen-reader-text">%s</span>' % t("Play the film: a power plant built in time-lapse"),
                            VIDEO, extra_class="industry-video industry-play")], align="center")
     film = cover(play, "film", overlay="brand", dim=70, min_height=350, align=None, extra_class="industry-film")
     return columns([column(film, width="50%", vertical="center"),
@@ -478,8 +372,8 @@ def feedback_row(light):
 
 
 def build_feedback():
-    head = section_head("What our clients say",
-                        "Plant managers and project directors on working with our crews.",
+    head = section_head(t("What our clients say"),
+                        t("Plant managers and project directors on working with our crews."),
                         color="overlay", blurb_color="overlay")
     write("feedback", "Client reviews on a photograph",
           cover(head + "\n" + feedback_row(False), "feedback", dim=70, min_height=None,
@@ -487,8 +381,8 @@ def build_feedback():
           categories=SECTIONS, keywords=["testimonials", "reviews", "video"],
           description="A play tile that opens the film, beside a slider of client reviews with star "
                       "ratings, over a darkened foundry.")
-    head = section_head("What our clients say",
-                        "Plant managers and project directors on working with our crews.")
+    head = section_head(t("What our clients say"),
+                        t("Plant managers and project directors on working with our crews."))
     write("feedback-light", "Client reviews on a pale ground",
           section(head + "\n" + feedback_row(True), background="surface", anchor="reviews",
                   extra_class="industry-feedback industry-feedback--light"),
@@ -513,13 +407,13 @@ def build_latest_posts():
         '<!-- wp:post-excerpt {"excerptLength":28} /-->\n'
         '<!-- /wp:post-template -->\n'
         '<!-- wp:query-no-results -->\n'
-        + paragraph("Notes from our engineers will appear here as soon as the first post is published.",
+        + paragraph(t("Notes from our engineers will appear here as soon as the first post is published."),
                     align="center") + '\n'
         '<!-- /wp:query-no-results --></div>\n'
         '<!-- /wp:query -->'
     )
-    inner = section_head("Latest from our blog",
-                         "Site notes, case studies and practical advice from the people who do the work.")
+    inner = section_head(t("Latest from our blog"),
+                         t("Site notes, case studies and practical advice from the people who do the work."))
     write("latest-posts", "Latest posts: three cards",
           section(inner + "\n" + query),
           categories=SECTIONS, keywords=["blog", "news", "posts"],
@@ -538,11 +432,11 @@ def build_process():
     def item(number, title, text):
         return column(group("\n".join([
             paragraph(number, extra_class="industry-step__number"),
-            heading(title, level=3, size="large"),
-            paragraph(text),
+            heading(t(title), level=3, size="large"),
+            paragraph(t(text)),
         ]), layout="constrained", gap="30", extra_class="industry-step"))
 
-    inner = section_head("How a project runs", "The same four steps, whether it is one valve or a new building.")
+    inner = section_head(t("How a project runs"), t("The same four steps, whether it is one valve or a new building."))
     write("process", "Process: four steps",
           section(inner + "\n" + columns([item(*s) for s in STEPS], gap="40"), background="surface",
                   anchor="process"),
@@ -551,18 +445,34 @@ def build_process():
 
 
 def build_contact():
-    def item(name, first, second):
-        return paragraph("<strong>%s</strong><br>%s" % (first, second), extra_class="industry-contact-item " + icon(name))
+    # Each detail is a group of two paragraphs beside its icon, where 1.0 had
+    # one paragraph with a <strong> line and a <br>: a binding replaces a
+    # block's whole text, so every line that comes from Settings → General →
+    # Business details is a block of its own. The breakdown line is the
+    # firm's copy, not a detail, and stays editable text. The details-contact
+    # CSS fragment draws the first line as the <strong> was drawn; pages
+    # stored by 1.0 keep their single paragraphs and the rules for them.
+    # Every line is named, so the list a content-only pattern shows in the
+    # editor (WordPress 7.x) reads "Opening hours" rather than "Paragraph".
+    def item(name, label, first, second):
+        return named(group("\n".join([first, second]), layout="default",
+                           extra_class="industry-contact-item " + icon(name)), ta(label, context="Block name"))
+
+    def line(key, label, first=False):
+        return named(bind(paragraph(detail(key), extra_class="industry-details-value" if first else None), key),
+                     ta(label, context="Block name"))
 
     details = group("\n".join([
-        item("home", "Riverside Works, Dock Road", "Hull, United Kingdom"),
-        item("phone", '<a href="%s">%s</a>' % (PHONE_HREF, PHONE), "Monday to Friday, 7am to 6pm"),
-        item("mail", '<a href="mailto:%s">%s</a>' % (EMAIL, EMAIL), "Breakdowns: call any time, day or night"),
+        item("home", "Address", line("address_line1", "Address, first line", first=True),
+             line("address_line2", "Address, second line")),
+        item("phone", "Phone", line("phone_link", "Phone number", first=True), line("hours", "Opening hours")),
+        item("mail", "Email", line("email_link", "Email address", first=True),
+             named(paragraph(t("Breakdowns: call any time, day or night")), ta("Breakdown note", context="Block name"))),
     ]), layout="constrained", gap="40")
-    form = shortcode('[industry_form type="contact" layout="split" button="Send message"]')
+    form = shortcode('[industry_form type="contact" layout="split" button="%s"]' % ta("Send message"))
     map_block = (
         '<!-- wp:html -->\n'
-        '<iframe class="industry-map" title="Map of the docks around our works" loading="lazy" '
+        '<iframe class="industry-map" title="' + ta("Map of the docks around our works") + '" loading="lazy" '
         'src="https://www.openstreetmap.org/export/embed.html?bbox=-0.3150%2C53.7330%2C-0.2350%2C53.7560&amp;layer=mapnik" '
         'style="width:100%;height:445px;border:0"></iframe>\n'
         '<!-- /wp:html -->'
@@ -578,23 +488,9 @@ def build_contact():
 # ---------------------------------------------------------------------------
 # Hidden patterns: the pieces templates are built from.
 # ---------------------------------------------------------------------------
-def breadcrumb(current):
-    """Home → current, as the template's banner has it."""
-    return flex_row("\n".join([
-        paragraph('<a href="%s">Home</a>' % home("/"), color="overlay", extra_class="industry-breadcrumb__home"),
-        current,
-    ]), justify="center", gap="30", wrap="wrap", extra_class="industry-breadcrumb")
-
-
-def banner(slug, title, description, title_block, current):
-    inner = "\n".join([title_block, breadcrumb(current)])
-    write(slug, title, cover(group(inner, layout="constrained", gap="20"), "hero", dim=50, min_height=356,
-                             extra_class="industry-banner"),
-          inserter=False, description=description)
-
 
 def build_hidden():
-    here = lambda text: paragraph(text, color="overlay")
+    here = lambda text: paragraph(t(text, context="Breadcrumb label") if text != "404" else text, color="overlay")
     banner("hidden-page-banner", "Page banner", "The photograph banner a page title sits on.",
            '<!-- wp:post-title {"level":1,"textAlign":"center","textColor":"overlay"} /-->',
            '<!-- wp:post-title {"level":0,"textColor":"overlay"} /-->')
@@ -602,7 +498,7 @@ def build_hidden():
            '<!-- wp:post-title {"level":1,"textAlign":"center","textColor":"overlay"} /-->',
            here("Blog"))
     banner("hidden-blog-banner", "Blog banner", "The heading for the posts page.",
-           heading("Blog", level=1, align="center", color="overlay"), here("Blog"))
+           heading(t("Blog"), level=1, align="center", color="overlay"), here("Blog"))
     banner("hidden-archive-banner", "Archive banner", "The banner an archive title sits on.",
            '<!-- wp:query-title {"type":"archive","textAlign":"center","textColor":"overlay"} /-->',
            here("Archive"))
@@ -610,7 +506,7 @@ def build_hidden():
            '<!-- wp:query-title {"type":"search","textAlign":"center","textColor":"overlay"} /-->',
            here("Search"))
     banner("hidden-404-banner", "Not found banner", "The banner of the page that is not there.",
-           heading("Page not found", level=1, align="center", color="overlay"), here("404"))
+           heading(t("Page not found"), level=1, align="center", color="overlay"), here("404"))
 
     posts = (
         '<!-- wp:query {"queryId":0,"query":{"perPage":6,"pages":0,"offset":0,"postType":"post",'
@@ -626,7 +522,7 @@ def build_hidden():
         ]), gap="40", extra_class="industry-post__meta") + '\n'
         '<!-- /wp:post-template -->\n'
         '<!-- wp:query-no-results -->\n'
-        + paragraph("Nothing here yet. Try a search, or start again from the home page.") + '\n'
+        + paragraph(t("Nothing here yet. Try a search, or start again from the home page.")) + '\n'
         '<!-- /wp:query-no-results -->\n'
         '<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"left"}} -->\n'
         '<!-- wp:query-pagination-previous /-->\n'
@@ -676,11 +572,13 @@ def build_hidden():
           description="The comments and the reply form for a single post.")
 
     notfound = "\n".join([
-        heading("Nothing on this drawing", level=2, align="center"),
-        paragraph("The address may be old, or the page may have been moved. "
-                  "Try a search, or start again from the home page.", align="center"),
-        '<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"Search the site","buttonText":"Search","align":"center"} /-->',
-        buttons([button("Back to the home page", home("/"))], align="center"),
+        heading(t("Nothing on this drawing"), level=2, align="center"),
+        paragraph(t("The address may be old, or the page may have been moved. "
+                    "Try a search, or start again from the home page."), align="center"),
+        '<!-- wp:search {"label":"%s","showLabel":false,"placeholder":"%s","buttonText":"%s","align":"center"} /-->'
+        % (ta("Search", note="Label of the search form on the page-not-found screen."), ta("Search the site"),
+           ta("Search", note="Label of the search button on the page-not-found screen.")),
+        buttons([button(t("Back to the home page"), home("/"))], align="center"),
     ])
     write("hidden-404", "404 content",
           section(group(notfound, layout="constrained", content_size="620px", gap="40")),
@@ -690,24 +588,29 @@ def build_hidden():
 # ---------------------------------------------------------------------------
 # Whole pages
 # ---------------------------------------------------------------------------
-def ref(slug):
-    return '<!-- wp:pattern {"slug":"industry/%s"} /-->' % slug
-
 
 def build_pages():
     # Grounds alternate on every page: no two neighbouring sections share one.
-    pages = {
-        "page-home": ("Page: home", ["hero", "features", "about-quote", "sectors", "counters", "projects",
-                                     "feedback", "latest-posts"]),
-        "page-about": ("Page: about", ["about-quote", "features", "counters", "sectors", "feedback-light"]),
-        "page-services": ("Page: services", ["sectors-all", "process", "feedback"]),
-        "page-projects": ("Page: projects", ["projects-all", "counters", "feedback-light"]),
-        "page-contact": ("Page: contact", ["contact"]),
-    }
-    for slug, (title, refs) in pages.items():
-        write(slug, title, "\n".join(ref(r) for r in refs), categories=PAGES,
-              description="A complete %s page, built from the theme's sections, as the template lays it out."
-              % title.split(": ")[1])
+    register_page("page-home", "Page: home", ["hero", "features", "about-quote", "sectors", "counters", "projects",
+                                              "feedback", "latest-posts"])
+    register_page("page-about", "Page: about", ["about-quote", "features", "counters", "sectors", "feedback-light"])
+    register_page("page-services", "Page: services", ["sectors-all", "process", "feedback"])
+    register_page("page-projects", "Page: projects", ["projects-all", "counters", "feedback-light"])
+    register_page("page-contact", "Page: contact", ["contact"])
+
+
+def load_sections():
+    """Run build() from every module in .dev/sections/ (sorted; `_*` skipped)."""
+    import importlib
+    directory = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sections")
+    if not os.path.isdir(directory):
+        return
+    sys.path.insert(0, directory)
+    for name in sorted(os.listdir(directory)):
+        if not name.endswith(".py") or name.startswith("_"):
+            continue
+        module = importlib.import_module(name[:-3])
+        module.build()
 
 
 def main():
@@ -730,6 +633,7 @@ def main():
     build_process()
     build_contact()
     build_pages()
+    load_sections()
 
     for slug in sorted(WRITTEN):
         print("  patterns/%s.php" % slug)

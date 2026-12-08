@@ -13,7 +13,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'INDUSTRY_VERSION', '1.0.1' );
+define( 'INDUSTRY_VERSION', '1.1.0' );
 
 /**
  * Theme supports.
@@ -186,3 +186,9 @@ require get_template_directory() . '/inc/forms.php';
 require get_template_directory() . '/inc/woocommerce.php';
 require get_template_directory() . '/inc/scheme.php';
 require get_template_directory() . '/inc/updates.php';
+require get_template_directory() . '/inc/images.php';
+require get_template_directory() . '/inc/site-details.php';
+require get_template_directory() . '/inc/site-details-bindings.php';
+require get_template_directory() . '/inc/schema.php';
+require get_template_directory() . '/inc/page-banner.php';
+require get_template_directory() . '/inc/accessibility.php';

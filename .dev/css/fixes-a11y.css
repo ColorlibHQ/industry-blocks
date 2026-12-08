@@ -1,0 +1,139 @@
+/*
+ * Accessibility fixes: a heading level, focus that can be seen, and targets
+ * a finger can hit.
+ */
+
+/* The reviews strip takes focus (assets/js/interactions.js) so the arrow
+   keys can scroll it, and shows that it has it. */
+.industry-slider:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 0.375rem;
+}
+
+/* Small controls on a 44px target: the control keeps its size and place, and
+   an empty ::after laid over it reaches out to 44px. Clicks and taps on it
+   land on the control, and layout never sees it. Neighbours sit 44px apart,
+   centre to centre, so their targets meet without overlapping.
+   The browser's own focus ring can see it, though: Chrome and Edge draw that
+   ring (outline-style: auto) round a link and everything placed inside it,
+   ::after included. So a link with a target here draws a ring of its own,
+   which stays on the link's box. Buttons are not affected (their ring was
+   measured), and the dots already draw their own. */
+
+/* The slider dots: the template's 10px squares, 44px apart. The focus ring
+   is drawn in currentColor, and a button does not inherit its colour: it was
+   black, and on the dark reviews band nobody could see it. Inherited, it is
+   the band's own text colour, light on dark and dark on light. More dots
+   than fit across (eight reviews or more on a 320px phone) carry on in a
+   second row, 44px below; on one row they shrank to nothing and ran out of
+   the slider. */
+.industry-slider__dots {
+	flex-wrap: wrap;
+	gap: 2.125rem;
+}
+
+.industry-slider__dot {
+	position: relative;
+	color: inherit;
+}
+
+.industry-slider__dot::after {
+	content: "";
+	position: absolute;
+	inset: -1.0625rem;
+}
+
+/* Plain social icons (header bar, footer): 14px glyphs on 22px links, 22px
+   apart (the gap was 20px). Rows are 22px apart too (they were 4px): the
+   footer's narrow "Follow us" column wraps the icons onto two rows from about
+   782 to 1060px, and 4px apart the lower row's targets lay over the bottom
+   half of the upper row's icons, so a tap on Facebook opened YouTube. */
+.wp-block-social-links.is-style-industry-plain {
+	column-gap: 1.375rem;
+	row-gap: 1.375rem;
+}
+
+.wp-block-social-links.is-style-industry-plain .wp-social-link a {
+	position: relative;
+}
+
+.wp-block-social-links.is-style-industry-plain .wp-social-link a::after {
+	content: "";
+	position: absolute;
+	inset: -0.6875rem;
+}
+
+/* Their ring: drawn, so it hugs the 22px link instead of the 44px target
+   (in the header bar that one ran off the top of the window). */
+.wp-block-social-links.is-style-industry-plain .wp-social-link a:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+/* The phone menu's buttons, icons where they were. The open button (28px)
+   sits in the header row, so it reaches out the same way; the close button
+   (24px) is already placed absolutely in the corner of the open menu, so it
+   simply grows, and gives the room back with a negative margin. */
+.industry-header .wp-block-navigation__responsive-container-open {
+	position: relative;
+}
+
+.industry-header .wp-block-navigation__responsive-container-open::after {
+	content: "";
+	position: absolute;
+	inset: -0.5rem;
+}
+
+.industry-header .wp-block-navigation__responsive-container-close {
+	padding: 0.625rem;
+	margin: -0.625rem;
+}
+
+/* The open phone menu and the dropdowns. Core paints both white, with black
+   words, whenever the navigation block has no colours of its own, whatever
+   the page around them. In dark mode and in the dark palettes (night shift,
+   graphite) the phone menu opened as a white sheet on which the current
+   page's link, in the light primary, could not be read (1.5:1), and a
+   dropdown's links turned that colour on white when hovered or focused. Both
+   take the header's own ground and words instead. Colours chosen on the
+   block, and core's custom overlay, still win. */
+.industry-header .wp-block-navigation:not(.has-background) .wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay),
+.industry-header .wp-block-navigation:not(.has-background) .wp-block-navigation__submenu-container {
+	background-color: var(--wp--preset--color--base);
+}
+
+.industry-header .wp-block-navigation:not(.has-text-color) .wp-block-navigation__responsive-container.is-menu-open:not(.disable-default-overlay),
+.industry-header .wp-block-navigation:not(.has-text-color) .wp-block-navigation__submenu-container {
+	color: var(--wp--preset--color--contrast);
+}
+
+/* Core edges a dropdown in 15% black, which vanishes on a dark header: the
+   edge is 15% of the dropdown's own words instead, so it shows on dark
+   grounds and looks as it did on light ones. */
+.industry-header .wp-block-navigation:not(.has-background) .wp-block-navigation__submenu-container {
+	border-color: color-mix(in srgb, currentColor 15%, transparent);
+}
+
+/* The news cards clip their photograph, and the clip took the link's focus
+   ring with it: the ring goes on the frame instead. */
+.industry-news .wp-block-post-featured-image:has(> a:focus-visible) {
+	outline: 2px solid var(--wp--preset--color--contrast);
+	outline-offset: 2px;
+}
+
+/* A search box with its button inside (the sidebar's) has no border of its
+   own here, and core turns the field's focus outline off: the box shows
+   focus instead. */
+.wp-block-search__button-inside .wp-block-search__inside-wrapper:has(.wp-block-search__input:focus-visible) {
+	outline: 2px solid var(--wp--preset--color--contrast);
+	outline-offset: 2px;
+}
+
+/* The comment form's title is an h2 (inc/accessibility.php), at the size and
+   spacing it had as core's h3. Keyed on the h2, so WooCommerce's review
+   title (a span) keeps its own size, and a font size chosen on the comments
+   form block still wins. */
+h2.comment-reply-title {
+	margin-block-start: 1em;
+	font-size: var(--wp--preset--font-size--x-large);
+}

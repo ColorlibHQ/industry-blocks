@@ -14,11 +14,11 @@ defined( 'ABSPATH' ) || exit;
 <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)"><!-- wp:group {"className":"industry-section-head","style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained","contentSize":"730px"}} -->
 <div class="wp-block-group industry-section-head"><!-- wp:heading {"style":{"typography":{"textAlign":"center"}}} -->
-<h2 class="wp-block-heading has-text-align-center">Latest from our blog</h2>
+<h2 class="wp-block-heading has-text-align-center"><?php esc_html_e( 'Latest from our blog', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
-<p class="has-text-align-center">Site notes, case studies and practical advice from the people who do the work.</p>
+<p class="has-text-align-center"><?php esc_html_e( 'Site notes, case studies and practical advice from the people who do the work.', 'industry' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -43,7 +43,7 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:query-no-results -->
 <!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
-<p class="has-text-align-center">Notes from our engineers will appear here as soon as the first post is published.</p>
+<p class="has-text-align-center"><?php esc_html_e( 'Notes from our engineers will appear here as soon as the first post is published.', 'industry' ); ?></p>
 <!-- /wp:paragraph -->
 <!-- /wp:query-no-results --></div>
 <!-- /wp:query --></div>

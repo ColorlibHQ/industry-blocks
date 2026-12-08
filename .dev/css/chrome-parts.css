@@ -1,0 +1,376 @@
+/* ==========================================================================
+   Header and footer variations (Site Editor › select the header or the
+   footer › Settings › Design). The patterns are .dev/sections/chrome_parts.py.
+
+   Both headers keep `industry-header`, so they stick, gain the shadow and
+   collapse to the menu button at 959px exactly as the default does; what is
+   here is only what differs. The footers take their ground from a section
+   style (Dark, Brand), which a site owner can switch in the Styles panel.
+
+   A site's name can be three words or six. In both headers a long name
+   wraps onto a second line inside the row (two lines of the title fit the
+   70px row), before anything else gives way; the controls never wrap, and
+   the menu's links wrap only when the name is down to its longest word.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Header: no top bar. The white row alone, 70px at every width, with a
+   Request a quote button after the dark-mode switch. The hero fills the
+   screen less the header, so it is told the header's height.
+   -------------------------------------------------------------------------- */
+
+.wp-site-blocks:has(> header .industry-header--no-top-bar) {
+	--industry-header-height: 4.375rem;
+}
+
+.industry-header__quote > .wp-block-button__link {
+	white-space: nowrap;
+}
+
+/* The name gives way first: it wraps between words. */
+.industry-header--no-top-bar .industry-header__brand {
+	flex: 0 1 auto;
+}
+
+/* The menu, the switch and the button keep their width. The shipped six-link
+   menu fits on one row beside the quote button from 960px; a menu of seven or
+   more links drops the button up to 1199px (below), so it fits there too. */
+.industry-header--no-top-bar .industry-header__nav {
+	flex: none;
+}
+
+.industry-header--no-top-bar .industry-header__nav > .wp-block-buttons {
+	flex: none;
+	flex-wrap: nowrap;
+}
+
+@media (min-width: 960px) {
+	.industry-header--no-top-bar .industry-header__nav {
+		max-width: calc(100% - 14rem);
+	}
+}
+
+/* With the links folded away the name has the row to itself: the space
+   before the menu button closes to the 16px between the buttons. */
+@media (max-width: 959px) {
+	.industry-header--no-top-bar .industry-header__main {
+		column-gap: var(--wp--preset--spacing--30);
+	}
+}
+
+/* The quote button shows from 768px up: beside the six links of a desktop
+   menu, and from 959px down beside the menu button the links fold into. The
+   name gives way to it as above, so the row stays one line. On a phone the
+   row is the logo, the menu button and the switch, as in the default
+   header. */
+@media (max-width: 767px) {
+	.industry-header--no-top-bar .industry-header__quote {
+		display: none;
+	}
+}
+
+/* Seven or more links leave no room for the button between 960 and 1199px:
+   the links would drop onto a second row and the header would grow. Drop the
+   button instead, so the row holds as many links as the default header's. */
+@media (min-width: 960px) and (max-width: 1199px) {
+	.industry-header--no-top-bar:has(.wp-block-navigation__container > li:nth-child(7)) .industry-header__quote {
+		display: none;
+	}
+}
+
+/* --------------------------------------------------------------------------
+   Header: centred. One wrapping row: social links, the logo and the tools
+   share the first line (the two sides take equal shares of what the logo
+   leaves, so the logo is in the middle of the page), and the navigation
+   takes a ruled line of its own beneath them. The navigation comes before
+   the tools in the markup (the reading order of every header: logo, menu,
+   switch), so `order` draws it last. From 959px down the navigation is only
+   its menu button, so the row closes up to the logo, the menu button and the
+   tools, in the same order as the other two headers.
+   -------------------------------------------------------------------------- */
+
+.wp-site-blocks:has(> header .industry-header--centred) {
+	--industry-header-height: 7.625rem;
+}
+
+.industry-header--centred .industry-header__main {
+	row-gap: 0;
+}
+
+/* Neither side goes narrower than what it holds (the icons and the buttons
+   stay on one line); a long name wraps instead. */
+.industry-header--centred .industry-header__social,
+.industry-header--centred .industry-header__tools {
+	flex: 1 1 0;
+}
+
+.industry-header--centred .industry-header__social .wp-block-social-links,
+.industry-header--centred .industry-header__tools > .wp-block-buttons {
+	flex-wrap: nowrap;
+}
+
+/* The logo leaves each side at least 15rem, the width of the switch and the
+   quote button: a name longer than that wraps rather than push the tools
+   onto a line of their own. */
+.industry-header--centred .industry-header__brand {
+	flex: 0 1 auto;
+	max-width: calc(100% - 2 * (15rem + var(--wp--preset--spacing--40)));
+	min-height: 4.375rem;
+}
+
+.industry-header--centred .industry-header__menu {
+	flex: 0 0 100%;
+	order: 1;
+	min-height: 3.125rem;
+	border-top: 1px solid var(--wp--preset--color--divider);
+}
+
+@media (max-width: 959px) {
+	.wp-site-blocks:has(> header .industry-header--centred) {
+		--industry-header-height: 4.375rem;
+	}
+
+	.industry-header--centred .industry-header__main {
+		flex-wrap: nowrap;
+		column-gap: var(--wp--preset--spacing--30);
+	}
+
+	.industry-header--centred .industry-header__social {
+		display: none;
+	}
+
+	.industry-header--centred .industry-header__brand {
+		flex: 1 1 auto;
+		justify-content: flex-start;
+		max-width: none;
+	}
+
+	.industry-header--centred .industry-header__tools,
+	.industry-header--centred .industry-header__menu {
+		flex: none;
+	}
+
+	.industry-header--centred .industry-header__menu {
+		order: 0;
+		min-height: 0;
+		border-top: 0;
+	}
+}
+
+@media (max-width: 599px) {
+	.industry-header--centred .industry-header__quote {
+		display: none;
+	}
+}
+
+/* A name that wraps keeps its lines apart. */
+:is(.industry-header--no-top-bar, .industry-header--centred) .wp-block-site-title {
+	line-height: 1.15;
+}
+
+/* A word longer than the room left for it (one long word, or a compound
+   such as "Schwermaschinenbau") breaks inside the word rather than pushing
+   the controls off the screen. A word that fits never breaks: this only
+   lets the logo go narrower than its longest word. The compact footer's
+   logo does the same. */
+:is(.industry-header--no-top-bar, .industry-header--centred) .industry-header__brand,
+.industry-footer--compact .industry-footer__brand {
+	min-width: 0;
+}
+
+:is(.industry-header--no-top-bar, .industry-header--centred, .industry-footer--compact) .wp-block-site-title {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+/* The name keeps 4px clear of the row's edges: three lines of it fill the
+   70px row exactly on a phone (below), and a name longer still grows the row
+   rather than touch the photograph beneath. */
+:is(.industry-header--no-top-bar, .industry-header--centred) .industry-header__brand {
+	padding-block: 0.25rem;
+}
+
+/* On a phone narrower than 390px the name has about 160px beside the menu
+   button and the switch, and a name of four words takes three lines at the
+   20px it would be: one size down, three lines fit the row. */
+@media (max-width: 389px) {
+	:is(.industry-header--no-top-bar, .industry-header--centred) .wp-block-site-title {
+		font-size: var(--wp--preset--font-size--large);
+	}
+}
+
+/* --------------------------------------------------------------------------
+   Targets. Everything a visitor can press in the variations is at least 44px
+   square however small it is drawn: the social icons stay 14px with 44px
+   around them (the template's 42px pitch, near enough), the menu links keep
+   their type and take 44px, and the site title and the menu button grow to it.
+   An icon is a link on the page and a button in the editor; both carry
+   `wp-block-social-link-anchor`, so the editor spaces them as the page does.
+   -------------------------------------------------------------------------- */
+
+:is(.industry-header--centred, .industry-footer--compact) .wp-block-social-links.is-style-industry-plain {
+	gap: 0;
+}
+
+:is(.industry-header--centred, .industry-footer--compact) .wp-block-social-links.is-style-industry-plain .wp-social-link :is(a, .wp-block-social-link-anchor) {
+	padding: 0.9375rem;
+}
+
+/* A link is its label with 7px either side, so the menu's 1.5rem between
+   labels becomes 0.625rem between links; a label shorter than 30px is
+   centred in 44px. The compact footer's menu does the same below. */
+:is(.industry-header--no-top-bar, .industry-header--centred) .wp-block-navigation__container > .wp-block-navigation-item > .wp-block-navigation-item__content {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	min-width: 44px;
+	min-height: 44px;
+	padding-inline: 0.4375rem;
+}
+
+:is(.industry-header--no-top-bar, .industry-header--centred) .wp-block-navigation__container {
+	column-gap: 0.625rem;
+}
+
+:is(.industry-header--no-top-bar, .industry-header--centred, .industry-footer--compact) .wp-block-site-title a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+}
+
+/* Core draws the menu button 28px (this theme) and its close button 24px. */
+:is(.industry-header--no-top-bar, .industry-header--centred) .wp-block-navigation__responsive-container-open {
+	padding: 8px;
+}
+
+:is(.industry-header--no-top-bar, .industry-header--centred) .wp-block-navigation__responsive-container-close {
+	padding: 10px;
+}
+
+/* --------------------------------------------------------------------------
+   Footer: compact. One row on the Dark section style: the logo, a short
+   menu, social links and the copyright line. Where the four no longer fit
+   they wrap onto centred lines, the copyright last and on its own.
+   -------------------------------------------------------------------------- */
+
+.industry-footer--compact .industry-footer__row {
+	row-gap: var(--wp--preset--spacing--30);
+}
+
+/* Switched from Dark to Pale, Brand or no style, the footer can share the
+   ground of a page's last section (About, Projects and Contact end on the
+   pale ground), so it draws the theme's hairline along its top edge. The
+   call-to-action strip does the same on Pale or no style; on Dark it is the
+   top of the dark footer beneath it, as the compact footer is. */
+.industry-footer--compact:not(.is-style-industry-section-dark),
+.industry-footer__cta:not(.is-style-industry-section-brand):not(.is-style-industry-section-dark) {
+	border-top: 1px solid var(--wp--preset--color--divider);
+}
+
+/* A logo keeps its size. A name too long for a phone's width breaks between
+   words, beside the mark, as in the headers, instead of running off both
+   edges; a shorter one is never squeezed, as the row wraps first. */
+.industry-footer--compact .industry-footer__brand {
+	flex: 0 1 auto;
+}
+
+/* The firm's mark before the site title, as in the header. */
+.industry-footer--compact .wp-block-site-title {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	margin: 0;
+	font-weight: 600;
+	line-height: 1.15;
+}
+
+.industry-footer--compact .wp-block-site-title::before {
+	content: "";
+	flex: none;
+	width: 1.375rem;
+	height: 1.625rem;
+	background-color: var(--wp--preset--color--brand);
+	-webkit-mask: url("assets/icons/mark.svg") center / contain no-repeat;
+	mask: url("assets/icons/mark.svg") center / contain no-repeat;
+}
+
+.industry-footer--compact .wp-block-site-logo:has(img) ~ .wp-block-site-title {
+	display: none;
+}
+
+.industry-footer--compact .wp-block-site-title a {
+	text-decoration: none;
+}
+
+/* The short menu is a list of links (a navigation block would make a menu
+   of its own, which the header would then show), set as the header's menu
+   is: small capitals in a row, in the section's link colour, underlined
+   only under the pointer or the keyboard. Each link is a 44px target, as in
+   the header variations; it stays inline, so words typed after a link while
+   editing keep to its line, and an item with no link is centred with the
+   rest. Wrapped lines sit 44px apart. */
+.industry-footer__nav {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 0 0.625rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 400;
+	line-height: 1.7;
+	text-transform: uppercase;
+}
+
+.industry-footer__nav > li {
+	margin: 0;
+}
+
+.industry-footer__nav a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	min-width: 44px;
+	min-height: 44px;
+	padding-inline: 0.4375rem;
+	text-decoration: none;
+}
+
+.industry-footer__nav a:is(:hover, :focus-visible) {
+	text-decoration: underline;
+}
+
+.industry-footer__copyright a:hover,
+.industry-footer__copyright a:focus-visible {
+	text-decoration: none;
+}
+
+@media (max-width: 1099px) {
+	.industry-footer--compact .industry-footer__row {
+		justify-content: center;
+	}
+
+	.industry-footer--compact .industry-footer__copyright {
+		flex-basis: 100%;
+		text-align: center;
+	}
+}
+
+/* --------------------------------------------------------------------------
+   Footer: with call to action. A Brand strip with the quote request and the
+   phone number, flush on the default footer.
+   -------------------------------------------------------------------------- */
+
+.industry-footer__cta-text {
+	flex: 1 1 28rem;
+}
+
+/* The buttons keep to one line beside the text, and wrap when the strip is
+   narrower than the two of them. */
+.industry-footer__cta .wp-block-buttons {
+	flex: 0 1 auto;
+}

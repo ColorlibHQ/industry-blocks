@@ -1,0 +1,50 @@
+/* ==========================================================================
+   Contact details, bound to Settings → General → Business details
+
+   Since 1.1 each detail in the contact section is a group of two paragraphs,
+   so each line can be bound on its own: the detail itself
+   (`.industry-details-value`), then a line about it. They are drawn exactly
+   as 1.0's single paragraph was, its first line a <strong> set inline-block
+   with a small gap under it. Pages stored by 1.0 keep that markup and the
+   `.industry-contact-item strong` rules above, which stay.
+   ========================================================================== */
+
+.industry-contact-item > p {
+	margin-block: 0;
+}
+
+/* Inline-block, as the <strong> was, and for the same reason: a line a few
+   pixels wider than its column (the sample email address between 782 and
+   815px) runs on into the space beside it rather than breaking mid-word.
+   max-width stops a long address an owner types from running further: it
+   wraps inside the column on a phone. */
+.industry-contact-item > .industry-details-value {
+	display: inline-block;
+	max-width: 100%;
+	margin-bottom: 0.2rem;
+	color: var(--wp--preset--color--contrast);
+	font-size: 1rem;
+	font-weight: 400;
+}
+
+/* Beside the form, half the gap between the columns: enough for the sample,
+   which runs at most 11px over, and it keeps a long address clear of the form. */
+@media (min-width: 782px) {
+	.industry-contact .industry-contact-item > .industry-details-value {
+		max-width: calc(100% + var(--wp--preset--spacing--60) / 2);
+	}
+}
+
+/* A detail the owner has not given leaves no empty line behind, and takes its
+   icon with it: the line under it stays (opening hours given without a phone
+   number, the breakdown line without an email address), but an icon beside it
+   would label it as the missing detail. An item with nothing left in it (no
+   address at all, say) is left out when the page is built
+   (inc/site-details-bindings.php), so it leaves no gap either. */
+.industry-contact-item > .industry-details-value:empty {
+	display: none;
+}
+
+.industry-contact-item:has(> .industry-details-value:empty)::before {
+	display: none;
+}

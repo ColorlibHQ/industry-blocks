@@ -16,7 +16,7 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:group {"className":"industry-breadcrumb","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"center","verticalAlignment":"center"}} -->
 <div class="wp-block-group industry-breadcrumb"><!-- wp:paragraph {"className":"industry-breadcrumb__home","textColor":"overlay"} -->
-<p class="industry-breadcrumb__home has-overlay-color has-text-color"><a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a></p>
+<p class="industry-breadcrumb__home has-overlay-color has-text-color"><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php echo esc_html_x( 'Home', 'Breadcrumb label', 'industry' ); ?></a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:post-title {"level":0,"textColor":"overlay"} /--></div>

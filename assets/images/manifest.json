@@ -1,0 +1,23 @@
+{
+	"generator": ".dev/build_images.mjs",
+	"images": {
+		"counters.webp": {"width":1920,"height":1080,"variants":[480,768,1200,1600],"sha1":"de32653d551250fe447f1b74ab2ead0642293a1d"},
+		"feedback.webp": {"width":1920,"height":1280,"variants":[480,768,1200,1600],"sha1":"ffb8de06b9919a08255ebbe7ad44ffc991798296"},
+		"film.webp": {"width":1110,"height":700,"variants":[480,768],"sha1":"29b9c0371f92ee69240e88ede1a41752a8dd367b"},
+		"hero.webp": {"width":1920,"height":1080,"variants":[480,768,1200,1600],"sha1":"15810da2fd2189973793ce91c8f0c8d069c257dd"},
+		"project-1.webp": {"width":1500,"height":760,"variants":[480,768,1200],"sha1":"476d9630da9a02e4d2b8370564703428b3ca0027"},
+		"project-2.webp": {"width":720,"height":760,"variants":[480],"sha1":"f2345304c82e4a1640a9f7fed90805854b52aef8"},
+		"project-3.webp": {"width":1110,"height":760,"variants":[480,768],"sha1":"865c15ed32e474fe8e01d7eaf61d0f26e3c6d183"},
+		"project-4.webp": {"width":1110,"height":760,"variants":[480,768],"sha1":"bfd7791f9a4b698447d5ec2053934105ebc5bf8d"},
+		"project-5.webp": {"width":720,"height":760,"variants":[480],"sha1":"5c296a33641da93e63922779e0c586d6541e6190"},
+		"project-6.webp": {"width":720,"height":760,"variants":[480],"sha1":"055b5cbab9373a5bab82134b79b96d99c836d8f0"},
+		"project-7.webp": {"width":720,"height":760,"variants":[480],"sha1":"f00188ec3f94f3b9eb8c786f2852ce50314b80f5"},
+		"quote.webp": {"width":800,"height":1100,"variants":[480],"sha1":"b310448e65d5764fa301982557e3785eaae69a5d"},
+		"sector-1.webp": {"width":720,"height":500,"variants":[480],"sha1":"53832ad3f4df2d260b11f796ec2c837da15fa8c9"},
+		"sector-2.webp": {"width":720,"height":500,"variants":[480],"sha1":"4932f24df0fe3dc062dd24323d121fb13a570e47"},
+		"sector-3.webp": {"width":720,"height":500,"variants":[480],"sha1":"593913eefa459ea814604ec790fe68c59552cb81"},
+		"sector-4.webp": {"width":720,"height":500,"variants":[480],"sha1":"4a0337f5cb9dae78f065a04edb0d266c1b3b21dc"},
+		"sector-5.webp": {"width":720,"height":500,"variants":[480],"sha1":"a8f3970da926e39d53e62caeedddc249def58250"},
+		"sector-6.webp": {"width":720,"height":500,"variants":[480],"sha1":"c4d3577df888ad66dbe7ab8c1295c5077d217a6f"}
+	}
+}

@@ -1,0 +1,164 @@
+/* ==========================================================================
+   FAQ: questions that open in place (patterns faq-centred, faq-split)
+
+   Each question is a core/details block, so it works with no script and from
+   the keyboard. A rule runs above the first question and under every one; the
+   indicator is a square drawn in CSS: a plus in the words' colour, turning
+   into a minus on the accent fill when the answer is open, as a button turns
+   over. Styled by structure (.industry-faq__list > .wp-block-details), so a
+   Details block added from the inserter looks like the rest.
+   ========================================================================== */
+
+.industry-faq__list > .wp-block-details {
+	margin-block: 0;
+	border-bottom: 1px solid var(--wp--preset--color--divider);
+}
+
+.industry-faq__list > .wp-block-details:first-child {
+	border-top: 1px solid var(--wp--preset--color--divider);
+}
+
+.industry-faq .wp-block-details > summary {
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--40);
+	min-height: 2.75rem;
+	padding-block: 1.25rem;
+	color: var(--wp--preset--color--contrast);
+	font-size: var(--wp--preset--font-size--large);
+	font-weight: 500;
+	line-height: 1.45;
+	list-style: none;
+	cursor: pointer;
+	transition: color 0.25s ease;
+}
+
+.industry-faq .wp-block-details > summary::-webkit-details-marker {
+	display: none;
+}
+
+/* The plus: two bars in the words' colour inside a square edged like a button. */
+.industry-faq .wp-block-details > summary::after {
+	content: "";
+	flex: none;
+	box-sizing: border-box;
+	width: 2.25rem;
+	height: 2.25rem;
+	margin-inline-start: auto;
+	border: 1px solid var(--wp--preset--color--accent-deep);
+	background-color: transparent;
+	background-image:
+		linear-gradient(currentColor, currentColor),
+		linear-gradient(currentColor, currentColor);
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: 0.875rem 2px, 2px 0.875rem;
+	color: var(--wp--preset--color--contrast);
+	transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, background-size 0.25s ease;
+}
+
+/* Open: the upright bar goes, leaving a minus on the accent fill. */
+.industry-faq .wp-block-details[open] > summary::after {
+	border-color: var(--wp--preset--color--accent-deep);
+	background-color: var(--wp--preset--color--accent);
+	background-size: 0.875rem 2px, 2px 0;
+	color: var(--wp--preset--color--on-accent);
+}
+
+.industry-faq .wp-block-details > summary:hover {
+	color: var(--wp--preset--color--primary);
+}
+
+.industry-faq .wp-block-details > summary:focus-visible {
+	outline: 2px solid var(--wp--preset--color--primary);
+	outline-offset: 4px;
+}
+
+/* The answer: clear of the indicator's column, with room under it. */
+.industry-faq .wp-block-details > :not(summary) {
+	max-width: 46rem;
+	margin-block: 0;
+	padding-inline-end: 3.75rem;
+}
+
+.industry-faq .wp-block-details > :not(summary) + :not(summary) {
+	margin-top: 1rem;
+}
+
+.industry-faq .wp-block-details > :last-child:not(summary) {
+	padding-bottom: 1.5rem;
+}
+
+/* In a browser that can animate to `auto`, the answer slides open. */
+@media (prefers-reduced-motion: no-preference) {
+	@supports (interpolate-size: allow-keywords) {
+		.industry-faq .wp-block-details {
+			interpolate-size: allow-keywords;
+		}
+
+		.industry-faq .wp-block-details::details-content {
+			block-size: 0;
+			overflow: hidden;
+			transition: block-size 0.3s ease, content-visibility 0.3s allow-discrete;
+		}
+
+		.industry-faq .wp-block-details[open]::details-content {
+			block-size: auto;
+		}
+	}
+}
+
+/* A phone number stays on one line, and reads left to right in any language. */
+.industry-faq__more a[href^="tel:"] {
+	direction: ltr;
+	unicode-bidi: isolate;
+	white-space: nowrap;
+}
+
+/* Centred: the line under the questions. */
+.industry-faq--centred .industry-faq__more {
+	margin-top: var(--wp--preset--spacing--50);
+}
+
+/* Split: the heading, the introduction and the button beside the questions. */
+.industry-faq .industry-faq__intro > * {
+	margin-block: 0;
+}
+
+.industry-faq .industry-faq__intro > .wp-block-heading {
+	margin-top: 0.625rem;
+	margin-bottom: 1.25rem;
+}
+
+.industry-faq .industry-faq__intro > * + p {
+	margin-top: 1rem;
+}
+
+.industry-faq .industry-faq__intro > .wp-block-buttons {
+	margin-top: 1.875rem;
+}
+
+/* On a desktop the introduction stays in view while the questions scroll by. */
+@media (min-width: 782px) {
+	.industry-faq--split .industry-faq__intro {
+		position: sticky;
+		top: calc(var(--wp-admin--admin-bar--height, 0px) + var(--industry-header-height) + var(--wp--preset--spacing--40));
+	}
+}
+
+@media (max-width: 599px) {
+	.industry-faq .wp-block-details > summary {
+		font-size: var(--wp--preset--font-size--medium);
+	}
+
+	.industry-faq .wp-block-details > :not(summary) {
+		padding-inline-end: 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.industry-faq .wp-block-details > summary,
+	.industry-faq .wp-block-details > summary::after {
+		transition: none;
+	}
+}

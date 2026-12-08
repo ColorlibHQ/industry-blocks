@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Accreditations: credential badges (patterns/accreditations.php and
+   patterns/accreditations-intro.php)
+
+   A badge is a seal over text the owner edits. The seal is the counters' disc
+   drawn small, the accent fill with a hairline brand ring outside it, and its
+   icon is a Tabler icon masked in `on-accent` on ::before: never a
+   certification body's logo. The paragraph is empty and sized, so the editor
+   draws it too, and changing the icon is an edit to its CSS class.
+   ========================================================================== */
+
+.industry-icon--certificate { --industry-icon: url("assets/icons/certificate.svg"); }
+.industry-icon--first-aid-kit { --industry-icon: url("assets/icons/first-aid-kit.svg"); }
+.industry-icon--leaf { --industry-icon: url("assets/icons/leaf.svg"); }
+.industry-icon--shield-check { --industry-icon: url("assets/icons/shield-check.svg"); }
+.industry-icon--users-group { --industry-icon: url("assets/icons/users-group.svg"); }
+.industry-icon--umbrella { --industry-icon: url("assets/icons/umbrella.svg"); }
+
+.industry-accreditations__badge > *,
+.industry-accreditations__words > * {
+	margin-block: 0;
+}
+
+.industry-accreditations__seal {
+	position: relative;
+	flex: 0 0 auto;
+	box-sizing: border-box;
+	width: 3.75rem;
+	height: 3.75rem;
+	border-radius: 50%;
+	outline: 1px solid var(--wp--preset--color--brand);
+	outline-offset: 0.3125rem;
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--on-accent);
+}
+
+.industry-accreditations__seal::before {
+	content: "";
+	position: absolute;
+	inset: 25%;
+	background-color: currentColor;
+	-webkit-mask: var(--industry-icon) center / contain no-repeat;
+	mask: var(--industry-icon) center / contain no-repeat;
+}
+
+/* The ring is an outline, which takes no room: the margin keeps it clear of
+   whatever sits next to the seal. */
+.industry-accreditations__badge > .industry-accreditations__seal {
+	margin: 0.375rem auto;
+}
+
+.industry-accreditations__badge--compact > .industry-accreditations__seal {
+	margin: 0.375rem;
+}
+
+/* Six badges: seal above the words, centred, as the features are. */
+.industry-accreditations__badge:not(.industry-accreditations__badge--compact) {
+	text-align: center;
+}
+
+.industry-accreditations__badge > .industry-accreditations__credential {
+	margin-top: 1.5rem;
+}
+
+.industry-accreditations__badge > .industry-accreditations__scope {
+	margin-top: 0.375rem;
+}
+
+.industry-accreditations__badge > .industry-accreditations__detail {
+	max-width: 17.5rem;
+	margin-top: 0.625rem;
+	text-wrap: pretty;
+}
+
+.industry-accreditations__words > .industry-accreditations__scope {
+	margin-top: 0.25rem;
+}
+
+/* What a badge covers wraps to two even lines, never one word on the second. */
+.industry-accreditations__scope {
+	text-wrap: balance;
+}
+
+/* High-contrast modes repaint the icon's fill, a background, in the page
+   colour, which would leave an empty ring: draw it in the text colour. */
+@media (forced-colors: active) {
+	.industry-accreditations__seal::before {
+		forced-color-adjust: none;
+		background-color: CanvasText;
+	}
+}
+
+/* Beside the introduction the badges need the whole width until there is room
+   for both, or "Employers' and public liability" breaks a word to a line. */
+@media (min-width: 782px) and (max-width: 1024px) {
+	.industry-accreditations--intro > .wp-block-columns {
+		flex-wrap: wrap !important;
+	}
+
+	.industry-accreditations--intro > .wp-block-columns > .wp-block-column {
+		flex-basis: 100% !important;
+	}
+}
+
+/* Above the badges, the introduction keeps a readable line, about 75
+   characters. */
+@media (max-width: 1024px) {
+	.industry-accreditations--intro > .wp-block-columns > .wp-block-column:first-child {
+		max-width: 36rem;
+	}
+}
+
+/* Two badges to a row until a phone: core stacks columns below 782px, which
+   would leave the four in one column against the left edge. */
+@media (min-width: 600px) and (max-width: 781px) {
+	.industry-accreditations--intro .industry-accreditations__grid > .wp-block-columns {
+		flex-wrap: nowrap !important;
+	}
+
+	.industry-accreditations--intro .industry-accreditations__grid > .wp-block-columns > .wp-block-column {
+		flex-basis: 0 !important;
+		flex-grow: 1;
+	}
+}
+
+/* On a phone six stacked badges would be a long scroll, so each one turns on
+   its side: the seal beside its words. */
+@media (max-width: 781px) {
+	/* One width for every badge, centred, so the list sits under the centred
+	   title with its left edges in line instead of against the left margin. */
+	.industry-accreditations__badge:not(.industry-accreditations__badge--compact) {
+		display: grid;
+		grid-template-columns: auto minmax(0, 1fr);
+		column-gap: var(--wp--preset--spacing--40);
+		align-items: start;
+		max-width: 34rem;
+		margin-inline: auto;
+		text-align: start;
+	}
+
+	.industry-accreditations__badge:not(.industry-accreditations__badge--compact) > * {
+		grid-column: 2;
+		max-width: none;
+		margin-inline: 0 !important;
+	}
+
+	.industry-accreditations__badge:not(.industry-accreditations__badge--compact) > .industry-accreditations__seal {
+		grid-column: 1;
+		grid-row: 1 / span 3;
+		margin: 0.375rem !important;
+	}
+
+	.industry-accreditations__badge > .industry-accreditations__credential {
+		margin-top: 0.125rem;
+	}
+
+	/* Stacked, the two rows of six are one list: the same gap between every
+	   badge. (Beside the introduction the gaps are already one size.) */
+	.industry-accreditations:not(.industry-accreditations--intro) .wp-block-columns + .wp-block-columns {
+		margin-block-start: var(--wp--preset--spacing--40);
+	}
+}

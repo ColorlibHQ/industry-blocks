@@ -1,0 +1,72 @@
+/*
+ * Counters, two by two on phones and tablets and four across from 1025px.
+ *
+ * Core stacks columns one to a row below 782px, which turned the four ringed
+ * counters into a column four screens tall on a phone. A grid of two keeps
+ * them together. It is keyed on .industry-counters, so pages built by 1.0
+ * get it too; a columns block set not to stack on mobile is left as its
+ * owner set it.
+ */
+@media (max-width: 1024px) {
+	.wp-block-columns.industry-counters:not(.is-not-stacked-on-mobile) {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		row-gap: var(--wp--preset--spacing--60);
+	}
+
+	/* An odd counter out (three or five of them) is centred on a row of its own. */
+	.wp-block-columns.industry-counters:not(.is-not-stacked-on-mobile) > .wp-block-column:last-child:nth-child(odd) {
+		grid-column: 1 / -1;
+	}
+}
+
+/*
+ * A figure too long for the 90px disc widens it, still round (style.css), so
+ * that disc is taller too, and in a plain stack it pushed its label below its
+ * neighbours' (9px lower for "12,500+" at 1440px). Here the disc sits in a
+ * row as tall as the standard disc and its margins, whatever the figure: a
+ * bigger disc grows about its own centre, and every label in a row starts on
+ * the same line. A counter that is just its figure and its label, as the
+ * pattern makes it, looks exactly as it did; one an owner has added blocks
+ * to keeps the plain stack.
+ */
+.industry-counter:has(> .industry-counter__number:first-child + .industry-counter__label:last-child) {
+	display: grid;
+	grid-template-rows: calc(5.625rem + 2 * 1.5625rem) auto;
+}
+
+.industry-counter:has(> .industry-counter__number:first-child + .industry-counter__label:last-child) > .industry-counter__number {
+	align-self: center;
+}
+
+/* In a grid the disc's bottom margin and the label's top margin no longer
+   fold into one, so the label takes only the difference: still 40px below
+   the disc. */
+.industry-counter:has(> .industry-counter__number:first-child + .industry-counter__label:last-child) > .industry-counter__label {
+	margin-top: calc(2.5rem - 1.5625rem) !important;
+}
+
+/* On a phone the disc and its ring step down, so two sit side by side at
+   320px: an 80px disc with its ring 18px out is 118px across, in a 133px
+   column. */
+@media (max-width: 479px) {
+	.industry-counter__number {
+		min-width: 5rem;
+		min-height: 5rem;
+		margin-block: 1.1875rem !important;
+		outline-offset: 1.125rem;
+	}
+
+	.industry-counter__label {
+		margin-top: 2rem !important;
+	}
+
+	/* The disc's row and the label's gap at the phone's sizes. */
+	.industry-counter:has(> .industry-counter__number:first-child + .industry-counter__label:last-child) {
+		grid-template-rows: calc(5rem + 2 * 1.1875rem) auto;
+	}
+
+	.industry-counter:has(> .industry-counter__number:first-child + .industry-counter__label:last-child) > .industry-counter__label {
+		margin-top: calc(2rem - 1.1875rem) !important;
+	}
+}

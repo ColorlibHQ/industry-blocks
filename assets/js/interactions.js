@@ -87,6 +87,10 @@
 	 * "640", "38" — so editing the number in the editor is all it takes; the
 	 * decimals, the prefix and the suffix are kept. A counter already on
 	 * screen at load is left alone.
+	 *
+	 * While it counts, the moving figure is hidden from screen readers and the
+	 * final one is given to them as screen-reader text: an aria-label is not
+	 * allowed on a paragraph, and assistive technology ignores it there.
 	 */
 	function counters() {
 		if ( ! motion ) {
@@ -104,22 +108,42 @@
 			var after = text.slice( match.index + match[ 1 ].length );
 			var grouped = match[ 1 ].indexOf( ',' ) > -1;
 
+			var shown = document.createElement( 'span' );
+			shown.setAttribute( 'aria-hidden', 'true' );
+			var spoken = document.createElement( 'span' );
+			spoken.className = 'screen-reader-text';
+			spoken.textContent = text.trim();
+			el.textContent = '';
+			el.appendChild( shown );
+			el.appendChild( spoken );
+
 			function show( value ) {
 				var out = value.toFixed( decimals );
 				if ( grouped ) {
 					out = Number( out ).toLocaleString( 'en-US', { minimumFractionDigits: decimals } );
 				}
-				el.textContent = before + out + after;
+				shown.textContent = before + out + after;
 			}
 
-			el.setAttribute( 'aria-label', text.trim() );
-			show( 0 );
+			// The disc grows round a figure too long for it (style.css). Held at
+			// the final figure's size, it does not grow and shrink with each step
+			// of the count. Measured again as the count starts, in case the web
+			// font arrived after the first measurement.
+			function hold() {
+				el.style.removeProperty( 'width' );
+				shown.textContent = text;
+				el.style.width = el.getBoundingClientRect().width + 'px';
+				show( 0 );
+			}
+
+			hold();
 
 			var observer = new IntersectionObserver( function ( entries ) {
 				if ( ! entries[ 0 ].isIntersecting ) {
 					return;
 				}
 				observer.disconnect();
+				hold();
 				var start = null;
 				function step( now ) {
 					start = start || now;
@@ -129,6 +153,10 @@
 						window.requestAnimationFrame( step );
 					} else {
 						el.textContent = text;
+						el.style.removeProperty( 'width' );
+						if ( ! el.getAttribute( 'style' ) ) {
+							el.removeAttribute( 'style' );
+						}
 					}
 				}
 				window.requestAnimationFrame( step );
@@ -154,6 +182,9 @@
 
 			slider.setAttribute( 'role', 'region' );
 			slider.setAttribute( 'aria-label', settings.sliderLabel || 'Reviews' );
+			// The strip scrolls, and a keyboard has to be able to reach it: once
+			// it has focus, the arrow keys move it, and the dots follow.
+			slider.setAttribute( 'tabindex', '0' );
 
 			var dots = document.createElement( 'div' );
 			dots.className = 'industry-slider__dots';

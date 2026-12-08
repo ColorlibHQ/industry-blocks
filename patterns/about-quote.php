@@ -16,24 +16,24 @@ defined( 'ABSPATH' ) || exit;
 <div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"66.66%","className":"industry-about-text"} -->
 <div class="wp-block-column is-vertically-aligned-center industry-about-text" style="flex-basis:66.66%"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"industry-kicker"} -->
-<p class="industry-kicker">Engineering and construction since 1984</p>
+<p class="industry-kicker"><?php esc_html_e( 'Engineering and construction since 1984', 'industry' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">One contractor, <br>survey to handover</h2>
+<h2 class="wp-block-heading"><?php echo wp_kses_post( __( 'One contractor, <br>survey to handover', 'industry' ) ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"industry-lede"} -->
-<p class="industry-lede">Design, fabrication, installation and maintenance under one contract.</p>
+<p class="industry-lede"><?php esc_html_e( 'Design, fabrication, installation and maintenance under one contract.', 'industry' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Industry began as a two-man pipe-fitting firm on the docks. Forty years on we are 640 engineers, welders, electricians and project managers working for manufacturers, ports, utilities and logistics firms. Every project is run by one engineer from the first site visit to the final sign-off, and our own fabrication shop turns drawings into steel without waiting on anyone else's schedule.</p>
+<p><?php echo wp_kses_post( __( 'Industry began as a two-man pipe-fitting firm on the docks. Forty years on we are 640 engineers, welders, electricians and project managers working for manufacturers, ports, utilities and logistics firms. Every project is run by one engineer from the first site visit to the final sign-off, and our own fabrication shop turns drawings into steel without waiting on anyone else\'s schedule.', 'industry' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"industry-wide"} -->
-<div class="wp-block-button industry-wide"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/about/' ) ); ?>">About the company</a></div>
+<div class="wp-block-button industry-wide"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/about/' ) ); ?>"><?php esc_html_e( 'About the company', 'industry' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
@@ -43,11 +43,11 @@ defined( 'ABSPATH' ) || exit;
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:33.33%"><!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/images/quote.webp' ) ); ?>","dimRatio":80,"overlayColor":"dark","isUserOverlayColor":true,"className":"industry-quote-panel","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover industry-quote-panel"><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/quote.webp' ) ); ?>" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-dark-background-color has-background-dim-80 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"textColor":"overlay","fontSize":"x-large"} -->
-<h2 class="wp-block-heading has-overlay-color has-text-color has-x-large-font-size">Request a quote</h2>
+<h2 class="wp-block-heading has-overlay-color has-text-color has-x-large-font-size"><?php esc_html_e( 'Request a quote', 'industry' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:shortcode -->
-[industry_form type="quote" layout="compact" button="Request free quote"]
+[industry_form type="quote" layout="compact" button="<?php echo esc_attr__( 'Request free quote', 'industry' ); ?>"]
 <!-- /wp:shortcode --></div>
 <!-- /wp:group --></div></div>
 <!-- /wp:cover --></div>

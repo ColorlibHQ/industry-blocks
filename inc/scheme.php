@@ -68,19 +68,53 @@ function industry_scheme_boot_script() {
 add_action( 'wp_head', 'industry_scheme_boot_script', 1 );
 
 /**
+ * The dark-mode rules, ready to print inline.
+ *
+ * assets/css/scheme.css stays the source (.dev/build_theme.py audits the
+ * palette from it); this strips its comments and spare whitespace, leaving
+ * quoted strings alone.
+ *
+ * @return string
+ */
+function industry_scheme_css() {
+	$path    = get_template_directory() . '/assets/css/scheme.css';
+	$css     = is_readable( $path ) ? (string) file_get_contents( $path ) : '';
+	$strings = '"(?:\\\\.|[^"\\\\])*"|\'(?:\\\\.|[^\'\\\\])*\'';
+
+	// Comments and strings are matched together, so an apostrophe in a
+	// comment cannot open a string, nor a slash-star in a string a comment.
+	$css = preg_replace_callback(
+		'#/\*.*?\*/|' . $strings . '#s',
+		static function ( $match ) {
+			return '/' === $match[0][0] ? '' : $match[0];
+		},
+		$css
+	);
+
+	$out = '';
+	foreach ( preg_split( '#(' . $strings . ')#s', $css, -1, PREG_SPLIT_DELIM_CAPTURE ) as $i => $part ) {
+		$out .= $i % 2 ? $part : preg_replace( '/\s*([{};,>])\s*/', '$1', preg_replace( '/\s+/', ' ', $part ) );
+	}
+
+	return trim( $out );
+}
+
+/**
  * The stylesheet and the toggle's behaviour.
+ *
+ * The rules print inline under the `industry-scheme` handle rather than as a
+ * file: at 4 KB, mostly comment, the file was a render-blocking request of
+ * its own on every page. They still follow style.css, and dequeuing the
+ * handle still removes them.
  */
 function industry_scheme_assets() {
 	if ( ! industry_dark_mode_enabled() ) {
 		return;
 	}
 
-	wp_enqueue_style(
-		'industry-scheme',
-		get_template_directory_uri() . '/assets/css/scheme.css',
-		array( 'industry-style' ),
-		INDUSTRY_VERSION
-	);
+	wp_register_style( 'industry-scheme', false, array( 'industry-style' ), INDUSTRY_VERSION );
+	wp_add_inline_style( 'industry-scheme', industry_scheme_css() );
+	wp_enqueue_style( 'industry-scheme' );
 
 	wp_enqueue_script(
 		'industry-scheme-toggle',
