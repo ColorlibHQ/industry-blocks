@@ -2,40 +2,40 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Content-Transfer-Encoding: 8bit\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"MIME-Version: 1.0\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-08T22:29:25+00:00\n"
-"Project-Id-Version: Industry 1.1.0\n"
+"Project-Id-Version: Industry 1.2.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/industry\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-15T11:00:44+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: industry\n"
-"X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
-#: style.css:2
+#: style.css
 msgid "Industry"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css:3
+#: style.css
 msgid "https://colorlib.com/wp/themes/industry/"
 msgstr ""
 
 #. Description of the theme
-#: style.css:6
+#: style.css
 msgid "A block theme for industrial manufacturers, engineering contractors and construction firms. Services and market sectors, a project mosaic with a lightbox, counters, client reviews beside a video, a quote request form, contact and newsletter forms that need no plugin — eight colour palettes, five type pairings, visitor dark mode and WooCommerce support. Full site editing throughout."
 msgstr ""
 
 #. Author of the theme
-#: style.css:4
+#: style.css
 msgid "Colorlib"
 msgstr ""
 
 #. Author URI of the theme
-#: style.css:5
+#: style.css
 msgid "https://colorlib.com/"
 msgstr ""
 
@@ -108,6 +108,7 @@ msgid "Email address"
 msgstr ""
 
 #: inc/enquiry.php:74
+#: inc/starter-content.php:165
 msgid "Service"
 msgstr ""
 
@@ -255,6 +256,7 @@ msgid "[%s] Newsletter sign-up"
 msgstr ""
 
 #: inc/front-page-setup.php:33
+#: inc/starter-screen.php:215
 msgid "Home"
 msgstr ""
 
@@ -264,6 +266,7 @@ msgid "About"
 msgstr ""
 
 #: inc/front-page-setup.php:43
+#: inc/starter-content.php:162
 #: patterns/footer-compact.php:29
 msgid "Services"
 msgstr ""
@@ -446,18 +449,680 @@ msgstr ""
 msgid "%s is active and describes the business itself, so the theme leaves this to it."
 msgstr ""
 
+#: inc/starter-content.php:9
+msgid "Construction"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "From cleared ground to handover"
+msgstr ""
+
+#: inc/starter-content.php:11
+msgid "One site team for commercial buildings, extensions and live-site renovations. Plan the build around your operating hours."
+msgstr ""
+
+#: inc/starter-content.php:12
+msgid "Request a site visit"
+msgstr ""
+
+#: inc/starter-content.php:13
+msgid "Inside a live-site extension"
+msgstr ""
+
+#: inc/starter-content.php:14
+msgid "Separate access routes keep deliveries clear of staff entrances. We phase the steel frame, envelope and handover by bay."
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Commercial builds"
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Shell, structure and envelope"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Extensions"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Phasing around occupied buildings"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Fit-outs"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Interiors ready for handover"
+msgstr ""
+
+#: inc/starter-content.php:24
+#: inc/starter-content.php:152
+#: patterns/projects-all.php:63
+msgid "Two yellow tower cranes against a pale sky"
+msgstr ""
+
+#: inc/starter-content.php:25
+#: inc/starter-content.php:127
+#: inc/starter-content.php:153
+#: patterns/case-study-gallery.php:34
+#: patterns/projects-all.php:57
+msgid "A blue steel boiler house under construction beside a green field"
+msgstr ""
+
+#: inc/starter-content.php:26
+#: inc/starter-content.php:49
+#: inc/starter-content.php:79
+#: inc/starter-content.php:104
+#: inc/starter-content.php:128
+#: patterns/hero-split.php:42
+#: patterns/projects-all.php:29
+#: patterns/projects.php:29
+msgid "A long, sunlit industrial hall with steel roof trusses and a yellow gantry crane"
+msgstr ""
+
+#: inc/starter-content.php:27
+#: inc/starter-content.php:50
+#: inc/starter-content.php:99
+#: patterns/projects-all.php:35
+#: patterns/projects.php:35
+msgid "A workshop lamp lighting a bench grinder and glass jars on a dark workbench"
+msgstr ""
+
+#: inc/starter-content.php:28
+#: inc/starter-content.php:149
+msgid "An industrial port and the surrounding city at dusk"
+msgstr ""
+
+#: inc/starter-content.php:29
+msgid "A technician working in an industrial facility"
+msgstr ""
+
+#: inc/starter-content.php:34
+msgid "Manufacturing"
+msgstr ""
+
+#: inc/starter-content.php:35
+msgid "Parts made for the next run"
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "Bring a sketch, drawing or sample. Our shop takes it from a first article to repeatable production."
+msgstr ""
+
+#: inc/starter-content.php:37
+msgid "Send a drawing"
+msgstr ""
+
+#: inc/starter-content.php:38
+msgid "From prototype to production"
+msgstr ""
+
+#: inc/starter-content.php:39
+msgid "We agree on the critical dimensions, make a first article and return an inspection sheet before tooling up for the batch."
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Machining"
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Small batches and repeat orders"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Fabrication"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Frames, brackets and welded assemblies"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Assembly"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Kitting, fitting and inspection"
+msgstr ""
+
+#: inc/starter-content.php:51
+#: inc/starter-content.php:101
+#: patterns/projects-all.php:43
+#: patterns/projects.php:43
+msgid "Rows of cast-iron looms with white cloth beams in a textile mill"
+msgstr ""
+
+#: inc/starter-content.php:52
+#: inc/starter-content.php:74
+#: inc/starter-content.php:100
+#: inc/starter-content.php:125
+#: patterns/projects-all.php:49
+#: patterns/projects.php:49
+#: patterns/service-detail-intro.php:48
+msgid "Copper hydraulic lines fanning out from a brass manifold on a press"
+msgstr ""
+
+#: inc/starter-content.php:53
+#: inc/starter-content.php:76
+#: patterns/case-study-gallery.php:28
+msgid "A welder in an orange mask working on a steel drum, blue smoke rising beside him"
+msgstr ""
+
+#: inc/starter-content.php:54
+#: inc/starter-content.php:102
+#: patterns/team-contacts.php:29
+msgid "A woman in a yellow hard hat and a high-visibility vest, looking straight at the camera"
+msgstr ""
+
+#: inc/starter-content.php:59
+msgid "Engineering"
+msgstr ""
+
+#: inc/starter-content.php:60
+msgid "Design for the life of the plant"
+msgstr ""
+
+#: inc/starter-content.php:61
+msgid "Practical mechanical design for constrained sites. We survey existing systems before putting a line on a drawing."
+msgstr ""
+
+#: inc/starter-content.php:62
+msgid "Discuss a project"
+msgstr ""
+
+#: inc/starter-content.php:63
+msgid "A pump room redesign"
+msgstr ""
+
+#: inc/starter-content.php:64
+msgid "A walk-through maps access and lifting points. A coordinated model then checks how each pump can be isolated and removed."
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Site surveys"
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Measured layouts and asset registers"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Detailed design"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Drawings and equipment schedules"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Commissioning"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Witness tests and operator training"
+msgstr ""
+
+#: inc/starter-content.php:75
+#: inc/starter-content.php:103
+#: inc/starter-content.php:126
+#: inc/starter-content.php:151
+#: patterns/case-study-gallery.php:40
+#: patterns/sectors-all.php:30
+#: patterns/sectors.php:29
+msgid "Blue pumps in a row along a pump-house floor, with yellow-lagged pipes overhead"
+msgstr ""
+
+#: inc/starter-content.php:77
+#: patterns/team-contacts.php:53
+msgid "A smiling woman in a white hard hat and an orange high-visibility vest"
+msgstr ""
+
+#: inc/starter-content.php:78
+#: inc/starter-content.php:124
+#: patterns/projects-all.php:69
+msgid "Tall stainless fermentation tanks lining both sides of a brewery hall"
+msgstr ""
+
+#: inc/starter-content.php:84
+msgid "Plant maintenance"
+msgstr ""
+
+#: inc/starter-content.php:85
+msgid "Make the next shutdown count"
+msgstr ""
+
+#: inc/starter-content.php:86
+msgid "From routine inspections to scheduled rebuilds, we plan each task around the time your equipment can be offline."
+msgstr ""
+
+#: inc/starter-content.php:87
+msgid "Plan a shutdown"
+msgstr ""
+
+#: inc/starter-content.php:88
+msgid "Inside a maintenance window"
+msgstr ""
+
+#: inc/starter-content.php:89
+msgid "Before the outage we tag components, stage spares and assign trades. The handback includes a signed list of completed checks."
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Inspection"
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Condition reports and priorities"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Overhauls"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Strip, inspect and rebuild"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Service plans"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Recurring visits and spare parts"
+msgstr ""
+
+#: inc/starter-content.php:109
+msgid "Process equipment"
+msgstr ""
+
+#: inc/starter-content.php:110
+msgid "Built for clean production"
+msgstr ""
+
+#: inc/starter-content.php:111
+msgid "Tanks, lines and custom fittings for food and beverage facilities, planned around wash cycles and floor space."
+msgstr ""
+
+#: inc/starter-content.php:112
+msgid "Scope a line"
+msgstr ""
+
+#: inc/starter-content.php:113
+msgid "A brewery expansion"
+msgstr ""
+
+#: inc/starter-content.php:114
+msgid "We map the route from incoming ingredients to packaging, then leave room for future tanks and routine cleaning access."
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "Vessels"
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "Storage and mixing tanks"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Pipework"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "Utility and product lines"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Installation"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "Site fitting and handover"
+msgstr ""
+
+#: inc/starter-content.php:129
+#: patterns/team-contacts.php:77
+msgid "A woman in a yellow hard hat and a green neck scarf, turned towards the camera"
+msgstr ""
+
+#: inc/starter-content.php:134
+msgid "Infrastructure"
+msgstr ""
+
+#: inc/starter-content.php:135
+msgid "Keep the city moving"
+msgstr ""
+
+#: inc/starter-content.php:136
+msgid "Civil works for transport corridors and public utilities. Coordinate permits, access and neighbors from the outset."
+msgstr ""
+
+#: inc/starter-content.php:137
+msgid "Review a tender"
+msgstr ""
+
+#: inc/starter-content.php:138
+msgid "Planning a phased crossing"
+msgstr ""
+
+#: inc/starter-content.php:139
+msgid "We plot temporary pedestrian routes, delivery windows and utility diversions before scheduling the first lane closure."
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "Transport"
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "Roads and interchange upgrades"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Utilities"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Drainage and distribution"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Site preparation"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Earthworks and enabling works"
+msgstr ""
+
+#: inc/starter-content.php:150
+#: patterns/sectors-all.php:46
+#: patterns/sectors.php:45
+msgid "A multi-level highway interchange lit up at dusk, with a city behind it"
+msgstr ""
+
+#: inc/starter-content.php:154
+#: patterns/team-contacts.php:101
+msgid "A smiling woman with short dark hair in a yellow high-visibility vest"
+msgstr ""
+
+#: inc/starter-content.php:163
+msgid "Field notes"
+msgstr ""
+
+#: inc/starter-content.php:164
+msgid "Get a quote"
+msgstr ""
+
+#: inc/starter-content.php:166
+msgid "Include the site location, scope and target date. We will review the brief and agree on the next step before quoting."
+msgstr ""
+
+#: inc/starter-core.php:25
+#: inc/starter-core.php:26
+#: inc/starter-screen.php:22
+#: inc/starter-screen.php:116
+msgid "Starter Sites"
+msgstr ""
+
+#: inc/starter-core.php:233
+msgctxt "Title of the posts page created on activation"
+msgid "Blog"
+msgstr ""
+
+#: inc/starter-core.php:261
+#: inc/starter-core.php:272
+#: inc/starter-core.php:301
+msgid "The starter styles could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:441
+msgid "A template part could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:473
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-core.php:477
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-core.php:499
+msgid "A required starter plugin is not active."
+msgstr ""
+
+#: inc/starter-core.php:503
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-core.php:510
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-core.php:520
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-core.php:531
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-core.php:551
+#: inc/starter-core.php:582
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-core.php:586
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-core.php:638
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-core.php:653
+#: inc/starter-core.php:831
+#: inc/starter-core.php:839
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-core.php:677
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-core.php:723
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:780
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-core.php:785
+#: inc/starter-core.php:800
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-core.php:821
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-screen.php:34
+msgid "Explore starter sites and preview your design"
+msgstr ""
+
+#: inc/starter-screen.php:40
+msgid "You cannot change this site’s design."
+msgstr ""
+
+#: inc/starter-screen.php:60
+msgid "Choose a permitted logo."
+msgstr ""
+
+#: inc/starter-screen.php:68
+msgid "Confirm the design change before applying."
+msgstr ""
+
+#: inc/starter-screen.php:72
+msgid "Reload the starter and try again."
+msgstr ""
+
+#: inc/starter-screen.php:76
+msgid "Choose a starter to continue."
+msgstr ""
+
+#: inc/starter-screen.php:118
+msgid "Your previous design and homepage have been restored."
+msgstr ""
+
+#: inc/starter-screen.php:128
+msgid "Finish your website"
+msgstr ""
+
+#: inc/starter-screen.php:129
+msgid "Edit your copy and replace photos in each page. Review the navigation and test the main action before sharing."
+msgstr ""
+
+#: inc/starter-screen.php:135
+msgid "Edit design"
+msgstr ""
+
+#: inc/starter-screen.php:136
+msgid "View website"
+msgstr ""
+
+#: inc/starter-screen.php:147
+msgid "Undo restores your previous design and homepage. New pages and samples move to Trash or drafts."
+msgstr ""
+
+#: inc/starter-screen.php:148
+msgid "Undo last setup"
+msgstr ""
+
+#: inc/starter-screen.php:156
+msgid "Choose a starting point. Customize the text, photos and design in WordPress."
+msgstr ""
+
+#: inc/starter-screen.php:163
+msgid "Personalize and preview"
+msgstr ""
+
+#: inc/starter-screen.php:177
+msgid "All starter sites"
+msgstr ""
+
+#: inc/starter-screen.php:185
+msgid "Layout"
+msgstr ""
+
+#: inc/starter-screen.php:187
+msgid "Full website"
+msgstr ""
+
+#: inc/starter-screen.php:188
+msgid "One page"
+msgstr ""
+
+#: inc/starter-screen.php:191
+msgid "Site title"
+msgstr ""
+
+#: inc/starter-screen.php:193
+msgid "Choose logo"
+msgstr ""
+
+#: inc/starter-screen.php:194
+msgid "Headline"
+msgstr ""
+
+#: inc/starter-screen.php:195
+msgid "Introduction"
+msgstr ""
+
+#: inc/starter-screen.php:199
+msgid "Details"
+msgstr ""
+
+#: inc/starter-screen.php:202
+msgid "Design and main action"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Palette"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Typography"
+msgstr ""
+
+#: inc/starter-screen.php:210
+msgid "Button label"
+msgstr ""
+
+#: inc/starter-screen.php:211
+msgid "External action URL (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:214
+msgid "Preview page"
+msgstr ""
+
+#: inc/starter-screen.php:220
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/starter-screen.php:221
+msgid "Publish new pages and apply the site title, logo, front page, navigation, header, footer and global styles. Existing pages stay available. Only the latest setup can be undone."
+msgstr ""
+
+#: inc/starter-screen.php:222
+msgid "Apply starter"
+msgstr ""
+
+#: inc/starter-screen.php:224
+msgid "Starter preview"
+msgstr ""
+
+#: inc/starter-setup.php:19
+msgid "Preview only. Links and forms are disabled. Nothing has been saved."
+msgstr ""
+
+#: inc/starter-setup.php:53
+msgid "This starter has no supporting sections."
+msgstr ""
+
+#: inc/starter-setup.php:61
+msgid "Enter a complete web address or leave the action URL empty."
+msgstr ""
+
+#: inc/starter-setup.php:106
+msgid "Choose an image you can edit in the Media Library."
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Header"
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Footer"
+msgstr ""
+
+#: inc/starter-setup.php:195
+msgid "Could not save your starter settings."
+msgstr ""
+
 #. translators: 1: the update host, 2: the list of values sent, 3: filter name.
 #: inc/updates.php:198
 #, php-format
 msgid "Industry checks %1$s for updates twice a day and sends %2$s. No personal data and no site name is sent, and the identifier is a one-way hash. Add the %3$s filter to switch it off."
 msgstr ""
 
-#: patterns/about-quote.php:3
+#: patterns/about-quote.php
 msgctxt "Pattern title"
 msgid "About with the quote form"
 msgstr ""
 
-#: patterns/about-quote.php:7
+#: patterns/about-quote.php
 msgctxt "Pattern description"
 msgid "The company's story and a button beside the quote request form on a darkened photograph of valves."
 msgstr ""
@@ -496,12 +1161,12 @@ msgstr ""
 msgid "Request a quote"
 msgstr ""
 
-#: patterns/accreditations-intro.php:3
+#: patterns/accreditations-intro.php
 msgctxt "Pattern title"
 msgid "Accreditations: badges beside an introduction"
 msgstr ""
 
-#: patterns/accreditations-intro.php:7
+#: patterns/accreditations-intro.php
 msgctxt "Pattern description"
 msgid "A short introduction with a button beside four credential badges on the pale ground: quality, safety, environment and insurance."
 msgstr ""
@@ -547,12 +1212,12 @@ msgstr ""
 msgid "Employers' and public liability"
 msgstr ""
 
-#: patterns/accreditations.php:3
+#: patterns/accreditations.php
 msgctxt "Pattern title"
 msgid "Accreditations: six badges"
 msgstr ""
 
-#: patterns/accreditations.php:7
+#: patterns/accreditations.php
 msgctxt "Pattern description"
 msgid "Six credential badges, each an icon in a ringed seal with the standard, what it covers and a line of detail: quality, safety, environment, a safety scheme, a trade body and insurance."
 msgstr ""
@@ -605,12 +1270,12 @@ msgstr ""
 msgid "Plus £5m professional indemnity on our design work."
 msgstr ""
 
-#: patterns/careers-apprenticeships.php:3
+#: patterns/careers-apprenticeships.php
 msgctxt "Pattern title"
 msgid "Careers: apprenticeships"
 msgstr ""
 
-#: patterns/careers-apprenticeships.php:7
+#: patterns/careers-apprenticeships.php
 msgctxt "Pattern description"
 msgid "A photograph of an apprentice beside what the apprenticeship pays and teaches, a checklist and an Apply button to the contact page."
 msgstr ""
@@ -656,12 +1321,12 @@ msgstr ""
 msgid "Apply for an apprenticeship"
 msgstr ""
 
-#: patterns/careers-benefits.php:3
+#: patterns/careers-benefits.php
 msgctxt "Pattern title"
 msgid "Careers: why work here"
 msgstr ""
 
-#: patterns/careers-benefits.php:7
+#: patterns/careers-benefits.php
 msgctxt "Pattern description"
 msgid "Six benefits in two rows of three, each under a square icon tile in the button colour."
 msgstr ""
@@ -718,12 +1383,12 @@ msgstr ""
 msgid "25 days' holiday plus bank holidays, a health cash plan and free eye tests."
 msgstr ""
 
-#: patterns/careers-roles.php:3
+#: patterns/careers-roles.php
 msgctxt "Pattern title"
 msgid "Careers: open roles"
 msgstr ""
 
-#: patterns/careers-roles.php:7
+#: patterns/careers-roles.php
 msgctxt "Pattern description"
 msgid "Five open roles, each a bordered card with the title, where it is based, the hours and contract, the pay, one line, and an Apply button to the contact page."
 msgstr ""
@@ -862,12 +1527,12 @@ msgstr ""
 msgid "No role that fits? Send your CV to %s and tell us what you do best."
 msgstr ""
 
-#: patterns/case-study-banner.php:3
+#: patterns/case-study-banner.php
 msgctxt "Pattern title"
 msgid "Case study: photograph banner"
 msgstr ""
 
-#: patterns/case-study-banner.php:7
+#: patterns/case-study-banner.php
 msgctxt "Pattern description"
 msgid "The project's name as the page heading on the theme's page banner, under a Case study label, with a breadcrumb back to the projects. It carries the page's h1: use it on a page set to the Page without banner template."
 msgstr ""
@@ -899,12 +1564,12 @@ msgctxt "Breadcrumb label"
 msgid "Projects"
 msgstr ""
 
-#: patterns/case-study-cta.php:3
+#: patterns/case-study-cta.php
 msgctxt "Pattern title"
 msgid "Case study: request a quote"
 msgstr ""
 
-#: patterns/case-study-cta.php:7
+#: patterns/case-study-cta.php
 msgctxt "Pattern description"
 msgid "A heading, a line and a request-a-quote button over a darkened photograph of a foundry, with the phone number beneath."
 msgstr ""
@@ -923,12 +1588,12 @@ msgstr ""
 msgid "Or call us on %s."
 msgstr ""
 
-#: patterns/case-study-gallery.php:3
+#: patterns/case-study-gallery.php
 msgctxt "Pattern title"
 msgid "Case study: photograph gallery"
 msgstr ""
 
-#: patterns/case-study-gallery.php:7
+#: patterns/case-study-gallery.php
 msgctxt "Pattern description"
 msgid "Three captioned photographs from the job, the project's own among them, that enlarge on click, as the projects mosaic does."
 msgstr ""
@@ -942,21 +1607,12 @@ msgid "From our fabrication shop on the docks to the finished plant room."
 msgstr ""
 
 #: patterns/case-study-gallery.php:28
-msgid "A welder in an orange mask working on a steel drum, blue smoke rising beside him"
-msgstr ""
-
-#: patterns/case-study-gallery.php:28
 msgctxt "Case study gallery caption"
 msgid "Fabrication"
 msgstr ""
 
 #: patterns/case-study-gallery.php:28
 msgid "Flue sections, welded in our shop"
-msgstr ""
-
-#: patterns/case-study-gallery.php:34
-#: patterns/projects-all.php:57
-msgid "A blue steel boiler house under construction beside a green field"
 msgstr ""
 
 #: patterns/case-study-gallery.php:34
@@ -969,12 +1625,6 @@ msgid "The boiler house frame going up"
 msgstr ""
 
 #: patterns/case-study-gallery.php:40
-#: patterns/sectors-all.php:30
-#: patterns/sectors.php:29
-msgid "Blue pumps in a row along a pump-house floor, with yellow-lagged pipes overhead"
-msgstr ""
-
-#: patterns/case-study-gallery.php:40
 msgctxt "Case study gallery caption"
 msgid "Plant room"
 msgstr ""
@@ -983,12 +1633,12 @@ msgstr ""
 msgid "Pumps and lagged heat mains"
 msgstr ""
 
-#: patterns/case-study-quote.php:3
+#: patterns/case-study-quote.php
 msgctxt "Pattern title"
 msgid "Case study: client quote"
 msgstr ""
 
-#: patterns/case-study-quote.php:7
+#: patterns/case-study-quote.php
 msgctxt "Pattern description"
 msgid "One client's words about the job, large and centred under a quote mark, with their name and role."
 msgstr ""
@@ -1003,12 +1653,12 @@ msgstr ""
 msgid "Project director, energy developer"
 msgstr ""
 
-#: patterns/case-study-results.php:3
+#: patterns/case-study-results.php
 msgctxt "Pattern title"
 msgid "Case study: three result figures"
 msgstr ""
 
-#: patterns/case-study-results.php:7
+#: patterns/case-study-results.php
 msgctxt "Pattern description"
 msgid "Three large figures from the job, each under a brand-colour rule with a line that explains it, on the dark ground."
 msgstr ""
@@ -1033,12 +1683,12 @@ msgstr ""
 msgid "Lost-time incidents in 61,000 hours on site"
 msgstr ""
 
-#: patterns/case-study-story.php:3
+#: patterns/case-study-story.php
 msgctxt "Pattern title"
 msgid "Case study: brief, work and result"
 msgstr ""
 
-#: patterns/case-study-story.php:7
+#: patterns/case-study-story.php
 msgctxt "Pattern description"
 msgid "Three rows on the pale ground, each a heading beside its copy: the brief, what we did (with a list of the work) and the result."
 msgstr ""
@@ -1095,12 +1745,12 @@ msgstr ""
 msgid "The plant burns around 14,000 tonnes of locally grown wood chip a year, and our maintenance team has looked after it since the day it was handed over."
 msgstr ""
 
-#: patterns/case-study-summary.php:3
+#: patterns/case-study-summary.php
 msgctxt "Pattern title"
 msgid "Case study: summary and key facts"
 msgstr ""
 
-#: patterns/case-study-summary.php:7
+#: patterns/case-study-summary.php
 msgctxt "Pattern description"
 msgid "The project in a few paragraphs beside a panel of key facts: client, sector, location, duration, contract value and scope."
 msgstr ""
@@ -1184,12 +1834,12 @@ msgstr ""
 msgid "Design, steelwork, boiler and fuel store, heat main and controls"
 msgstr ""
 
-#: patterns/clients-logos.php:3
+#: patterns/clients-logos.php
 msgctxt "Pattern title"
 msgid "Clients: logo strip"
 msgstr ""
 
-#: patterns/clients-logos.php:7
+#: patterns/clients-logos.php
 msgctxt "Pattern description"
 msgid "Six client logos under a one-line title, on the pale ground. Keep as many as you like: a short last row stays centred. Replace the samples with your clients' logos as PNGs on a transparent or pure white background; every logo is drawn in one quiet tone that follows the palette and dark mode."
 msgstr ""
@@ -1198,12 +1848,12 @@ msgstr ""
 msgid "Some of the 320 clients who keep coming back"
 msgstr ""
 
-#: patterns/contact.php:3
+#: patterns/contact.php
 msgctxt "Pattern title"
 msgid "Contact: map, details and form"
 msgstr ""
 
-#: patterns/contact.php:7
+#: patterns/contact.php
 msgctxt "Pattern description"
 msgid "A map across the width, then the address, phone and email beside the message form."
 msgstr ""
@@ -1262,12 +1912,12 @@ msgstr ""
 msgid "Breakdowns: call any time, day or night"
 msgstr ""
 
-#: patterns/counters.php:3
+#: patterns/counters.php
 msgctxt "Pattern title"
 msgid "Counters on a photograph"
 msgstr ""
 
-#: patterns/counters.php:7
+#: patterns/counters.php
 msgctxt "Pattern description"
 msgid "Four figures in ringed brand-colour discs over a darkened warehouse; they count up when scrolled into view."
 msgstr ""
@@ -1292,12 +1942,12 @@ msgstr ""
 msgid "Years on site"
 msgstr ""
 
-#: patterns/cta-brand.php:3
+#: patterns/cta-brand.php
 msgctxt "Pattern title"
 msgid "CTA: brand band"
 msgstr ""
 
-#: patterns/cta-brand.php:7
+#: patterns/cta-brand.php
 msgctxt "Pattern description"
 msgid "A band in the brand colour with a headline, a quote button and the breakdown phone line, edged with a strip of hazard stripes."
 msgstr ""
@@ -1316,12 +1966,12 @@ msgstr ""
 msgid "Breakdown? Call %s, day or night."
 msgstr ""
 
-#: patterns/cta-photo.php:3
+#: patterns/cta-photo.php
 msgctxt "Pattern title"
 msgid "CTA: photograph"
 msgstr ""
 
-#: patterns/cta-photo.php:7
+#: patterns/cta-photo.php
 msgctxt "Pattern description"
 msgid "A headline, a line of copy and two buttons, centred on the darkened foundry."
 msgstr ""
@@ -1338,12 +1988,12 @@ msgstr ""
 msgid "Talk to an engineer"
 msgstr ""
 
-#: patterns/downloads.php:3
+#: patterns/downloads.php
 msgctxt "Pattern title"
 msgid "Downloads: five documents"
 msgstr ""
 
-#: patterns/downloads.php:7
+#: patterns/downloads.php
 msgctxt "Pattern description"
 msgid "Five documents in ruled rows, each with a file-type icon, its size and a button that asks for a copy through the contact form."
 msgstr ""
@@ -1429,12 +2079,12 @@ msgstr ""
 msgid "PDF, 1.6 MB"
 msgstr ""
 
-#: patterns/faq-centred.php:3
+#: patterns/faq-centred.php
 msgctxt "Pattern title"
 msgid "FAQ: questions in one column"
 msgstr ""
 
-#: patterns/faq-centred.php:7
+#: patterns/faq-centred.php
 msgctxt "Pattern description"
 msgid "Seven questions a client asks before hiring a contractor, each opening in place under a centred heading, with a line to the contact page beneath."
 msgstr ""
@@ -1523,12 +2173,12 @@ msgstr ""
 msgid "Something we have not covered? <a href=\"%1$s\">Send us a message</a> or call %2$s."
 msgstr ""
 
-#: patterns/faq-split.php:3
+#: patterns/faq-split.php
 msgctxt "Pattern title"
 msgid "FAQ: heading beside the questions"
 msgstr ""
 
-#: patterns/faq-split.php:7
+#: patterns/faq-split.php
 msgctxt "Pattern description"
 msgid "A heading, a short introduction and a button on the left; seven questions that open in place on the right."
 msgstr ""
@@ -1555,12 +2205,12 @@ msgstr ""
 msgid "Ask a question"
 msgstr ""
 
-#: patterns/features.php:3
+#: patterns/features.php
 msgctxt "Pattern title"
 msgid "Features: three hexagon icons"
 msgstr ""
 
-#: patterns/features.php:7
+#: patterns/features.php
 msgctxt "Pattern description"
 msgid "Three services, each under a hexagon icon that fills with the brand colour on hover."
 msgstr ""
@@ -1581,12 +2231,12 @@ msgstr ""
 msgid "Engineers on call day and night, in vans stocked for the plant they are driving to. Most sites see us within four hours."
 msgstr ""
 
-#: patterns/feedback-light.php:3
+#: patterns/feedback-light.php
 msgctxt "Pattern title"
 msgid "Client reviews on a pale ground"
 msgstr ""
 
-#: patterns/feedback-light.php:7
+#: patterns/feedback-light.php
 msgctxt "Pattern description"
 msgid "The reviews and the play tile on the pale ground, as the template's inner pages have it."
 msgstr ""
@@ -1642,22 +2292,22 @@ msgstr ""
 msgid "The new boiler house came in two weeks early. Their site manager handled the cranes, the neighbours and the building inspector without once needing me."
 msgstr ""
 
-#: patterns/feedback.php:3
+#: patterns/feedback.php
 msgctxt "Pattern title"
 msgid "Client reviews on a photograph"
 msgstr ""
 
-#: patterns/feedback.php:7
+#: patterns/feedback.php
 msgctxt "Pattern description"
 msgid "A play tile that opens the film, beside a slider of client reviews with star ratings, over a darkened foundry."
 msgstr ""
 
-#: patterns/footer-compact.php:3
+#: patterns/footer-compact.php
 msgctxt "Pattern title"
 msgid "Footer: compact"
 msgstr ""
 
-#: patterns/footer-compact.php:8
+#: patterns/footer-compact.php
 msgctxt "Pattern description"
 msgid "One row on the dark ground: the logo, a short menu, social links and the copyright line. Select its outer group to make it Pale or Brand in the Styles panel."
 msgstr ""
@@ -1669,12 +2319,12 @@ msgstr ""
 msgid "© Industry. All rights reserved. Theme by %s."
 msgstr ""
 
-#: patterns/footer-cta.php:3
+#: patterns/footer-cta.php
 msgctxt "Pattern title"
 msgid "Footer: with call to action"
 msgstr ""
 
-#: patterns/footer-cta.php:8
+#: patterns/footer-cta.php
 msgctxt "Pattern description"
 msgid "A quote request and the phone number on the brand colour, above the three-column footer."
 msgstr ""
@@ -1693,12 +2343,12 @@ msgstr ""
 msgid "Call %s"
 msgstr ""
 
-#: patterns/footer.php:3
+#: patterns/footer.php
 msgctxt "Pattern title"
 msgid "Footer"
 msgstr ""
 
-#: patterns/footer.php:7
+#: patterns/footer.php
 msgctxt "Pattern description"
 msgid "Three columns on the dark ground — about and copyright, a newsletter sign-up, and social links."
 msgstr ""
@@ -1727,12 +2377,12 @@ msgstr ""
 msgid "Photos from the yard, the shop floor and the road."
 msgstr ""
 
-#: patterns/header-centred.php:3
+#: patterns/header-centred.php
 msgctxt "Pattern title"
 msgid "Header: centred"
 msgstr ""
 
-#: patterns/header-centred.php:8
+#: patterns/header-centred.php
 msgctxt "Pattern description"
 msgid "The logo centred on white between the social links and a Request a quote button, with the navigation centred on a ruled line beneath it."
 msgstr ""
@@ -1748,22 +2398,22 @@ msgstr ""
 msgid "Switch between light and dark mode"
 msgstr ""
 
-#: patterns/header-no-top-bar.php:3
+#: patterns/header-no-top-bar.php
 msgctxt "Pattern title"
 msgid "Header: no top bar"
 msgstr ""
 
-#: patterns/header-no-top-bar.php:8
+#: patterns/header-no-top-bar.php
 msgctxt "Pattern description"
 msgid "One white row: the logo, the navigation, the dark-mode switch and a Request a quote button (left out on phones), with no charcoal bar above it."
 msgstr ""
 
-#: patterns/header.php:3
+#: patterns/header.php
 msgctxt "Pattern title"
 msgid "Header"
 msgstr ""
 
-#: patterns/header.php:7
+#: patterns/header.php
 msgctxt "Pattern description"
 msgid "The template's two rows: a charcoal bar with social links, phone and email, over the logo and the navigation."
 msgstr ""
@@ -1773,12 +2423,12 @@ msgctxt "Block name"
 msgid "Phone and email"
 msgstr ""
 
-#: patterns/hero-quote.php:3
+#: patterns/hero-quote.php
 msgctxt "Pattern title"
 msgid "Hero: with quote form"
 msgstr ""
 
-#: patterns/hero-quote.php:7
+#: patterns/hero-quote.php
 msgctxt "Pattern description"
 msgid "A full-screen photograph with the headline, a line of copy and three promises beside the quote request form. For the top of a page on the Page without banner template. One quote form per page: remove About with the quote form from the page first."
 msgstr ""
@@ -1807,12 +2457,12 @@ msgstr ""
 msgid "Breakdown cover day and night, most sites reached within four hours"
 msgstr ""
 
-#: patterns/hero-split.php:3
+#: patterns/hero-split.php
 msgctxt "Pattern title"
 msgid "Hero: split"
 msgstr ""
 
-#: patterns/hero-split.php:7
+#: patterns/hero-split.php
 msgctxt "Pattern description"
 msgid "The page's headline, a line of copy and two buttons beside a photograph that runs to the edge of the screen. For the top of a page on the Page without banner template."
 msgstr ""
@@ -1836,12 +2486,6 @@ msgstr ""
 #: patterns/hero-split.php:42
 #: patterns/projects-all.php:29
 #: patterns/projects.php:29
-msgid "A long, sunlit industrial hall with steel roof trusses and a yellow gantry crane"
-msgstr ""
-
-#: patterns/hero-split.php:42
-#: patterns/projects-all.php:29
-#: patterns/projects.php:29
 msgid "Riverside rail works"
 msgstr ""
 
@@ -1851,12 +2495,12 @@ msgstr ""
 msgid "Conversion to a distribution hall"
 msgstr ""
 
-#: patterns/hero.php:3
+#: patterns/hero.php
 msgctxt "Pattern title"
 msgid "Hero"
 msgstr ""
 
-#: patterns/hero.php:7
+#: patterns/hero.php
 msgctxt "Pattern description"
 msgid "Full-screen photograph of a port at dusk with a spaced eyebrow, the headline, a line of copy and a button."
 msgstr ""
@@ -1873,12 +2517,12 @@ msgstr ""
 msgid "Plant rooms, process piping, steel structures and planned maintenance for factories, ports and warehouses, delivered by one team from the first survey to the handover."
 msgstr ""
 
-#: patterns/hidden-404-banner.php:3
+#: patterns/hidden-404-banner.php
 msgctxt "Pattern title"
 msgid "Not found banner"
 msgstr ""
 
-#: patterns/hidden-404-banner.php:5
+#: patterns/hidden-404-banner.php
 msgctxt "Pattern description"
 msgid "The banner of the page that is not there."
 msgstr ""
@@ -1887,12 +2531,12 @@ msgstr ""
 msgid "Page not found"
 msgstr ""
 
-#: patterns/hidden-404.php:3
+#: patterns/hidden-404.php
 msgctxt "Pattern title"
 msgid "404 content"
 msgstr ""
 
-#: patterns/hidden-404.php:5
+#: patterns/hidden-404.php
 msgctxt "Pattern description"
 msgid "What a visitor sees when nothing is there."
 msgstr ""
@@ -1923,12 +2567,12 @@ msgstr ""
 msgid "Back to the home page"
 msgstr ""
 
-#: patterns/hidden-archive-banner.php:3
+#: patterns/hidden-archive-banner.php
 msgctxt "Pattern title"
 msgid "Archive banner"
 msgstr ""
 
-#: patterns/hidden-archive-banner.php:5
+#: patterns/hidden-archive-banner.php
 msgctxt "Pattern description"
 msgid "The banner an archive title sits on."
 msgstr ""
@@ -1938,12 +2582,12 @@ msgctxt "Breadcrumb label"
 msgid "Archive"
 msgstr ""
 
-#: patterns/hidden-blog-banner.php:3
+#: patterns/hidden-blog-banner.php
 msgctxt "Pattern title"
 msgid "Blog banner"
 msgstr ""
 
-#: patterns/hidden-blog-banner.php:5
+#: patterns/hidden-blog-banner.php
 msgctxt "Pattern description"
 msgid "The heading for the posts page."
 msgstr ""
@@ -1954,42 +2598,42 @@ msgctxt "Breadcrumb label"
 msgid "Blog"
 msgstr ""
 
-#: patterns/hidden-comments.php:3
+#: patterns/hidden-comments.php
 msgctxt "Pattern title"
 msgid "Comments"
 msgstr ""
 
-#: patterns/hidden-comments.php:5
+#: patterns/hidden-comments.php
 msgctxt "Pattern description"
 msgid "The comments and the reply form for a single post."
 msgstr ""
 
-#: patterns/hidden-page-banner.php:3
+#: patterns/hidden-page-banner.php
 msgctxt "Pattern title"
 msgid "Page banner"
 msgstr ""
 
-#: patterns/hidden-page-banner.php:5
+#: patterns/hidden-page-banner.php
 msgctxt "Pattern description"
 msgid "The photograph banner a page title sits on."
 msgstr ""
 
-#: patterns/hidden-post-meta.php:3
+#: patterns/hidden-post-meta.php
 msgctxt "Pattern title"
 msgid "Post meta"
 msgstr ""
 
-#: patterns/hidden-post-meta.php:5
+#: patterns/hidden-post-meta.php
 msgctxt "Pattern description"
 msgid "Categories, date and author for a single post."
 msgstr ""
 
-#: patterns/hidden-posts-list.php:3
+#: patterns/hidden-posts-list.php
 msgctxt "Pattern title"
 msgid "Posts list"
 msgstr ""
 
-#: patterns/hidden-posts-list.php:5
+#: patterns/hidden-posts-list.php
 msgctxt "Pattern description"
 msgid "The post list used by the blog and every archive: photograph, categories, title, excerpt."
 msgstr ""
@@ -1998,12 +2642,12 @@ msgstr ""
 msgid "Nothing here yet. Try a search, or start again from the home page."
 msgstr ""
 
-#: patterns/hidden-search-banner.php:3
+#: patterns/hidden-search-banner.php
 msgctxt "Pattern title"
 msgid "Search banner"
 msgstr ""
 
-#: patterns/hidden-search-banner.php:5
+#: patterns/hidden-search-banner.php
 msgctxt "Pattern description"
 msgid "The banner search results sit under."
 msgstr ""
@@ -2013,22 +2657,22 @@ msgctxt "Breadcrumb label"
 msgid "Search"
 msgstr ""
 
-#: patterns/hidden-single-banner.php:3
+#: patterns/hidden-single-banner.php
 msgctxt "Pattern title"
 msgid "Post banner"
 msgstr ""
 
-#: patterns/hidden-single-banner.php:5
+#: patterns/hidden-single-banner.php
 msgctxt "Pattern description"
 msgid "The photograph banner a post title sits on."
 msgstr ""
 
-#: patterns/latest-posts.php:3
+#: patterns/latest-posts.php
 msgctxt "Pattern title"
 msgid "Latest posts: three cards"
 msgstr ""
 
-#: patterns/latest-posts.php:7
+#: patterns/latest-posts.php
 msgctxt "Pattern description"
 msgid "The three most recent posts, each with a photograph, author, date, comments and excerpt."
 msgstr ""
@@ -2045,12 +2689,12 @@ msgstr ""
 msgid "Notes from our engineers will appear here as soon as the first post is published."
 msgstr ""
 
-#: patterns/locations.php:3
+#: patterns/locations.php
 msgctxt "Pattern title"
 msgid "Locations: three sites"
 msgstr ""
 
-#: patterns/locations.php:7
+#: patterns/locations.php
 msgctxt "Pattern description"
 msgid "Three sites in cards: address, phone, opening hours and a link to the map for each."
 msgstr ""
@@ -2125,22 +2769,22 @@ msgstr ""
 msgid "Visits by appointment"
 msgstr ""
 
-#: patterns/page-about.php:3
+#: patterns/page-about.php
 msgctxt "Pattern title"
 msgid "Page: about"
 msgstr ""
 
-#: patterns/page-about.php:8
+#: patterns/page-about.php
 msgctxt "Pattern description"
 msgid "A complete about page, built from the theme's sections, as the template lays it out."
 msgstr ""
 
-#: patterns/page-banner-slim.php:3
+#: patterns/page-banner-slim.php
 msgctxt "Pattern title"
 msgid "Page banner: slim"
 msgstr ""
 
-#: patterns/page-banner-slim.php:7
+#: patterns/page-banner-slim.php
 msgctxt "Pattern description"
 msgid "A shorter banner for an inner page: the title of the page it is placed on (it appears once inserted), one line of copy and the breadcrumb, on the darkened port. For a page on the Page without banner template."
 msgstr ""
@@ -2149,82 +2793,82 @@ msgstr ""
 msgid "Engineering, fabrication and maintenance for industrial plant, from one team on the Hull docks."
 msgstr ""
 
-#: patterns/page-careers.php:3
+#: patterns/page-careers.php
 msgctxt "Pattern title"
 msgid "Page: careers"
 msgstr ""
 
-#: patterns/page-careers.php:8
+#: patterns/page-careers.php
 msgctxt "Pattern description"
 msgid "Open roles, the company in four figures, what every job comes with, and the apprenticeships."
 msgstr ""
 
-#: patterns/page-case-study.php:3
+#: patterns/page-case-study.php
 msgctxt "Pattern title"
 msgid "Page: case study"
 msgstr ""
 
-#: patterns/page-case-study.php:8
+#: patterns/page-case-study.php
 msgctxt "Pattern description"
 msgid "A project told as a page: a photograph banner with the project's name, the key facts beside a summary, the brief, the work and the result, three figures, a gallery, the client's words and a call to request a quote. Use it on a page set to the Page without banner template, since its banner carries the page heading."
 msgstr ""
 
-#: patterns/page-contact.php:3
+#: patterns/page-contact.php
 msgctxt "Pattern title"
 msgid "Page: contact"
 msgstr ""
 
-#: patterns/page-contact.php:8
+#: patterns/page-contact.php
 msgctxt "Pattern description"
 msgid "A complete contact page, built from the theme's sections, as the template lays it out."
 msgstr ""
 
-#: patterns/page-home.php:3
+#: patterns/page-home.php
 msgctxt "Pattern title"
 msgid "Page: home"
 msgstr ""
 
-#: patterns/page-home.php:6
+#: patterns/page-home.php
 msgctxt "Pattern description"
 msgid "A complete home page, built from the theme's sections, as the template lays it out."
 msgstr ""
 
-#: patterns/page-projects.php:3
+#: patterns/page-projects.php
 msgctxt "Pattern title"
 msgid "Page: projects"
 msgstr ""
 
-#: patterns/page-projects.php:8
+#: patterns/page-projects.php
 msgctxt "Pattern description"
 msgid "A complete projects page, built from the theme's sections, as the template lays it out."
 msgstr ""
 
-#: patterns/page-service-detail.php:3
+#: patterns/page-service-detail.php
 msgctxt "Pattern title"
 msgid "Page: service detail"
 msgstr ""
 
-#: patterns/page-service-detail.php:8
+#: patterns/page-service-detail.php
 msgctxt "Pattern description"
 msgid "One service in detail: an introduction beside a photograph, what the service includes, how a project runs, the sectors it serves, common questions and a call to book a survey. The page banner above it shows the page title."
 msgstr ""
 
-#: patterns/page-services.php:3
+#: patterns/page-services.php
 msgctxt "Pattern title"
 msgid "Page: services"
 msgstr ""
 
-#: patterns/page-services.php:8
+#: patterns/page-services.php
 msgctxt "Pattern description"
 msgid "A complete services page, built from the theme's sections, as the template lays it out."
 msgstr ""
 
-#: patterns/process.php:3
+#: patterns/process.php
 msgctxt "Pattern title"
 msgid "Process: four steps"
 msgstr ""
 
-#: patterns/process.php:7
+#: patterns/process.php
 msgctxt "Pattern description"
 msgid "Four numbered steps from survey to maintenance, each under a brand-colour rule."
 msgstr ""
@@ -2269,12 +2913,12 @@ msgstr ""
 msgid "A maintenance plan from the day of handover, so what we built keeps working."
 msgstr ""
 
-#: patterns/projects-all.php:3
+#: patterns/projects-all.php
 msgctxt "Pattern title"
 msgid "Projects: seven photographs"
 msgstr ""
 
-#: patterns/projects-all.php:7
+#: patterns/projects-all.php
 msgctxt "Pattern description"
 msgid "Seven captioned project photographs: the mosaic and a row of three beneath it."
 msgstr ""
@@ -2289,22 +2933,12 @@ msgstr ""
 
 #: patterns/projects-all.php:35
 #: patterns/projects.php:35
-msgid "A workshop lamp lighting a bench grinder and glass jars on a dark workbench"
-msgstr ""
-
-#: patterns/projects-all.php:35
-#: patterns/projects.php:35
 msgid "Toolroom refit"
 msgstr ""
 
 #: patterns/projects-all.php:35
 #: patterns/projects.php:35
 msgid "Maintenance"
-msgstr ""
-
-#: patterns/projects-all.php:43
-#: patterns/projects.php:43
-msgid "Rows of cast-iron looms with white cloth beams in a textile mill"
 msgstr ""
 
 #: patterns/projects-all.php:43
@@ -2319,17 +2953,7 @@ msgstr ""
 
 #: patterns/projects-all.php:49
 #: patterns/projects.php:49
-#: patterns/service-detail-intro.php:48
-msgid "Copper hydraulic lines fanning out from a brass manifold on a press"
-msgstr ""
-
-#: patterns/projects-all.php:49
-#: patterns/projects.php:49
 msgid "Hydraulic press rebuild"
-msgstr ""
-
-#: patterns/projects-all.php:63
-msgid "Two yellow tower cranes against a pale sky"
 msgstr ""
 
 #: patterns/projects-all.php:63
@@ -2341,10 +2965,6 @@ msgid "Steelwork"
 msgstr ""
 
 #: patterns/projects-all.php:69
-msgid "Tall stainless fermentation tanks lining both sides of a brewery hall"
-msgstr ""
-
-#: patterns/projects-all.php:69
 msgid "Brewery tank hall"
 msgstr ""
 
@@ -2353,12 +2973,12 @@ msgstr ""
 msgid "Food and drink"
 msgstr ""
 
-#: patterns/projects.php:3
+#: patterns/projects.php
 msgctxt "Pattern title"
 msgid "Projects: four photographs"
 msgstr ""
 
-#: patterns/projects.php:7
+#: patterns/projects.php
 msgctxt "Pattern description"
 msgid "Four captioned project photographs in the template's mosaic, enlarging on click."
 msgstr ""
@@ -2371,12 +2991,12 @@ msgstr ""
 msgid "A few of the jobs our crews signed off this year."
 msgstr ""
 
-#: patterns/quote-request.php:3
+#: patterns/quote-request.php
 msgctxt "Pattern title"
 msgid "Quote: full request form"
 msgstr ""
 
-#: patterns/quote-request.php:7
+#: patterns/quote-request.php
 msgctxt "Pattern description"
 msgid "The full quote request form, with a link to drawings, beside a dark card: what happens next and the breakdown phone line."
 msgstr ""
@@ -2427,12 +3047,12 @@ msgstr ""
 msgid "Call %s, day or night."
 msgstr ""
 
-#: patterns/safety-record.php:3
+#: patterns/safety-record.php
 msgctxt "Pattern title"
 msgid "Safety record: four figures and a commitment"
 msgstr ""
 
-#: patterns/safety-record.php:7
+#: patterns/safety-record.php
 msgctxt "Pattern description"
 msgid "A safety commitment over four figures in ringed discs on the accent ground: hours without a lost-time injury, near misses reported and closed out, and training. The figures count up when scrolled into view."
 msgstr ""
@@ -2465,12 +3085,12 @@ msgstr ""
 msgid "Hours of safety training last year"
 msgstr ""
 
-#: patterns/sectors-all.php:3
+#: patterns/sectors-all.php
 msgctxt "Pattern title"
 msgid "Sectors: six photograph cards"
 msgstr ""
 
-#: patterns/sectors-all.php:7
+#: patterns/sectors-all.php
 msgctxt "Pattern description"
 msgid "Six market sectors in two rows of three photograph cards."
 msgstr ""
@@ -2491,11 +3111,6 @@ msgstr ""
 #: patterns/sectors-all.php:38
 #: patterns/sectors.php:37
 msgid "Pump stations, compressed air, steam and cooling water: plant-room piping designed, installed and commissioned."
-msgstr ""
-
-#: patterns/sectors-all.php:46
-#: patterns/sectors.php:45
-msgid "A multi-level highway interchange lit up at dusk, with a city behind it"
 msgstr ""
 
 #: patterns/sectors-all.php:50
@@ -2551,12 +3166,12 @@ msgstr ""
 msgid "Hygienic stainless pipework, tank farms and cleaning systems installed to the standard a food auditor checks."
 msgstr ""
 
-#: patterns/sectors.php:3
+#: patterns/sectors.php
 msgctxt "Pattern title"
 msgid "Sectors: three photograph cards"
 msgstr ""
 
-#: patterns/sectors.php:7
+#: patterns/sectors.php
 msgctxt "Pattern description"
 msgid "Three market sectors, each a photograph that zooms on hover, a title and a line of copy."
 msgstr ""
@@ -2569,12 +3184,12 @@ msgstr ""
 msgid "The industries our engineers know from the inside."
 msgstr ""
 
-#: patterns/service-detail-cta.php:3
+#: patterns/service-detail-cta.php
 msgctxt "Pattern title"
 msgid "Service detail: book a survey"
 msgstr ""
 
-#: patterns/service-detail-cta.php:7
+#: patterns/service-detail-cta.php
 msgctxt "Pattern description"
 msgid "A heading, a line and a button to book a survey over a darkened warehouse, with the breakdown line's number beneath."
 msgstr ""
@@ -2597,12 +3212,12 @@ msgstr ""
 msgid "Something broken down? Call %s, day or night."
 msgstr ""
 
-#: patterns/service-detail-faq.php:3
+#: patterns/service-detail-faq.php
 msgctxt "Pattern title"
 msgid "Service detail: questions and answers"
 msgstr ""
 
-#: patterns/service-detail-faq.php:7
+#: patterns/service-detail-faq.php
 msgctxt "Pattern description"
 msgid "Five questions about the service, each opening to its answer, on the pale ground."
 msgstr ""
@@ -2655,12 +3270,12 @@ msgstr ""
 msgid "Call the breakdown line, day or night. Plan customers go to the front of the queue, and the engineer who comes already knows your site."
 msgstr ""
 
-#: patterns/service-detail-included.php:3
+#: patterns/service-detail-included.php
 msgctxt "Pattern title"
 msgid "Service detail: what's included"
 msgstr ""
 
-#: patterns/service-detail-included.php:7
+#: patterns/service-detail-included.php
 msgctxt "Pattern description"
 msgid "What the service includes, as a list in three columns, each item beside its own icon, on the dark ground."
 msgstr ""
@@ -2721,12 +3336,12 @@ msgstr ""
 msgid "One page: what we did, what we found and what it will cost to put right, with photographs."
 msgstr ""
 
-#: patterns/service-detail-intro.php:3
+#: patterns/service-detail-intro.php
 msgctxt "Pattern title"
 msgid "Service detail: introduction beside a photograph"
 msgstr ""
 
-#: patterns/service-detail-intro.php:7
+#: patterns/service-detail-intro.php
 msgctxt "Pattern description"
 msgid "One service introduced: a kicker, a heading, a few paragraphs and a button beside a photograph."
 msgstr ""
@@ -2755,12 +3370,12 @@ msgstr ""
 msgid "Book a maintenance survey"
 msgstr ""
 
-#: patterns/sidebar.php:3
+#: patterns/sidebar.php
 msgctxt "Pattern title"
 msgid "Sidebar"
 msgstr ""
 
-#: patterns/sidebar.php:6
+#: patterns/sidebar.php
 msgctxt "Pattern description"
 msgid "Search, categories, recent posts, archive and tags, each in a bordered box."
 msgstr ""
@@ -2786,12 +3401,12 @@ msgstr ""
 msgid "Tag cloud"
 msgstr ""
 
-#: patterns/team-contacts.php:3
+#: patterns/team-contacts.php
 msgctxt "Pattern title"
 msgid "Team: key contacts"
 msgstr ""
 
-#: patterns/team-contacts.php:7
+#: patterns/team-contacts.php
 msgctxt "Pattern description"
 msgid "Four people, each a portrait on a brand-colour rule with a name, a role, one line and an email link. Four across on a desktop, two by two on a tablet, a row each on a phone."
 msgstr ""
@@ -2802,10 +3417,6 @@ msgstr ""
 
 #: patterns/team-contacts.php:21
 msgid "The people who answer for the work, from the first price to the final inspection."
-msgstr ""
-
-#: patterns/team-contacts.php:29
-msgid "A woman in a yellow hard hat and a high-visibility vest, looking straight at the camera"
 msgstr ""
 
 #. translators: A job title on the team's key contacts.
@@ -2826,10 +3437,6 @@ msgstr ""
 msgid "Email %s"
 msgstr ""
 
-#: patterns/team-contacts.php:53
-msgid "A smiling woman in a white hard hat and an orange high-visibility vest"
-msgstr ""
-
 #. translators: A job title on the team's key contacts.
 #: patterns/team-contacts.php:61
 msgid "Head of engineering"
@@ -2837,10 +3444,6 @@ msgstr ""
 
 #: patterns/team-contacts.php:65
 msgid "Chartered mechanical engineer. Signs off every design before it goes to the fabrication shop."
-msgstr ""
-
-#: patterns/team-contacts.php:77
-msgid "A woman in a yellow hard hat and a green neck scarf, turned towards the camera"
 msgstr ""
 
 #. translators: A job title on the team's key contacts.
@@ -2852,10 +3455,6 @@ msgstr ""
 msgid "Writes the safety plan for every site, and can stop any job she is not happy with."
 msgstr ""
 
-#: patterns/team-contacts.php:101
-msgid "A smiling woman with short dark hair in a yellow high-visibility vest"
-msgstr ""
-
 #. translators: A job title on the team's key contacts.
 #: patterns/team-contacts.php:109
 msgid "Estimating lead"
@@ -2865,12 +3464,12 @@ msgstr ""
 msgid "Prices enquiries from drawings or a site survey, usually within five working days."
 msgstr ""
 
-#: patterns/timeline.php:3
+#: patterns/timeline.php
 msgctxt "Pattern title"
 msgid "Timeline: milestones since 1984"
 msgstr ""
 
-#: patterns/timeline.php:7
+#: patterns/timeline.php
 msgctxt "Pattern description"
 msgid "Seven milestones from 1984 to today on a brand-colour rule, the year beside each on a desktop and above it on a phone."
 msgstr ""
